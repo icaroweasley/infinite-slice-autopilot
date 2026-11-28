@@ -2806,6 +2806,60 @@
           "url": "https://www.youtube.com/shorts/v3OaC_zKJMA"
         }
       }
+    },
+    {
+      "id": "slice-1795904092319",
+      "createdAt": "2026-11-28T22:14:52.319Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "polyhaven",
+      "modelAssetId": "classic_laptop",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.1833,
+      "slug": "3d-classic-laptop",
+      "name": "Classic Laptop Computer",
+      "englishName": "Classic Laptop Computer",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "conceptSummary": "Classic Laptop Computer [polyhaven:classic_laptop | interior=tech-pcb] | blade=Blue Damascus steel samurai katana with gold guard | board=Maple wood and amethyst purple epoxy resin river board | studio=Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        10,
+        250,
+        1000
+      ],
+      "maxCubes": 6904061,
+      "durationSec": 18.833,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-classic-laptop-mint-sage-nordic-daylight-cerami-2026-11-28T21-55-37.mp4",
+      "caption": "10 → 1,000 cuts on a Classic Laptop Computer = 6.9M micro-cubes 🤯🔊\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-28T22:15:39.128Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17869955187684267",
+        "mediaId": "17959643181270313",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17869955187684267",
+        "firstCommentId": "18117524981034748",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1717559903037521",
+          "postId": "122105427351557835"
+        },
+        "caption": "10 → 1,000 cuts on a Classic Laptop Computer = 6.9M micro-cubes 🤯🔊\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "TumbInuikjY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/TumbInuikjY"
+        }
+      }
     }
   ]
 }
