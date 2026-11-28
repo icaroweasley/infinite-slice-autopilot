@@ -2752,6 +2752,60 @@
           "url": "https://www.youtube.com/shorts/uoxWKc-_mow"
         }
       }
+    },
+    {
+      "id": "slice-1795883395223",
+      "createdAt": "2026-11-28T16:29:55.223Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:HyperX_Cloud_II_Headset_Red",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.86,
+      "slug": "3d-red-gaming-headset",
+      "name": "Red Gaming Headset",
+      "englishName": "Red Gaming Headset",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Coral peach ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "conceptSummary": "Red Gaming Headset [hf:gso:HyperX_Cloud_II_Headset_Red | interior=tech-pcb] | blade=Neon purple plasma lightsaber | board=Coral peach ceramic checkerboard tile cutting board | studio=Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 25869606,
+      "durationSec": 18.667,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-red-gaming-headset-cyberpunk-violet-neon-brushed-me-2026-11-28T16-17-11.mp4",
+      "caption": "Wait until you see what's inside this Red Gaming Headset at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-28T16:30:46.623Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17869909185684267",
+        "mediaId": "18033555509869591",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17869909185684267",
+        "firstCommentId": "18156741589540972",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1624765062105611",
+          "postId": "122105200113557835"
+        },
+        "caption": "Wait until you see what's inside this Red Gaming Headset at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "v3OaC_zKJMA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/v3OaC_zKJMA"
+        }
+      }
     }
   ]
 }
