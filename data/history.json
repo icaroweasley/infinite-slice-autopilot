@@ -2860,6 +2860,60 @@
           "url": "https://www.youtube.com/shorts/TumbInuikjY"
         }
       }
+    },
+    {
+      "id": "slice-1795905518324",
+      "createdAt": "2026-11-28T22:38:38.324Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:blaster-kit/scope-small",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.3338,
+      "slug": "3d-kenney-blaster-kit-scope-small",
+      "name": "Scope Small",
+      "englishName": "Scope Small",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural green Japanese bamboo cutting board",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Scope Small [hf:kenney:blaster-kit/scope-small | interior=marble-damascus] | blade=Chrome steel pastry scraper blade | board=Natural green Japanese bamboo cutting board | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 10001855,
+      "durationSec": 18.583,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-blaster-kit-scope-smal-peach-coral-warm-summer-tile-stu-2026-11-28T22-24-03.mp4",
+      "caption": "Is this Scope Small real or CAKE? Wait for 0:06 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-28T22:39:27.202Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17869956753684267",
+        "mediaId": "18469318978188077",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17869956753684267",
+        "firstCommentId": "18002056728054809",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1460863358844135",
+          "postId": "122105440653557835"
+        },
+        "caption": "Is this Scope Small real or CAKE? Wait for 0:06 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Z_3l1PF4siY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Z_3l1PF4siY"
+        }
+      }
     }
   ]
 }
