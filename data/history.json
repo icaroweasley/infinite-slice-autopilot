@@ -2962,6 +2962,54 @@
         },
         "caption": "Wait until you see what's inside this Lifebuoy at 1,000 cuts 🤯\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
       }
+    },
+    {
+      "id": "slice-1795990619467",
+      "createdAt": "2026-11-29T22:16:59.467Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "quat:animatedrobot/Robot",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.2281,
+      "slug": "3d-retro-sci-fi-robot",
+      "name": "Sci-Fi Toy Robot",
+      "englishName": "Sci-Fi Toy Robot",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic Michelin slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Sci-Fi Toy Robot [hf:quat:animatedrobot/Robot | interior=tech-pcb] | blade=Brushed titanium santoku knife with coral handle | board=Brushed copper metallic Michelin slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 8130606,
+      "durationSec": 18.717,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-retro-sci-fi-robot-amalfi-lemon-yellow-sunny-medite-2026-11-29T22-06-04.mp4",
+      "caption": "10 → 1,000 cuts on a Sci-Fi Toy Robot = 8.1M micro-cubes 🤯🔊\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-29T22:17:45.699Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870139966684267",
+        "mediaId": "17892648435687879",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870139966684267",
+        "firstCommentId": "18064385012549938",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2210625306549150",
+          "postId": "122106406341557835"
+        },
+        "caption": "10 → 1,000 cuts on a Sci-Fi Toy Robot = 8.1M micro-cubes 🤯🔊\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
+      }
     }
   ]
 }
