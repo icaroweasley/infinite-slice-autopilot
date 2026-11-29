@@ -2914,6 +2914,54 @@
           "url": "https://www.youtube.com/shorts/Z_3l1PF4siY"
         }
       }
+    },
+    {
+      "id": "slice-1795947656541",
+      "createdAt": "2026-11-29T10:20:56.541Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "polyhaven",
+      "modelAssetId": "lifebuoy",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.2072,
+      "slug": "3d-marine-lifebuoy-ring",
+      "name": "Red Lifebuoy Ring",
+      "englishName": "Red Lifebuoy Ring",
+      "cutterId": "custom",
+      "cutterPrompt": "Polished rose gold heavy cleaver with pearlescent white acrylic handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sunburst yellow terrazzo slab with oversized teal and white quartz aggregates",
+      "envId": "custom",
+      "envPrompt": "Sun-drenched Mediterranean sky blue archway studio with soft pastel shadows",
+      "conceptSummary": "Red Lifebuoy Ring [polyhaven:lifebuoy | interior=cake-rainbow] | blade=Polished rose gold heavy cleaver with pearlescent white acrylic handle | board=Sunburst yellow terrazzo slab with oversized teal and white quartz aggregates | studio=Sun-drenched Mediterranean sky blue archway studio with soft pastel shadows",
+      "rounds": [
+        10,
+        250,
+        1000
+      ],
+      "maxCubes": 6602981,
+      "durationSec": 18.85,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-marine-lifebuoy-ring-sun-drenched-mediterranean-sky-b-2026-11-29T10-09-30.mp4",
+      "caption": "Wait until you see what's inside this Lifebuoy at 1,000 cuts 🤯\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-29T10:21:43.925Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870033250684267",
+        "mediaId": "18113197322233169",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870033250684267",
+        "firstCommentId": "18123930511971165",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1140846128655728",
+          "postId": "122105874057557835"
+        },
+        "caption": "Wait until you see what's inside this Lifebuoy at 1,000 cuts 🤯\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
+      }
     }
   ]
 }
