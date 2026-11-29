@@ -3010,6 +3010,54 @@
         },
         "caption": "10 → 1,000 cuts on a Sci-Fi Toy Robot = 8.1M micro-cubes 🤯🔊\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
       }
+    },
+    {
+      "id": "slice-1795991850658",
+      "createdAt": "2026-11-29T22:37:30.658Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "polyhaven",
+      "modelAssetId": "vintage_video_camera",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.5895,
+      "slug": "3d-vintage-camcorder",
+      "name": "Vintage Video Camcorder",
+      "englishName": "Vintage Video Camcorder",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan laser-etched titanium cleaver with vibrant orange silicone handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Bright cyan blue quartz cutting slab with gold inlay lines",
+      "envId": "custom",
+      "envPrompt": "Soft lavender pastel tile studio with archway shadow cutouts",
+      "conceptSummary": "Vintage Video Camcorder [polyhaven:vintage_video_camera | interior=tech-pcb] | blade=Cyan laser-etched titanium cleaver with vibrant orange silicone handle | board=Bright cyan blue quartz cutting slab with gold inlay lines | studio=Soft lavender pastel tile studio with archway shadow cutouts",
+      "rounds": [
+        10,
+        250,
+        1000
+      ],
+      "maxCubes": 20735476,
+      "durationSec": 18.85,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-vintage-camcorder-soft-lavender-pastel-tile-studio-2026-11-29T22-22-32.mp4",
+      "caption": "You won't believe what's hidden inside this Vintage Camcorder at 1,000 cuts! 📹⚡\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-29T22:38:20.712Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870144007684267",
+        "mediaId": "17953801503056288",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870144007684267",
+        "firstCommentId": "18037577360912395",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1075328385523488",
+          "postId": "122106417753557835"
+        },
+        "caption": "You won't believe what's hidden inside this Vintage Camcorder at 1,000 cuts! 📹⚡\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
+      }
     }
   ]
 }
