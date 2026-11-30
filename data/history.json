@@ -3106,6 +3106,54 @@
         },
         "caption": "You won't believe what's hiding inside this Genie Lamp at 1,000 cuts! 🧞‍♂️✨\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
       }
+    },
+    {
+      "id": "slice-1796012356393",
+      "createdAt": "2026-11-30T04:19:16.393Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "polyhaven",
+      "modelAssetId": "dartboard",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.2311,
+      "slug": "3d-pub-dartboard",
+      "name": "Classic Target Dartboard",
+      "englishName": "Classic Target Dartboard",
+      "cutterId": "custom",
+      "cutterPrompt": "Electric sapphire blue forged steel cleaver with a translucent lemon-yellow handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Hot pink and white marble checkerboard slab with polished brass trim",
+      "envId": "custom",
+      "envPrompt": "Sunny tangerine architectural studio with minimalist white archway cutouts",
+      "conceptSummary": "Classic Target Dartboard [polyhaven:dartboard | interior=cake-rainbow] | blade=Electric sapphire blue forged steel cleaver with a translucent lemon-yellow handle | board=Hot pink and white marble checkerboard slab with polished brass trim | studio=Sunny tangerine architectural studio with minimalist white archway cutouts",
+      "rounds": [
+        10,
+        250,
+        1000
+      ],
+      "maxCubes": 7928046,
+      "durationSec": 18.833,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-pub-dartboard-sunny-tangerine-architectural-st-2026-11-30T04-12-26.mp4",
+      "caption": "Wait, is this Dartboard made of RAINBOW CAKE? 🎯🍰 1,000 cuts reveal the truth!\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-30T04:19:59.874Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870176509684267",
+        "mediaId": "18085447178539493",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870176509684267",
+        "firstCommentId": "18111654833277770",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1877301783444529",
+          "postId": "122106614091557835"
+        },
+        "caption": "Wait, is this Dartboard made of RAINBOW CAKE? 🎯🍰 1,000 cuts reveal the truth!\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
+      }
     }
   ]
 }
