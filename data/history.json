@@ -3154,6 +3154,54 @@
         },
         "caption": "Wait, is this Dartboard made of RAINBOW CAKE? 🎯🍰 1,000 cuts reveal the truth!\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
       }
+    },
+    {
+      "id": "slice-1796034362111",
+      "createdAt": "2026-11-30T10:26:02.111Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:ACE_Coffee_Mug",
+      "interiorStyle": "cake-chocolate",
+      "solidRatio": 0.1592,
+      "slug": "3d-ceramic-coffee-mug",
+      "name": "Ceramic Coffee Mug",
+      "englishName": "Ceramic Coffee Mug",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Ceramic Coffee Mug [hf:gso:ACE_Coffee_Mug | interior=cake-chocolate] | blade=Luxury metallic black credit card with gold chip | board=White Carrara marble slab with gold veins | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 6201013,
+      "durationSec": 18.567,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-ceramic-coffee-mug-espresso-bronze-industrial-coppe-2026-11-30T10-09-52.mp4",
+      "caption": "10 → 1,000 cuts on a Ceramic Coffee Mug = 6.2M micro-cubes 🤯🔊\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-30T10:26:49.125Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870222523684267",
+        "mediaId": "17940779775404163",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870222523684267",
+        "firstCommentId": "18138062527673719",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2490248361382886",
+          "postId": "122106854247557835"
+        },
+        "caption": "10 → 1,000 cuts on a Ceramic Coffee Mug = 6.2M micro-cubes 🤯🔊\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
+      }
     }
   ]
 }
