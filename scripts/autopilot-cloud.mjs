@@ -486,13 +486,12 @@ async function main() {
       throw new Error('ALL 3D model candidates failed Pre-Flight QA — aborting safely without publishing!');
     }
 
-    // 5. Render Ultra-High-Retention ~17.5s Seamless-Loop 60 FPS MP4 (NO promo outro card on Shorts/Reels!)
-    //    Data showed LINK IN BIO outro cards triggered IG promo-throttling & killed replays; pure seamless loops
-    //    drove 2k-12k+ views! (The joyful LINK IN DESCRIPTION outro stays enabled on Daily 11+ min YouTube Long-Form!)
+    // 5. Render Ultra-High-Retention ~13.5s Seamless-Loop 60 FPS MP4 + 2.8s Opening Scroll-Stop Hook Pill!
+    //    No promo outro card on Shorts/Reels -> ~80-95%+ retention & seamless automatic loops!
     const roundPresets = [
       [10, 100, 1000],
+      [10, 120, 1000],
       [10, 150, 1000],
-      [10, 250, 1000],
     ];
     const roundsArg = getFlag('rounds', quick ? '10,100,1000' : null);
     const rounds = roundsArg
@@ -502,13 +501,22 @@ async function main() {
     const resStr = getFlag('res', quick ? '540x960' : `${cfg.render.width || 720}x${cfg.render.height || 1280}`);
     const [width, height] = resStr.split('x').map(Number);
     const fps = Number(getFlag('fps', quick ? '30' : String(cfg.render.fps || 60)));
-    const durationScale = quick ? 0.50 : Number(getFlag('scale', '0.54'));
+    const durationScale = quick ? 0.44 : Number(getFlag('scale', '0.44'));
+
+    const hookTexts = [
+      `WAIT FOR THE INSIDE 😳`,
+      `GUESS WHAT'S INSIDE?! 👀`,
+      `DON'T BLINK AT 1,000 CUTS 🔥`,
+      `CAKE OR CRYSTAL? 🍰💎`,
+      `WAIT UNTIL 1,000 CUTS 🤯`,
+    ];
+    const hookText = hookTexts[Math.floor(Math.random() * hookTexts.length)];
 
     const conceptSummary =
       `${approved.asset.englishName} [${approved.asset.source}:${approved.asset.assetId} | interior=${approved.asset.interiorStyle}] ` +
       `| blade=${approved.cutterPrompt} | board=${approved.surfacePrompt} | studio=${approved.envPrompt}`;
 
-    console.log(`\n[autopilot] Rendering Approved Scene:\n  ${conceptSummary}`);
+    console.log(`\n[autopilot] Rendering Approved Scene (hook="${hookText}"):\n  ${conceptSummary}`);
 
     const manifest = await renderHeadlessVideo({
       objectId: 'external-glb',
@@ -521,6 +529,7 @@ async function main() {
       envId: 'custom',
       envPrompt: approved.envPrompt,
       handle: getFlag('handle', cfg.brand?.handle || '@atomslice3d'),
+      hookText,
       width,
       height,
       fps,

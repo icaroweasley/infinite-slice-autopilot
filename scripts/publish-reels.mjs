@@ -74,9 +74,9 @@ export function buildInstagramFirstComment(manifest) {
   const objName = manifest.englishName || manifest.name || 'this';
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   const prompts = [
-    `Be honest — did you expect what was inside this ${objName}? 😳 What impossible object should I slice next? 👇`,
-    `Rate that 1,000-cut ASMR crunch from 1 to 10 🎧👇 Top comment gets sliced tomorrow!`,
-    `Most people don't expect the final 1,000-cut collapse 🤯 Drop the next object you want sliced 👇`,
+    `Did you guess what was inside this ${objName} before 0:03? 🤔 Team Cake 🍰 or Team Crystal 💎? Comment below 👇`,
+    `Wait for the 1,000-cut collapse at the end 🎧🔥 Rate this ${objName} 1–10 — highest request gets sliced tomorrow! 👇`,
+    `Sound ON or OFF? 👀 Comment ONE crazy object you want sliced next and I'll render the top reply! 🔪👇`,
   ];
   return prompts[hash % prompts.length];
 }
@@ -148,9 +148,9 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
 
   let creationId = null;
 
-  // Pick a vibrant mid-slice cover frame (~4.3s on 17.5s loops, right when Round 1 opens the colorful solid interior!)
+  // Pick a vibrant mid-slice cover frame (~3.6s on 13.5s loops, right when Round 1 opens the colorful solid interior!)
   const thumbOffsetMs = Math.round(
-    Math.min(5400, Math.max(3600, Number(manifest.durationSec || 17.6) * 245))
+    Math.min(4800, Math.max(2800, Number(manifest.durationSec || 13.5) * 265))
   );
 
   if (videoUrl) {

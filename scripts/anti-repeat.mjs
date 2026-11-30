@@ -35,6 +35,8 @@ const STOPWORDS = new Set([
   'kineticsand', '3danimation', 'reels', 'shorts', 'viral',
   'ball', 'bola', 'cube', 'cubo', 'rock', 'ring', 'hollo', 'clay', 'colorful', 'seeded', 'segment', 'radial',
   'incandescent', 'arco', 'iris', 'magico', 'ouro', 'barra', 'gelo', 'fresco', 'ametista', 'bilhar',
+  'poly', 'obja', 'gso', 'quat', 'smith', 'nasa', 'fish', 'kenney', 'abo', 'os3a', 'ph', 'glb', 'gltf',
+  'lowpoly', 'stylized', 'animated', 'model', 'action', 'figure', 'scene',
 ]);
 
 // Canonical concept aliases (PT + EN + variations -> single canonical family token)

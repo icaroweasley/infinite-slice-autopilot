@@ -17,7 +17,6 @@ export const CURATED_3D_MODELS = [
   // === POLY HAVEN & KHRONOS STUDIO-SCANNED PHOTOREALISTIC CLASSICS ===
   { source: 'polyhaven', assetId: 'rubber_duck_toy', slug: '3d-yellow-rubber-duck', englishName: 'Yellow Rubber Duck', interiorStyle: 'cake-rainbow', soundProfile: 'culinary', priority: 10 },
   { source: 'polyhaven', assetId: 'croissant', slug: '3d-flaky-golden-croissant', englishName: 'Flaky Golden Croissant', interiorStyle: 'croissant-pastry', soundProfile: 'culinary', priority: 10 },
-  { source: 'polyhaven', assetId: 'bananas', slug: '3d-ripe-yellow-bananas', englishName: 'Ripe Yellow Bananas', interiorStyle: 'banana', soundProfile: 'culinary', priority: 10 },
   { source: 'polyhaven', assetId: 'lemon', slug: '3d-juicy-yellow-lemon', englishName: 'Juicy Yellow Lemon', interiorStyle: 'citrus-lemon', soundProfile: 'culinary', rotateZ: Math.PI / 2, priority: 10 },
   { source: 'polyhaven', assetId: 'treasure_chest', slug: '3d-pirate-treasure-chest', englishName: 'Pirate Treasure Chest', interiorStyle: 'treasure-gold', soundProfile: 'metal', priority: 10 },
   { source: 'polyhaven', assetId: 'Camera_01', slug: '3d-vintage-slr-camera', englishName: 'Vintage SLR Camera', interiorStyle: 'tech-pcb', soundProfile: 'tech', priority: 10 },
@@ -108,7 +107,7 @@ export const CURATED_3D_MODELS = [
 ];
 
 // Global anti-boring architectural/flat/box/vitamin/coral filters for dynamic 35,000+ catalog harvesting!
-const GLOBAL_SKIP_RE = /(wall|floor|ground|tile|road|street|path|fence|gate|door|window|roof|pillar|column|beam|stair|step|bridge|arch|tree|bush|grass|branch|shrub|vine|cliff|terrain|landscape|map\b|room|cubicle|curtain|rug|carpet|bed\b|mattress|sofa|couch|shelf|cabinet|desk|table|chair|bench|stool|frame|poster|wall art|print|sign|panel|banner|flag|wire|cable|pipe|pole|post|scaffold|trash|bag\b|carton|box\b|pack\b|kit\b|set\b|cartridge|ink\b|supplement|vitamin|pill|capsule|softgel|tocopherol|borage|jarrow|omega|calcium|magnesium|zinc|protein|biotin|collagen|melatonin|turmeric|extract|complex|formula|probiotic|glucosamine|chondroitin|lutein|coq10|mastic|htp|soy\b|herb|dietary|relief|care\b|lotion|shampoo|detergent|bleach|cleaner|wipes|diaper|towel|washcloth|paper|binder|folder|shredder|puzzle|calendar|card|dvd|cd\b|acropora|montipora|porites|pocillopora|stylophora|coral|reef|excavation|specimen|holotype|paratype|fragment|sherd|vertebra|femur|tibia|humerus|jaw|mandible|tooth|molar|phalanx|rib\b|pelvis|scapula|nebula|debris|part\b|stud|corner|edge|border|platform|pedestal|sky|cloud|water|pond|river|lake|saucer|organizer|rack|antislip|assortment|pencil_case|lunch_box|memo|menu|blocks|construction|sorting_board)/i;
+const GLOBAL_SKIP_RE = /(wall|floor|ground|tile|road|street|path|fence|gate|door|window|roof|pillar|column|beam|stair|step|bridge|arch|tree|bush|grass|branch|shrub|vine|cliff|terrain|landscape|map\b|room|cubicle|curtain|rug|carpet|bed\b|mattress|sofa|couch|shelf|cabinet|desk|table|chair|bench|stool|frame|poster|wall art|print|sign|panel|banner|flag|wire|cable|pipe|pole|post|scaffold|trash|bag\b|carton|box\b|pack\b|kit\b|set\b|cartridge|ink\b|supplement|vitamin|pill|capsule|softgel|tocopherol|borage|jarrow|omega|calcium|magnesium|zinc|protein|biotin|collagen|melatonin|turmeric|extract|complex|formula|probiotic|glucosamine|chondroitin|lutein|coq10|mastic|htp|soy\b|herb|dietary|relief|care\b|lotion|shampoo|detergent|bleach|cleaner|wipes|diaper|towel|washcloth|paper|binder|folder|shredder|puzzle|calendar|card|dvd|cd\b|acropora|montipora|porites|pocillopora|stylophora|coral|reef|excavation|specimen|holotype|paratype|fragment|sherd|vertebra|femur|tibia|humerus|jaw|mandible|tooth|molar|phalanx|rib\b|pelvis|scapula|nebula|debris|part\b|stud|corner|edge|border|platform|pedestal|sky|cloud|water|pond|river|lake|saucer|organizer|rack|antislip|assortment|pencil_case|lunch_box|memo|menu|blocks|construction|sorting_board|download|stylized.*scene|bones.*demo|damaged.*hands|baba\s*yaga|concerto|scope.?small|bananas|dispenser)/i;
 
 const POLYHAVEN_SKIP_RE = new RegExp(GLOBAL_SKIP_RE.source + '|chandelier|aircon|stove|fridge|wheelchair|crutch|broom|ladder|hose|crate|barrel|pallet|plant|pot_0', 'i');
 
@@ -198,7 +197,10 @@ async function fetchHfDataset(repo, { tag, limit = 80, filterFn, sortFn, priorit
   const out = [];
   const url = `https://huggingface.co/datasets/${repo}/resolve/main/metadata.jsonl`;
   const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
-  if (!res.ok) return out;
+  if (!res.ok) {
+    console.warn(`[model-fetcher] ${repo} HTTP ${res.status}`);
+    return out;
+  }
   const txt = await res.text();
   const lines = txt.trim().split('\n').filter(Boolean);
 
@@ -309,15 +311,23 @@ const DYNAMIC_MEGA_SOURCES = [
     name: 'google-poly',
     fetch: (idx, limit) => fetchHfDataset('codepawl/google-poly-glb', {
       tag: 'poly',
-      limit,
-      priority: 8,
+      limit: Math.max(limit, 120),
+      priority: 9,
       filterFn: (r) => {
         const t = `${r.title || ''}`;
         if (GLOBAL_SKIP_RE.test(t)) return false;
-        if ((r.likes || 0) < 45 && !r.curated) return false;
-        return /^(food|animals|objects|tech|transport|art|people)$/i.test(r.category || '');
+        // Skip non-English / non-Latin titles so English hooks & captions always read crisply
+        if (!/[a-zA-Z]{3,}/.test(t)) return false;
+        const kind = (r.kind || r.category || '').toLowerCase();
+        if (kind === 'food') return (r.likes || 0) >= 8 || Boolean(r.curated);
+        if ((r.likes || 0) < 25 && !r.curated) return false;
+        return /^(food|animals|objects|tech|transport|art)$/i.test(kind);
       },
-      sortFn: (a, b) => (b.likes || 0) - (a.likes || 0),
+      sortFn: (a, b) => {
+        const aFood = (a.kind || a.category) === 'food' ? 40 : 0;
+        const bFood = (b.kind || b.category) === 'food' ? 40 : 0;
+        return (bFood + (b.likes || 0)) - (aFood + (a.likes || 0));
+      },
     }, idx),
   },
   {
@@ -421,9 +431,9 @@ const DYNAMIC_MEGA_SOURCES = [
   },
 ];
 
-const VIRAL_FOOD_RE = /cake|cupcake|donut|doughnut|cookie|brownie|ice.?cream|waffle|pancake|croissant|bagel|burger|pizza|sushi|taco|ramen|noodle|cheese|steak|salmon|bacon|egg|apple|mango|peach|cherry|berry|strawberry|pineapple|melon|watermelon|banana|pear|orange|lemon|lime|avocado|pumpkin|bread|pie|muffin|pretzel|candy|chocolate|honey|popcorn|fries|hotdog|sandwich|fruit|food|pastry|gelato|sorbet|pudding|macaron|tart/i;
-const VIRAL_ICON_RE = /gold|treasure|crown|gem|diamond|crystal|ruby|emerald|amethyst|rainbow|dragon|dino|triceratops|shark|whale|alien|robot|mario|yoshi|thor|hulk|android|fire.?truck|sports.?car|rocket|genie|coin|money|cash|duck|cat|dog|panda|bear|lion|frog|penguin|octopus|turtle|pokemon|pokeball|pikachu|unicorn|phoenix|sword|katana/i;
-const MUTED_VINTAGE_RE = /vintage|antique|retro|camera|camcorder|cassette|microwave|television|crt|laptop|binoculars|gas.?mask|extinguisher|register|megaphone|lighter|compass|bust|statue|wooden|train|bunny.?racer|toaster|typewriter|gramophone|telephone|wrench|drill|hammer|tool|shoe|sneaker|boot/i;
+const VIRAL_FOOD_RE = /\b(cake|cupcake|donut|doughnut|cookie|brownie|ice.?cream|waffle|pancake|croissant|bagel|burger|cheeseburger|pizza|sushi|taco|ramen|noodle|cheese|steak|salmon|bacon|egg|apple|mango|peach|cherry|cherries|berry|strawberry|pineapple|melon|watermelon|banana|pear|orange|lemon|lime|avocado|pumpkin|bread|pie|muffin|pretzel|candy|chocolate|honey|popcorn|fries|hotdog|hot.?dog|sandwich|fruit|food|pastry|gelato|sorbet|pudding|macaron|tart|mushroom|cupcake|taco|bento)\b/i;
+const VIRAL_ICON_RE = /\b(gold|treasure|crown|gem|diamond|crystal|ruby|emerald|amethyst|rainbow|dragon|dino|triceratops|shark|whale|alien|robot|mario|yoshi|thor|hulk|android|fire.?truck|sports.?car|rocket|genie|coin|money|cash|duck|cat|dog|panda|bear|lion|frog|penguin|octopus|turtle|pokemon|pokeball|pikachu|unicorn|phoenix|sword|katana)\b/i;
+const MUTED_VINTAGE_RE = /vintage|antique|retro|camera|camcorder|cassette|microwave|television|crt|laptop|binoculars|gas.?mask|extinguisher|register|megaphone|lighter|compass|bust|statue|wooden|train|bunny.?racer|toaster|typewriter|gramophone|telephone|wrench|drill|hammer|tool|shoe|sneaker|boot|lampara|lámpara|lamp\b|rivet\b/i;
 
 function computeViralThumbStopScore(item) {
   const txt = `${item.englishName || ''} ${item.assetId || ''} ${item.slug || ''} ${item.glbPath || ''}`;

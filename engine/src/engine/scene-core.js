@@ -134,6 +134,7 @@ export class InfiniteSliceEngine {
     this.currentEnvPrompt = '';
     this.handleText = '@atomslice3d';
     this.chapterLabel = '';
+    this.hookText = '';
     this.showHud = true;
     this.ctaOutro = null;
     this.ctaActive = false;
@@ -201,6 +202,7 @@ export class InfiniteSliceEngine {
     envPrompt = '',
     handle = '@cubiccutlab',
     chapterLabel = '',
+    hookText = '',
     width = 1080,
     height = 1920,
     rounds = [10, 50, 100, 250, 500, 1000],
@@ -211,6 +213,7 @@ export class InfiniteSliceEngine {
     this.setResolution(width, height);
     this.setHandle(handle);
     this.chapterLabel = (chapterLabel || '').trim();
+    this.hookText = (hookText || '').trim();
     this.showHud = showHud;
     this.ctaOutro = (ctaOutro && ctaOutro.enabled) ? ctaOutro : null;
     this.ctaActive = false;
@@ -564,7 +567,9 @@ export class InfiniteSliceEngine {
         }
       }
 
-      const effectiveWait = hasCta ? Math.max(round.settleWait, ctaDelay + ctaDur) : round.settleWait;
+      const isIntermediateFast = !isFinalRound && round.settleWait < 1.1;
+      const baseWait = isIntermediateFast ? Math.max(0.42, round.settleWait * 0.55) : round.settleWait;
+      const effectiveWait = hasCta ? Math.max(baseWait, ctaDelay + ctaDur) : baseWait;
       if (this.settleTimer >= effectiveWait) {
         if (this.autoSequence) {
           if (this.roundIndex < this.rounds.length - 1) {
@@ -670,6 +675,34 @@ export class InfiniteSliceEngine {
       ctx.strokeText(this.handleText, W * 0.5, handleY);
       ctx.fillStyle = 'rgba(255, 255, 255, 0.86)';
       ctx.fillText(this.handleText, W * 0.5, handleY);
+    }
+
+    // 2.8s Opening Scroll-Stop Hook Pill on Short-Form Reels/Shorts (works even with sound OFF!)
+    if (this.hookText && this.simTime < 2.85) {
+      const fadeIn = Math.min(1, this.simTime / 0.18);
+      const fadeOut = this.simTime > 2.45 ? Math.max(0, 1 - (this.simTime - 2.45) / 0.40) : 1;
+      const pop = this.simTime < 0.35 ? 0.90 + 0.10 * Math.sin((this.simTime / 0.35) * Math.PI * 0.5) : 1.0;
+      ctx.save();
+      ctx.globalAlpha = fadeIn * fadeOut;
+      ctx.translate(W * 0.5, 212 * s);
+      ctx.scale(pop, pop);
+      ctx.font = `900 ${Math.round(17.5 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+      const tw = ctx.measureText(this.hookText).width;
+      const pw = Math.min(W * 0.86, tw + 34 * s);
+      const ph = 38 * s;
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.36)';
+      ctx.shadowBlur = 12 * s;
+      ctx.shadowOffsetY = 4 * s;
+      this._drawRoundedRect(ctx, -pw * 0.5, -ph * 0.5, pw, ph, 19 * s);
+      ctx.fillStyle = '#ffe047';
+      ctx.fill();
+      ctx.shadowBlur = 0;
+      ctx.lineWidth = 2.5 * s;
+      ctx.strokeStyle = '#ffffff';
+      ctx.stroke();
+      ctx.fillStyle = '#0f172a';
+      ctx.fillText(this.hookText, 0, 1 * s, pw - 20 * s);
+      ctx.restore();
     }
 
     // Reels / TikTok / YouTube Shorts Safe Zone:

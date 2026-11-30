@@ -15,9 +15,9 @@ on:
         type: boolean
         default: false
       slots:
-        description: 'Number of 3D objects to slice (default 12 = ~11 min)'
+        description: 'Number of 3D objects to slice (default 13 = ~12 min, resilient to 1-2 QA skips)'
         type: string
-        default: '12'
+        default: '13'
 
 permissions:
   contents: write
@@ -88,16 +88,16 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
         run: npm ci || npm install
 
-      - name: Plan 12 Non-Repeated 3D Objects + Backup Candidates
+      - name: Plan 13 Non-Repeated 3D Objects + 4 Backup Candidates Each
         id: plan
         if: steps.guard.outputs.skip != 'true'
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
-          SLOTS="${{ inputs.slots || '12' }}"
-          node scripts/longform-plan.mjs --slots "$SLOTS" --backups 2 --width 1280 --height 720 --fps 60 --rounds 10,50,100,250,500,1000 --scale 0.85 --out output/longform/plan.json
-          MATRIX=$(node -e "const n = Math.max(1, Math.min(20, Number('$SLOTS') || 12)); console.log(JSON.stringify(Array.from({length:n},(_,i)=>i+1)));")
+          SLOTS="${{ inputs.slots || '13' }}"
+          node scripts/longform-plan.mjs --slots "$SLOTS" --backups 4 --width 1280 --height 720 --fps 60 --rounds 10,50,100,250,500,1000 --scale 0.85 --out output/longform/plan.json
+          MATRIX=$(node -e "const n = Math.max(1, Math.min(20, Number('$SLOTS') || 13)); console.log(JSON.stringify(Array.from({length:n},(_,i)=>i+1)));")
           echo "slot_matrix=$MATRIX" >> "$GITHUB_OUTPUT"
 
       - name: Upload episode plan artifact
@@ -116,7 +116,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 12
+      max-parallel: 13
       matrix:
         slot: ${{ fromJson(needs.plan.outputs.slot_matrix) }}
     steps:
@@ -196,6 +196,7 @@ jobs:
           fi
 
       - name: Upload Thumbnail & Manifest Preview Artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: longform-episode-summary
