@@ -3834,6 +3834,62 @@
           "url": "https://www.youtube.com/shorts/ISRfAmiI1P0"
         }
       }
+    },
+    {
+      "id": "slice-1796077183054",
+      "createdAt": "2026-11-30T22:19:43.054Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:cactus-wren-6b7ul6melrj",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.207,
+      "slug": "3d-poly-cactus-wren-6b7ul6melrj",
+      "name": "Cactus Wren",
+      "englishName": "Cactus Wren",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Rose pink marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Cactus Wren [hf:poly:cactus-wren-6b7ul6melrj | interior=matcha-cream] | blade=Mint frosted crystal butcher cleaver | board=Rose pink marble slab with gold veins | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 6561429,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-cactus-wren-6b7ul6melrj-emerald-botanical-ceramic-fluted-2026-11-30T22-11-09.mp4",
+      "caption": "Is this Cactus Wren real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-30T22:20:29.467Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870330364684267",
+        "mediaId": "18032200601862345",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870330364684267",
+        "firstCommentId": "18121435385018028",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1161280099993758",
+          "postId": "122107387479557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1161280099993758/",
+          "firstCommentId": null
+        },
+        "caption": "Is this Cactus Wren real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "V-lIpcZr1RY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/V-lIpcZr1RY"
+        }
+      }
     }
   ]
 }
