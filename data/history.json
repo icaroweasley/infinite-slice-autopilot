@@ -3058,6 +3058,54 @@
         },
         "caption": "You won't believe what's hidden inside this Vintage Camcorder at 1,000 cuts! 📹⚡\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
       }
+    },
+    {
+      "id": "slice-1796010898518",
+      "createdAt": "2026-11-30T03:54:58.518Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "polyhaven",
+      "modelAssetId": "vintage_oil_lamp",
+      "interiorStyle": "treasure-gold",
+      "solidRatio": 0.1973,
+      "slug": "3d-genie-oil-lamp",
+      "name": "Antique Genie Lamp",
+      "englishName": "Antique Genie Lamp",
+      "cutterId": "custom",
+      "cutterPrompt": "Laser-forged glowing emerald glass chef knife with solid gold bolster",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep royal blue lapis lazuli slab with inlaid golden brass geometric patterns",
+      "envId": "custom",
+      "envPrompt": "Vibrant magenta and warm canary yellow dual-tone studio backdrop with dramatic archway lighting",
+      "conceptSummary": "Antique Genie Lamp [polyhaven:vintage_oil_lamp | interior=treasure-gold] | blade=Laser-forged glowing emerald glass chef knife with solid gold bolster | board=Deep royal blue lapis lazuli slab with inlaid golden brass geometric patterns | studio=Vibrant magenta and warm canary yellow dual-tone studio backdrop with dramatic archway lighting",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 4418702,
+      "durationSec": 18.583,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-genie-oil-lamp-vibrant-magenta-and-warm-canary--2026-11-30T03-48-55.mp4",
+      "caption": "You won't believe what's hiding inside this Genie Lamp at 1,000 cuts! 🧞‍♂️✨\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-30T03:55:46.271Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870173707684267",
+        "mediaId": "18120889979469495",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870173707684267",
+        "firstCommentId": "17956450452319943",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2197399037853586",
+          "postId": "122106599841557835"
+        },
+        "caption": "You won't believe what's hiding inside this Genie Lamp at 1,000 cuts! 🧞‍♂️✨\n\nSend this to someone who needs 17 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation"
+      }
     }
   ]
 }
