@@ -677,10 +677,10 @@ export class InfiniteSliceEngine {
       ctx.fillText(this.handleText, W * 0.5, handleY);
     }
 
-    // 2.8s Opening Scroll-Stop Hook Pill on Short-Form Reels/Shorts (works even with sound OFF!)
-    if (this.hookText && this.simTime < 2.85) {
-      const fadeIn = Math.min(1, this.simTime / 0.18);
-      const fadeOut = this.simTime > 2.45 ? Math.max(0, 1 - (this.simTime - 2.45) / 0.40) : 1;
+    // 2.35s Opening Scroll-Stop Hook Pill on Short-Form Reels/Shorts (works even with sound OFF!)
+    if (this.hookText && this.simTime < 2.35) {
+      const fadeIn = Math.min(1, this.simTime / 0.16);
+      const fadeOut = this.simTime > 1.95 ? Math.max(0, 1 - (this.simTime - 1.95) / 0.40) : 1;
       const pop = this.simTime < 0.35 ? 0.90 + 0.10 * Math.sin((this.simTime / 0.35) * Math.PI * 0.5) : 1.0;
       ctx.save();
       ctx.globalAlpha = fadeIn * fadeOut;

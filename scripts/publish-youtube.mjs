@@ -42,11 +42,11 @@ export function buildYouTubeMetadata(manifest, config) {
   const handle = manifest.handle || config.brand?.handle || '@atomslice3d';
   const cubesTag = compactCubes ? `${compactCubes} Cubes! ` : '';
 
-  // Data-backed viral Shorts title formulas (top channel performers: 2,000 - 3,500+ views!)
+  // Data-backed viral Shorts title formulas: our #1 (15.4K) & #2 (8.7K) both use "10 → 1,000 Cuts on..." + cube count!
   const titles = [
     `10 → ${maxCuts} Cuts on ${aAn} ${objName}! ${cubesTag}🤯 #shorts #asmr #satisfying`,
-    `Wait for the inside of this ${objName} 😳🔪 ${maxCuts} Cuts #shorts #asmr #satisfying`,
     `Slicing ${aAn} ${objName} ${maxCuts} Times! ${cubesTag}🔊 #shorts #asmr #satisfying`,
+    `10 → ${maxCuts} Cuts on ${aAn} ${objName}! Wait for the Crunch 🎧 #shorts #asmr #satisfying`,
   ];
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   let title = titles[hash % titles.length];
@@ -90,7 +90,7 @@ export function buildYouTubeMetadata(manifest, config) {
     'atomslice3d',
   ];
 
-  const tiktokCaption = `Wait for the inside of this ${objName} 😳🔪 ${maxCuts} cuts${compactCubes ? ` = ${compactCubes} cubes` : ''} #oddlysatisfying #asmr #3dart #satisfying #fyp`;
+  const tiktokCaption = `10 → ${maxCuts} cuts on ${aAn} ${objName}!${compactCubes ? ` ${compactCubes} cubes 🤯` : ''} #oddlysatisfying #asmr #3dart #satisfying #fyp`;
 
   return { title, description, tags, tiktokCaption };
 }

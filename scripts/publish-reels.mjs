@@ -54,14 +54,14 @@ export function buildEnglishCaption(manifest, config) {
     `Wait until you see what's inside this ${objName} at ${maxCuts} cuts 😳🔪`,
     `10 → ${maxCuts} cuts on ${aAn} ${objName} = ${compactCubes} micro-cubes 🤯🔊`,
     `Headphones ON 🎧 Slicing ${aAn} ${objName} ${maxCuts} times into dust 🔪✨`,
-    `Is this ${objName} real or CAKE? Wait for 0:06 👀✨`,
+    `Is this ${objName} real or CAKE? Wait for 0:04 👀✨`,
   ];
   const hook = hooks[hash % hooks.length];
 
   const ctas = [
     `Rate that final 1,000-cut crunch 1–10 👇`,
     `Drop 1 object below — top comment gets sliced tomorrow 👇`,
-    `Send this to someone who needs 17 seconds of instant stress relief 😌↗️`,
+    `Send this to someone who needs 13 seconds of instant stress relief 😌↗️`,
     `Did you guess what was inside before 0:04? Comment YES or NO 👇`,
   ];
   const cta = ctas[(hash + 1) % ctas.length];
@@ -70,11 +70,38 @@ export function buildEnglishCaption(manifest, config) {
   return `${hook}\n\n${cta}\n\n${hashtags}`;
 }
 
+export function buildFacebookCaption(manifest) {
+  const objName = manifest.englishName || manifest.name || 'Impossible Object';
+  const aAn = articleFor(objName);
+  const maxCuts = Math.max(...(manifest.rounds || [1000])).toLocaleString('en-US');
+  const compactCubes = formatCompactCubes(manifest.maxCubes);
+  const cubesInfo = compactCubes ? ` (${compactCubes} Micro-Cubes)` : '';
+  const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
+
+  const hooks = [
+    `10 → ${maxCuts} Cuts on ${aAn} ${objName}${cubesInfo} 🤯🔊 Wait for the final 1,000-cut crunch!`,
+    `Slicing ${aAn} ${objName} ${maxCuts} Times!${cubesInfo} 🔪✨ Oddly Satisfying 3D ASMR`,
+    `Wait until you see the inside of this ${objName} at ${maxCuts} cuts! 😳🍰 60 FPS 3D ASMR`,
+  ];
+  const hook = hooks[hash % hooks.length];
+
+  const prompts = [
+    `Rate that 1,000-cut collapse 1–10 below! Follow for daily 60 FPS slices 👇`,
+    `What object should we slice 1,000 times next? Top comment wins! 👇`,
+  ];
+  const prompt = prompts[(hash + 1) % prompts.length];
+
+  return {
+    title: `10 → ${maxCuts} Cuts on ${aAn} ${objName}!${cubesInfo} 🤯`.slice(0, 100),
+    description: `${hook}\n\n${prompt}\n\n#OddlySatisfying #ASMR #Satisfying #3DAnimation #Infiniteslice`,
+  };
+}
+
 export function buildInstagramFirstComment(manifest) {
   const objName = manifest.englishName || manifest.name || 'this';
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   const prompts = [
-    `Did you guess what was inside this ${objName} before 0:03? 🤔 Team Cake 🍰 or Team Crystal 💎? Comment below 👇`,
+    `Cake 🍰, Crystal 💎, or Gold ✨ — did you guess what was inside this ${objName} before 0:03? Vote below! 👇`,
     `Wait for the 1,000-cut collapse at the end 🎧🔥 Rate this ${objName} 1–10 — highest request gets sliced tomorrow! 👇`,
     `Sound ON or OFF? 👀 Comment ONE crazy object you want sliced next and I'll render the top reply! 🔪👇`,
   ];
@@ -148,9 +175,9 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
 
   let creationId = null;
 
-  // Pick a vibrant mid-slice cover frame (~3.6s on 13.5s loops, right when Round 1 opens the colorful solid interior!)
+  // Pick a vibrant mid-slice cover frame (~3.5s on 12.6s loops, right when Round 1/2 opens the colorful solid interior!)
   const thumbOffsetMs = Math.round(
-    Math.min(4800, Math.max(2800, Number(manifest.durationSec || 13.5) * 265))
+    Math.min(4800, Math.max(2600, Number(manifest.durationSec || 12.6) * 280))
   );
 
   if (videoUrl) {
@@ -327,7 +354,7 @@ async function resolveFacebookPageCredentials() {
  * Publishes the exact same 9:16 MP4 directly to the linked Facebook Page as a native Facebook Reel
  * using Meta's official 3-phase /{page-id}/video_reels API (start -> rupload -> finish).
  */
-export async function publishFacebookReel({ videoPath, caption }) {
+export async function publishFacebookReel({ videoPath, manifest = {}, caption, title }) {
   const creds = await resolveFacebookPageCredentials();
   if (!creds) {
     console.log(
@@ -335,6 +362,10 @@ export async function publishFacebookReel({ videoPath, caption }) {
     );
     return { status: 'skipped' };
   }
+
+  const fbMeta = buildFacebookCaption(manifest);
+  const fbDescription = caption || fbMeta.description;
+  const fbTitle = title || fbMeta.title;
 
   const { pageId, pageToken, pageName } = creds;
   const apiBase = 'https://graph.facebook.com/v21.0';
@@ -391,16 +422,19 @@ export async function publishFacebookReel({ videoPath, caption }) {
     }
 
     // Phase 3: finish & publish
+    const finishParams = {
+      upload_phase: 'finish',
+      video_id: videoId,
+      video_state: 'PUBLISHED',
+      description: fbDescription,
+      access_token: pageToken,
+    };
+    if (fbTitle) finishParams.title = fbTitle;
+
     const finishRes = await fetch(`${apiBase}/${pageId}/video_reels`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({
-        upload_phase: 'finish',
-        video_id: videoId,
-        video_state: 'PUBLISHED',
-        description: caption,
-        access_token: pageToken,
-      }),
+      body: new URLSearchParams(finishParams),
     });
     const finishJson = await finishRes.json();
     if (!finishRes.ok || finishJson.error) {
@@ -413,8 +447,38 @@ export async function publishFacebookReel({ videoPath, caption }) {
       throw lastErr;
     }
 
-    console.log(`[publish-fb] Facebook Page Reel PUBLISHED on "${pageName}"! videoId=${videoId}`);
-    return { status: 'published', pageId, pageName, videoId, postId: finishJson.post_id || null };
+    const postId = finishJson.post_id || null;
+    let permalinkUrl = null;
+    try {
+      const infoRes = await fetch(`${apiBase}/${videoId}?fields=permalink_url&access_token=${encodeURIComponent(pageToken)}`);
+      const infoJson = await infoRes.json();
+      if (infoJson.permalink_url) permalinkUrl = `https://www.facebook.com${infoJson.permalink_url}`;
+    } catch {}
+
+    // Auto-post engaging 1st comment on Facebook Page Reel to trigger early comment velocity
+    let firstCommentId = null;
+    const commentTarget = postId || videoId;
+    try {
+      const fbCommentText = buildInstagramFirstComment(manifest);
+      const cRes = await fetch(`${apiBase}/${commentTarget}/comments`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({
+          message: fbCommentText,
+          access_token: pageToken,
+        }),
+      });
+      const cJson = await cRes.json();
+      if (cRes.ok && cJson.id) {
+        firstCommentId = cJson.id;
+        console.log(`[publish-fb] Auto-posted 1st engagement comment on FB Reel (${firstCommentId})`);
+      }
+    } catch (cErr) {
+      console.warn(`[publish-fb] 1st comment skipped: ${cErr.message}`);
+    }
+
+    console.log(`[publish-fb] Facebook Page Reel PUBLISHED on "${pageName}"! videoId=${videoId}${permalinkUrl ? ` (${permalinkUrl})` : ''}`);
+    return { status: 'published', pageId, pageName, videoId, postId, permalinkUrl, firstCommentId };
   }
   throw lastErr || new Error('Facebook Reel upload failed');
 }
@@ -435,6 +499,7 @@ export async function publishReel({ videoPath, manifestPath, dryRun = false, cap
     : { videoFile: path.relative(ROOT, absVideo), englishName: path.basename(absVideo, '.mp4') };
 
   const caption = captionOverride || buildEnglishCaption(manifest, cfg);
+  const fbMeta = buildFacebookCaption(manifest);
   if (!dryRun && !process.env.N8N_WEBHOOK_URL && !process.env.IG_ACCESS_TOKEN) {
     throw new Error(
       'Publishing failed: neither IG_ACCESS_TOKEN nor N8N_WEBHOOK_URL is set. ' +
@@ -446,9 +511,11 @@ export async function publishReel({ videoPath, manifestPath, dryRun = false, cap
   if (mode === 'dry-run') {
     console.log('\n[publish] === DRY-RUN PREVIEW (No credentials configured or --dry-run set) ===');
     console.log(`Video:   ${absVideo} (${(fs.statSync(absVideo).size / (1024 * 1024)).toFixed(2)} MB)`);
-    console.log(`Caption:\n---\n${caption}\n---`);
+    console.log(`IG Caption:\n---\n${caption}\n---`);
+    console.log(`FB Title:   ${fbMeta.title}`);
+    console.log(`FB Caption:\n---\n${fbMeta.description}\n---`);
     console.log('To publish live, add N8N_WEBHOOK_URL or IG_USER_ID + IG_ACCESS_TOKEN to .env.\n');
-    return { provider: 'dry-run', caption, videoPath: absVideo };
+    return { provider: 'dry-run', caption, fbMeta, videoPath: absVideo };
   }
 
   const result = mode === 'n8n'
@@ -459,7 +526,12 @@ export async function publishReel({ videoPath, manifestPath, dryRun = false, cap
   let facebook = null;
   if (crosspostFacebook && mode === 'meta-graph') {
     try {
-      facebook = await publishFacebookReel({ videoPath: absVideo, caption });
+      facebook = await publishFacebookReel({
+        videoPath: absVideo,
+        manifest,
+        caption: captionOverride || fbMeta.description,
+        title: fbMeta.title,
+      });
     } catch (fbErr) {
       console.error(`[publish-fb] Facebook Page cross-post warning (IG post succeeded): ${fbErr.message}`);
       facebook = { status: 'error', error: fbErr.message };
