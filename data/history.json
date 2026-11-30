@@ -3778,6 +3778,62 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796056207833",
+      "createdAt": "2026-11-30T16:30:07.833Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:toilet-1xudt9ervxm",
+      "interiorStyle": "treasure-gold",
+      "solidRatio": 0.1737,
+      "slug": "3d-poly-toilet-1xudt9ervxm",
+      "name": "Pristine White Toilet",
+      "englishName": "Pristine White Toilet",
+      "cutterId": "custom",
+      "cutterPrompt": "Iridescent rainbow obsidian cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Vibrant orange Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Electric magenta futuristic vaporwave studio",
+      "conceptSummary": "Pristine White Toilet [hf:poly:toilet-1xudt9ervxm | interior=treasure-gold] | blade=Iridescent rainbow obsidian cleaver | board=Vibrant orange Venetian terrazzo stone slab | studio=Electric magenta futuristic vaporwave studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 6795238,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-toilet-1xudt9ervxm-electric-magenta-futuristic-vapo-2026-11-30T16-18-33.mp4",
+      "caption": "Is this Toilet actually made of GOLD? 1,000 cuts to find out! 🚽✨\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-11-30T16:30:55.195Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870285514684267",
+        "mediaId": "18659633854060599",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870285514684267",
+        "firstCommentId": "18081193880453465",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1463794308567571",
+          "postId": "122107162011557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1463794308567571/",
+          "firstCommentId": null
+        },
+        "caption": "Is this Toilet actually made of GOLD? 1,000 cuts to find out! 🚽✨\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "ISRfAmiI1P0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/ISRfAmiI1P0"
+        }
+      }
     }
   ]
 }
