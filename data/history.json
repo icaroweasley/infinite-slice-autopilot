@@ -3890,6 +3890,62 @@
           "url": "https://www.youtube.com/shorts/V-lIpcZr1RY"
         }
       }
+    },
+    {
+      "id": "slice-1796098589638",
+      "createdAt": "2026-12-01T04:16:29.638Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:pina-colada-745rs-a0fem",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.1602,
+      "slug": "3d-poly-pina-colada-745rs-a0fem",
+      "name": "Tropical Piña Colada",
+      "englishName": "Tropical Piña Colada",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold heavy butcher cleaver with polished teak handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Ultramarine blue terrazzo stone cutting board with white marble chips",
+      "envId": "custom",
+      "envPrompt": "Sunshine yellow grid tile studio with warm summer daylight",
+      "conceptSummary": "Tropical Piña Colada [hf:poly:pina-colada-745rs-a0fem | interior=cake-rainbow] | blade=Solid 24k gold heavy butcher cleaver with polished teak handle | board=Ultramarine blue terrazzo stone cutting board with white marble chips | studio=Sunshine yellow grid tile studio with warm summer daylight",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 5643415,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-pina-colada-745rs-a0fem-sunshine-yellow-grid-tile-studio-2026-12-01T04-10-29.mp4",
+      "caption": "What happens when you slice a Piña Colada 1,000 times? 🤯🍹\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-01T04:17:28.385Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870370915684267",
+        "mediaId": "17917848885498774",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870370915684267",
+        "firstCommentId": "18469070056184449",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2123977041570995",
+          "postId": "122107600719557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2123977041570995/",
+          "firstCommentId": null
+        },
+        "caption": "What happens when you slice a Piña Colada 1,000 times? 🤯🍹\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "5Eo0TRxh7-M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/5Eo0TRxh7-M"
+        }
+      }
     }
   ]
 }
