@@ -4649,6 +4649,62 @@
           "publicPostIds": []
         }
       }
+    },
+    {
+      "id": "slice-1796142951806",
+      "createdAt": "2026-12-01T16:35:51.806Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:popsicle-534ty-ie4jz",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.3013,
+      "slug": "3d-poly-popsicle-534ty-ie4jz",
+      "name": "Popsicle",
+      "englishName": "Popsicle",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural green Japanese bamboo cutting board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "conceptSummary": "Popsicle [hf:poly:popsicle-534ty-ie4jz | interior=matcha-cream] | blade=Translucent sapphire diamond crystal blade | board=Natural green Japanese bamboo cutting board | studio=Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 8395749,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-popsicle-534ty-ie4jz-cyberpunk-violet-neon-brushed-me-2026-12-01T16-19-43.mp4",
+      "caption": "Is this Popsicle real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-01T16:36:35.137Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870486073684267",
+        "mediaId": "18188666167424032",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870486073684267",
+        "firstCommentId": "18046738760837377",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1161185249699671",
+          "postId": "122108082657557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1161185249699671/",
+          "firstCommentId": null
+        },
+        "caption": "Is this Popsicle real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "vjMakYg5Oio",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/vjMakYg5Oio"
+        }
+      }
     }
   ]
 }
