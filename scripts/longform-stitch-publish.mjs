@@ -264,9 +264,9 @@ function buildLongFormMetadata({ episodeNumber, slots, chapters, totalDurationSe
     .filter(Boolean);
 
   const titleCandidates = [
-    `${mins}+ Min Oddly Satisfying 3D Slicing ASMR (${count} Objects, No Talking) • 1,000 Cuts #${episodeNumber}`,
+    `I Cut ${count} Objects ${(count * 1000).toLocaleString('en-US')} Times (Oddly Satisfying 3D ASMR) #${episodeNumber}`,
     `Slicing ${featured[0] || '3D Icons'}, ${featured[1] || 'Food'} & ${Math.max(1, count - 2)} More! ${mins} Min 60 FPS ASMR #${episodeNumber}`,
-    `1,000 Cuts ASMR No Talking (${mins}+ Min Sleep & Stress Relief • ${count} Objects) #${episodeNumber}`,
+    `How Many Cuts to Turn ${count} Objects Into Dust? (${mins} Min 60 FPS ASMR) #${episodeNumber}`,
   ];
   const title = titleCandidates[(episodeNumber - 1) % titleCandidates.length].slice(0, 100);
 

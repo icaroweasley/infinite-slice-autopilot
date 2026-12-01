@@ -151,12 +151,14 @@ function synthAcousticBoardChop(surface, jitter, rand, amp) {
     out[i] += clickFilt[i] * clickGain * Math.exp(-360 * t);
   }
 
-  // 3. Dry low-mid wooden thump body noise (adds warm close-mic presence)
+  // 3. Dry low-mid wooden thump body noise + percussive sub-bass chop kick (78->46 Hz drop)
   const thumpRaw = makeNoiseBurst(0.024, rand);
   const thumpFilt = filterBurst(thumpRaw, 'lowpass', 480 * jitter, 0.9);
   for (let i = 0; i < thumpFilt.length && i < len; i++) {
     const t = i / SAMPLE_RATE;
-    out[i] += thumpFilt[i] * 0.48 * Math.exp(-145 * t);
+    const subFreq = (82 - 34 * Math.min(1, t / 0.024)) * Math.min(1.08, Math.max(0.92, jitter));
+    const subKick = Math.sin(2 * Math.PI * subFreq * t) * 0.40 * Math.exp(-95 * t);
+    out[i] += thumpFilt[i] * 0.50 * Math.exp(-140 * t) + subKick;
   }
 
   for (let i = 0; i < len; i++) out[i] *= amp;
@@ -275,19 +277,19 @@ export function synthesizeAsmrWav({ durationSec, audioEvents, outputPath, seed =
 
       const jitter = 0.94 + rand() * 0.12;
       const speedPitch = sf > 16 ? 1.14 : sf > 7 ? 1.06 : 1.0;
-      const gainScale = sf > 18 ? 0.38 : sf > 8 ? 0.50 : sf > 3 ? 0.70 : 0.96;
+      const gainScale = sf > 18 ? 0.48 : sf > 8 ? 0.62 : sf > 3 ? 0.80 : 1.0;
       const pan = (rand() - 0.5) * 0.14;
       const profile = ev.soundProfile || 'culinary';
       const surface = ev.surfaceAudio || 'wood';
 
       // 1. Crisp juicy blade-through-object fibrous slice (starts slightly before impact for ultra-real foley!)
-      const sliceBuf = synthFibrousSlice(profile, ev.axis, sf, jitter * speedPitch, rand, 0.54 * gainScale);
+      const sliceBuf = synthFibrousSlice(profile, ev.axis, sf, jitter * speedPitch, rand, 0.58 * gainScale);
       const preRoll = ev.axis === 'y' ? 0 : Math.floor((sf > 10 ? 0.006 : 0.018) * SAMPLE_RATE);
       mixMono(left, right, sampleIdx - preRoll, sliceBuf, 1.0, pan);
 
-      // 2. Dry close-mic hardwood/stone cutting-board "THOCK" right on impact (vertical X & Z cuts!)
+      // 2. Dry close-mic hardwood/stone cutting-board "THOCK" + punchy kick right on impact (vertical X & Z cuts!)
       if (ev.axis !== 'y') {
-        const chopBuf = synthAcousticBoardChop(surface, jitter * speedPitch, rand, 0.68 * gainScale);
+        const chopBuf = synthAcousticBoardChop(surface, jitter * speedPitch, rand, 0.74 * gainScale);
         mixMono(left, right, sampleIdx, chopBuf, 1.0, pan * 0.45);
       }
     } else if (ev.kind === 'cascade') {
@@ -329,8 +331,19 @@ export function synthesizeAsmrWav({ durationSec, audioEvents, outputPath, seed =
           const env = t < 0.10 ? t / 0.10 : Math.exp(-4.4 * ((t - 0.10) / 0.90));
           out[i] = (body[i] * 0.72 + sparkle[i] * 0.38) * env;
         }
-        const gain = (tier === 3 ? 0.28 : 0.20) * intensity;
+        const gain = (tier === 3 ? 0.34 : 0.24) * intensity;
         mixMono(left, right, sampleIdx + Math.floor(0.012 * SAMPLE_RATE), out, gain, (rand() - 0.5) * 0.38);
+        if (tier === 3) {
+          // Dramatic low-end dust-collapse thud on final 1,000-cut explosion
+          const dropLen = Math.floor(0.18 * SAMPLE_RATE);
+          const drop = new Float32Array(dropLen);
+          for (let i = 0; i < dropLen; i++) {
+            const t = i / SAMPLE_RATE;
+            const f = 92 * Math.exp(-7.5 * t);
+            drop[i] = Math.sin(2 * Math.PI * f * t) * Math.exp(-13 * t) * 0.46;
+          }
+          mixMono(left, right, sampleIdx, drop, intensity, 0);
+        }
       }
     } else if (ev.kind === 'ctaChime') {
       const chimeBuf = synthCtaPlimChime(rand);
@@ -359,8 +372,8 @@ export function synthesizeAsmrWav({ durationSec, audioEvents, outputPath, seed =
 
   let ptr = 44;
   for (let i = 0; i < totalSamples; i++) {
-    const sL = Math.tanh(left[i] * 1.25) * 0.94;
-    const sR = Math.tanh(right[i] * 1.25) * 0.94;
+    const sL = Math.tanh(left[i] * 1.45) * 0.94;
+    const sR = Math.tanh(right[i] * 1.45) * 0.94;
     wav.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(sL * 32767))), ptr);
     wav.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(sR * 32767))), ptr + 2);
     ptr += 4;

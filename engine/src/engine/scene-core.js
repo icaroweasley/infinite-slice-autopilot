@@ -135,6 +135,7 @@ export class InfiniteSliceEngine {
     this.handleText = '@atomslice3d';
     this.chapterLabel = '';
     this.hookText = '';
+    this.commentBadge = null;
     this.showHud = true;
     this.ctaOutro = null;
     this.ctaActive = false;
@@ -203,6 +204,7 @@ export class InfiniteSliceEngine {
     handle = '@cubiccutlab',
     chapterLabel = '',
     hookText = '',
+    commentBadge = null,
     width = 1080,
     height = 1920,
     rounds = [10, 50, 100, 250, 500, 1000],
@@ -214,6 +216,7 @@ export class InfiniteSliceEngine {
     this.setHandle(handle);
     this.chapterLabel = (chapterLabel || '').trim();
     this.hookText = (hookText || '').trim();
+    this.commentBadge = commentBadge && commentBadge.text ? commentBadge : null;
     this.showHud = showHud;
     this.ctaOutro = (ctaOutro && ctaOutro.enabled) ? ctaOutro : null;
     this.ctaActive = false;
@@ -635,74 +638,140 @@ export class InfiniteSliceEngine {
     ctx.fillStyle = botGrad;
     ctx.fillRect(0, H - 280 * s, W, 280 * s);
 
-    const dotY = 48 * s;
-    const dotGap = 16 * s;
-    const startX = W * 0.5 - ((this.rounds.length - 1) * dotGap) * 0.5;
-    for (let i = 0; i < this.rounds.length; i++) {
-      ctx.beginPath();
-      const active = i === this.roundIndex;
-      const passed = i < this.roundIndex;
-      ctx.arc(startX + i * dotGap, dotY, (active ? 4.5 : 3.0) * s, 0, Math.PI * 2);
-      ctx.fillStyle = active ? '#ffffff' : passed ? 'rgba(255,255,255,0.65)' : 'rgba(255,255,255,0.24)';
-      ctx.fill();
-    }
+    const topLabel = `ROUND ${this.roundIndex + 1}/${this.rounds.length} • ${formatNumber(this.targetCuts)} CUTS`;
+    ctx.font = `900 ${Math.round(14.5 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = 4.5 * s;
+    ctx.strokeStyle = 'rgba(0, 0, 0, 0.84)';
+    ctx.strokeText(topLabel, W * 0.5, 42 * s);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(topLabel, W * 0.5, 42 * s);
 
     const cutScale = 1.0 + this.cutPulse * 0.045 + this.roundFlash * 0.10;
     ctx.save();
-    ctx.translate(W * 0.5, 102 * s);
+    ctx.translate(W * 0.5, 92 * s);
     ctx.scale(cutScale, cutScale);
-    const headline = this.displayCuts === 0 ? `${formatNumber(this.targetCuts)} CUTS` : `${formatNumber(this.displayCuts)} CUTS`;
-    ctx.font = `900 ${Math.round(52 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+    const numHeadline = formatNumber(this.displayCuts);
+    ctx.font = `900 ${Math.round(60 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
     ctx.lineJoin = 'round';
-    ctx.lineWidth = 7 * s;
-    ctx.strokeStyle = 'rgba(0, 0, 0, 0.72)';
-    ctx.strokeText(headline, 0, 0);
+    ctx.lineWidth = 8.5 * s;
+    ctx.strokeStyle = 'rgba(0, 0, 0, 0.88)';
+    ctx.strokeText(numHeadline, 0, 0);
     ctx.fillStyle = '#ffffff';
-    ctx.fillText(headline, 0, 0);
+    ctx.fillText(numHeadline, 0, 0);
+
+    ctx.font = `900 ${Math.round(20 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+    ctx.lineWidth = 5.5 * s;
+    ctx.strokeText('CUTS', 0, 42 * s);
+    ctx.fillStyle = '#ffe047';
+    ctx.fillText('CUTS', 0, 42 * s);
     ctx.restore();
 
-    if (this.displayCuts > 0 && this.displayCuts < this.targetCuts) {
-      ctx.font = `700 ${Math.round(13 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
-      ctx.fillStyle = 'rgba(255,255,255,0.72)';
-      ctx.fillText(`GOAL: ${formatNumber(this.targetCuts)} CUTS`, W * 0.5, 140 * s);
-    }
-
     if (this.handleText) {
-      ctx.font = `700 ${Math.round(17 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
-      ctx.lineWidth = 4 * s;
-      ctx.strokeStyle = 'rgba(0, 0, 0, 0.55)';
-      const handleY = this.displayCuts > 0 && this.displayCuts < this.targetCuts ? 166 * s : 150 * s;
-      ctx.strokeText(this.handleText, W * 0.5, handleY);
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.86)';
-      ctx.fillText(this.handleText, W * 0.5, handleY);
+      ctx.font = `700 ${Math.round(14 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+      ctx.lineWidth = 3.5 * s;
+      ctx.strokeStyle = 'rgba(0, 0, 0, 0.65)';
+      ctx.strokeText(this.handleText, W * 0.5, 160 * s);
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.78)';
+      ctx.fillText(this.handleText, W * 0.5, 160 * s);
     }
 
-    // 2.35s Opening Scroll-Stop Hook Pill on Short-Form Reels/Shorts (works even with sound OFF!)
-    if (this.hookText && this.simTime < 2.35) {
+    // Eye-Level Opening Question Hook ("HOW MANY CUTS TO TURN [OBJECT] INTO DUST?") + Fan Comment Bubble
+    const hookMaxDur = this.rounds.length >= 5 ? 3.25 : 2.35;
+    if (this.hookText && this.simTime < hookMaxDur) {
       const fadeIn = Math.min(1, this.simTime / 0.16);
-      const fadeOut = this.simTime > 1.95 ? Math.max(0, 1 - (this.simTime - 1.95) / 0.40) : 1;
-      const pop = this.simTime < 0.35 ? 0.90 + 0.10 * Math.sin((this.simTime / 0.35) * Math.PI * 0.5) : 1.0;
+      const fadeOut = this.simTime > (hookMaxDur - 0.42) ? Math.max(0, 1 - (this.simTime - (hookMaxDur - 0.42)) / 0.42) : 1;
+      const pop = this.simTime < 0.30 ? 0.92 + 0.08 * Math.sin((this.simTime / 0.30) * Math.PI * 0.5) : 1.0;
       ctx.save();
       ctx.globalAlpha = fadeIn * fadeOut;
       ctx.translate(W * 0.5, 212 * s);
       ctx.scale(pop, pop);
-      ctx.font = `900 ${Math.round(17.5 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
-      const tw = ctx.measureText(this.hookText).width;
-      const pw = Math.min(W * 0.86, tw + 34 * s);
-      const ph = 38 * s;
-      ctx.shadowColor = 'rgba(0, 0, 0, 0.36)';
-      ctx.shadowBlur = 12 * s;
-      ctx.shadowOffsetY = 4 * s;
-      this._drawRoundedRect(ctx, -pw * 0.5, -ph * 0.5, pw, ph, 19 * s);
-      ctx.fillStyle = '#ffe047';
-      ctx.fill();
-      ctx.shadowBlur = 0;
-      ctx.lineWidth = 2.5 * s;
-      ctx.strokeStyle = '#ffffff';
-      ctx.stroke();
-      ctx.fillStyle = '#0f172a';
-      ctx.fillText(this.hookText, 0, 1 * s, pw - 20 * s);
+      ctx.font = `900 ${Math.round(21.5 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+      ctx.lineJoin = 'round';
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.52)';
+      ctx.shadowBlur = 10 * s;
+      ctx.shadowOffsetY = 3 * s;
+
+      // Support explicit '|' split or automatic balanced 2-line wrap (Line 1 white, Line 2 bold yellow)
+      let line1 = this.hookText;
+      let line2 = '';
+      if (this.hookText.includes('|')) {
+        const parts = this.hookText.split('|').map((p) => p.trim());
+        line1 = parts[0] || '';
+        line2 = parts.slice(1).join(' ');
+      } else if (this.hookText.length > 24) {
+        const words = this.hookText.split(/\s+/);
+        const mid = Math.ceil(words.length / 2);
+        line1 = words.slice(0, mid).join(' ');
+        line2 = words.slice(mid).join(' ');
+      }
+
+      ctx.lineWidth = 6.5 * s;
+      ctx.strokeStyle = 'rgba(0, 0, 0, 0.92)';
+      if (line2) {
+        ctx.strokeText(line1, 0, -13 * s, W * 0.88);
+        ctx.fillStyle = '#ffffff';
+        ctx.fillText(line1, 0, -13 * s, W * 0.88);
+        ctx.strokeText(line2, 0, 15 * s, W * 0.88);
+        ctx.fillStyle = '#ffe047';
+        ctx.fillText(line2, 0, 15 * s, W * 0.88);
+      } else {
+        ctx.strokeText(line1, 0, 0, W * 0.88);
+        ctx.fillStyle = '#ffe047';
+        ctx.fillText(line1, 0, 0, W * 0.88);
+      }
       ctx.restore();
+
+      // Fan Comment Request Bubble ("@user: can u cut a ...?") right under hook text
+      if (this.commentBadge?.text && this.simTime >= 0.12 && this.simTime < (hookMaxDur - 0.15)) {
+        const cFadeIn = Math.min(1, (this.simTime - 0.12) / 0.18);
+        const cFadeOut = this.simTime > (hookMaxDur - 0.55) ? Math.max(0, 1 - (this.simTime - (hookMaxDur - 0.55)) / 0.40) : 1;
+        ctx.save();
+        ctx.globalAlpha = cFadeIn * cFadeOut;
+        const cUser = String(this.commentBadge.user || '@slicefan');
+        const cMsg = String(this.commentBadge.text);
+        ctx.font = `700 ${Math.round(13.5 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+        const msgW = ctx.measureText(cMsg).width;
+        ctx.font = `600 ${Math.round(11 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+        const userW = ctx.measureText(cUser).width;
+        const boxW = Math.min(W * 0.80, Math.max(msgW, userW) + 64 * s);
+        const boxH = 44 * s;
+        const bx = W * 0.5 - boxW * 0.5;
+        const by = (line2 ? 248 : 238) * s;
+
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.42)';
+        ctx.shadowBlur = 12 * s;
+        ctx.shadowOffsetY = 4 * s;
+        this._drawRoundedRect(ctx, bx, by, boxW, boxH, 12 * s);
+        ctx.fillStyle = 'rgba(18, 22, 33, 0.88)';
+        ctx.fill();
+        ctx.shadowBlur = 0;
+        ctx.lineWidth = 1.2 * s;
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.18)';
+        ctx.stroke();
+
+        // Avatar circle
+        const avX = bx + 20 * s;
+        const avY = by + boxH * 0.5;
+        ctx.beginPath();
+        ctx.arc(avX, avY, 12 * s, 0, Math.PI * 2);
+        ctx.fillStyle = this.commentBadge.color || '#6366f1';
+        ctx.fill();
+        ctx.fillStyle = '#ffffff';
+        ctx.font = `800 ${Math.round(11 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.fillText(cUser.replace('@', '').slice(0, 1).toUpperCase(), avX, avY + 0.5 * s);
+
+        ctx.textAlign = 'left';
+        const tx = avX + 18 * s;
+        ctx.fillStyle = 'rgba(203, 213, 225, 0.88)';
+        ctx.font = `600 ${Math.round(11 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+        ctx.fillText(cUser, tx, by + 13 * s, boxW - 52 * s);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = `700 ${Math.round(13.5 * s)}px "Inter", "Segoe UI", system-ui, sans-serif`;
+        ctx.fillText(cMsg, tx, by + 29 * s, boxW - 52 * s);
+        ctx.restore();
+      }
     }
 
     // Reels / TikTok / YouTube Shorts Safe Zone:

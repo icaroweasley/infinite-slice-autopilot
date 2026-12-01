@@ -4585,6 +4585,70 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796134671845",
+      "createdAt": "2026-12-01T14:17:51.845Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:fish-8kcvuy9etf-",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.1618,
+      "slug": "3d-poly-fish-8kcvuy9etf-",
+      "name": "Fish",
+      "englishName": "Fish",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sky blue pastel ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Fish [hf:poly:fish-8kcvuy9etf- | interior=amethyst-crystal] | blade=Blue Damascus steel samurai katana with gold guard | board=Sky blue pastel ceramic checkerboard tile cutting board | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 6682191,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-fish-8kcvuy9etf-amalfi-lemon-yellow-sunny-medite-2026-12-01T14-15-22.mp4",
+      "caption": "Headphones ON 🎧 Slicing a Fish 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-01T14:18:43.328Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870458572684267",
+        "mediaId": "18061926347804829",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870458572684267",
+        "firstCommentId": "17954134947307491",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2164972934131174",
+          "postId": "122107985337557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2164972934131174/",
+          "firstCommentId": null
+        },
+        "caption": "Headphones ON 🎧 Slicing a Fish 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "U1TbScufdEk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/U1TbScufdEk"
+        },
+        "tiktok": {
+          "provider": "tiktok-api",
+          "mode": "inbox",
+          "privacyLevel": "INBOX_DRAFT",
+          "publishId": "v_inbox_file~v2.7714339737644992533",
+          "status": "SEND_TO_USER_INBOX",
+          "publicPostIds": []
+        }
+      }
     }
   ]
 }

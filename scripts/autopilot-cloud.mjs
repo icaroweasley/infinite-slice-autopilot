@@ -486,8 +486,9 @@ async function main() {
       throw new Error('ALL 3D model candidates failed Pre-Flight QA — aborting safely without publishing!');
     }
 
-    // 5. Render Ultra-High-Retention ~12.5s Seamless-Loop 60 FPS MP4 + 2.35s Opening Scroll-Stop Hook Pill!
-    //    Matches our live IG ~9.5-10.8s avg watch time -> pushes completion from ~58% into 80-85%+ & auto-loops!
+    // 5. Platform-Tailored Viral Renders:
+    //    (A) Instagram + Facebook Reels: ~12.5s (3 rounds) fast completion loop matched to IG ~10s watch time
+    //    (B) YouTube Shorts + TikTok: ~54.5s (6 rounds: 10->50->100->250->500->1000) high watch-time progression!
     const roundPresets = [
       [10, 100, 1000],
       [10, 120, 1000],
@@ -503,20 +504,30 @@ async function main() {
     const fps = Number(getFlag('fps', quick ? '30' : String(cfg.render.fps || 60)));
     const durationScale = quick ? 0.35 : Number(getFlag('scale', '0.35'));
 
-    const hookTexts = [
-      `WAIT FOR THE INSIDE 😳`,
-      `GUESS WHAT'S INSIDE?! 👀`,
-      `DON'T BLINK AT 1,000 CUTS 🔥`,
-      `CAKE OR CRYSTAL? 🍰💎`,
-      `WAIT UNTIL 1,000 CUTS 🤯`,
+    const cleanObjName = approved.asset.englishName;
+    const objArticleUpper = /^[aeiou8]/i.test(cleanObjName) ? 'AN' : 'A';
+    const objArticleLower = /^[aeiou8]/i.test(cleanObjName) ? 'an' : 'a';
+    const hookText = `HOW MANY CUTS TO TURN|${objArticleUpper} ${cleanObjName.toUpperCase()} INTO DUST?`;
+
+    const commentHandles = [
+      { user: '@AlexCuts', color: '#6366f1' },
+      { user: '@MiaASMR', color: '#ec4899' },
+      { user: '@LeoGaming3D', color: '#10b981' },
+      { user: '@NoahSlices', color: '#f59e0b' },
+      { user: '@SamPlays', color: '#3b82f6' },
     ];
-    const hookText = hookTexts[Math.floor(Math.random() * hookTexts.length)];
+    const pickedUser = commentHandles[Math.floor(Math.random() * commentHandles.length)];
+    const commentBadge = {
+      user: pickedUser.user,
+      color: pickedUser.color,
+      text: `can u cut ${objArticleLower} ${cleanObjName.toLowerCase()}?`,
+    };
 
     const conceptSummary =
       `${approved.asset.englishName} [${approved.asset.source}:${approved.asset.assetId} | interior=${approved.asset.interiorStyle}] ` +
       `| blade=${approved.cutterPrompt} | board=${approved.surfacePrompt} | studio=${approved.envPrompt}`;
 
-    console.log(`\n[autopilot] Rendering Approved Scene (hook="${hookText}"):\n  ${conceptSummary}`);
+    console.log(`\n[autopilot] Rendering Approved Scene (hook="${hookText}" | badge="${commentBadge.user}: ${commentBadge.text}"):\n  ${conceptSummary}`);
 
     const manifest = await renderHeadlessVideo({
       objectId: 'external-glb',
@@ -530,6 +541,7 @@ async function main() {
       envPrompt: approved.envPrompt,
       handle: getFlag('handle', cfg.brand?.handle || '@atomslice3d'),
       hookText,
+      commentBadge,
       width,
       height,
       fps,
@@ -538,6 +550,40 @@ async function main() {
       showHud: true,
       ctaOutro: false,
     });
+
+    // Optional dedicated 55s 6-round progression render for YouTube Shorts + TikTok (watch-time optimized!)
+    const needsLongShort =
+      !quick &&
+      !args.includes('--single-render') &&
+      ((shouldPublish && (hasYouTubeCredentials() || hasTikTokCredentials())) || args.includes('--dual') || dryRun);
+
+    let ytManifest = null;
+    if (needsLongShort) {
+      const ytFps = process.env.CI ? Math.min(fps, 30) : fps;
+      console.log(`\n[autopilot] Rendering dedicated 6-round ~54s YouTube Shorts + TikTok edition (${width}x${height} @ ${ytFps}fps)...`);
+      ytManifest = await renderHeadlessVideo({
+        objectId: 'external-glb',
+        modelUrl: approved.modelUrl,
+        modelMeta: approved.asset,
+        cutterId: 'custom',
+        cutterPrompt: approved.cutterPrompt,
+        surfaceId: 'custom',
+        surfacePrompt: approved.surfacePrompt,
+        envId: 'custom',
+        envPrompt: approved.envPrompt,
+        handle: getFlag('handle', cfg.brand?.handle || '@atomslice3d'),
+        hookText,
+        commentBadge,
+        width,
+        height,
+        fps: ytFps,
+        rounds: [10, 50, 100, 250, 500, 1000],
+        durationScale: 0.83,
+        showHud: true,
+        ctaOutro: false,
+        outputName: `${manifest.slug}-ytshorts-${Date.now()}`,
+      });
+    }
 
     // Build caption (preserving Gemini's viral hook if present, else standard English caption)
     let caption = buildEnglishCaption(manifest, cfg);
@@ -592,11 +638,12 @@ async function main() {
           captionOverride: caption,
         });
       }
+      const ytShortManifest = ytManifest || manifest;
       if (dryRun || hasYouTubeCredentials()) {
         try {
           const ytRes = await publishYouTubeShort({
-            videoPath: manifest.videoFile,
-            manifest,
+            videoPath: ytShortManifest.videoFile,
+            manifest: ytShortManifest,
             dryRun,
           });
           if (!dryRun && ytRes?.videoId) {
@@ -616,8 +663,8 @@ async function main() {
       if (dryRun || hasTikTokCredentials()) {
         try {
           const ttRes = await publishTikTokVideo({
-            videoPath: manifest.videoFile,
-            manifest,
+            videoPath: ytShortManifest.videoFile,
+            manifest: ytShortManifest,
             dryRun,
           });
           if (!dryRun && ttRes?.publishId) {
@@ -635,8 +682,11 @@ async function main() {
       if (cleanup && shouldPublish && !dryRun && pub.provider !== 'dry-run') {
         if (fs.existsSync(manifest.videoAbsolutePath)) {
           fs.unlinkSync(manifest.videoAbsolutePath);
-          console.log(`[autopilot] Cleaned up uploaded MP4 to save cloud disk space.`);
         }
+        if (ytManifest?.videoAbsolutePath && fs.existsSync(ytManifest.videoAbsolutePath)) {
+          fs.unlinkSync(ytManifest.videoAbsolutePath);
+        }
+        console.log(`[autopilot] Cleaned up uploaded MP4(s) to save cloud disk space.`);
       }
     } else {
       console.log('\n[autopilot] Rendered locally (pass --publish to upload to Instagram + Facebook Reels, or --dry-run to preview).');

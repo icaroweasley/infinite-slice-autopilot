@@ -33,38 +33,80 @@ function formatCompactCubes(n) {
   return '';
 }
 
+function formatSpelledCubes(n) {
+  const num = Number(n || 0);
+  if (num >= 1_000_000) return `${Math.max(1, Math.round(num / 1_000_000))} Million Cubes`;
+  if (num >= 1_000) return `${Math.max(1, Math.round(num / 1_000))}K Cubes`;
+  return 'Micro Cubes';
+}
+
+function emojiForObject(name) {
+  const s = String(name || '').toLowerCase();
+  if (/apple/.test(s)) return '🍎';
+  if (/watermelon/.test(s)) return '🍉';
+  if (/strawberry|berry/.test(s)) return '🍓';
+  if (/banana/.test(s)) return '🍌';
+  if (/lemon/.test(s)) return '🍋';
+  if (/orange|peach/.test(s)) return '🍊';
+  if (/pineapple/.test(s)) return '🍍';
+  if (/grape/.test(s)) return '🍇';
+  if (/pizza/.test(s)) return '🍕';
+  if (/burger|hamburger/.test(s)) return '🍔';
+  if (/fries/.test(s)) return '🍟';
+  if (/hot.?dog/.test(s)) return '🌭';
+  if (/cake|pie|donut|croissant|cookie/.test(s)) return '🍰';
+  if (/headset|mario|yoshi|luigi|nintendo|console|game/.test(s)) return '🎮';
+  if (/robot|android/.test(s)) return '🤖';
+  if (/dragon|dino|triceratops/.test(s)) return '🦖';
+  if (/shark|whale|fish/.test(s)) return '🦈';
+  if (/skull/.test(s)) return '💀';
+  if (/cat/.test(s)) return '🐱';
+  if (/dog/.test(s)) return '🐶';
+  if (/duck/.test(s)) return '🦆';
+  if (/plush|bear/.test(s)) return '🧸';
+  if (/treasure|gold|crown|coin/.test(s)) return '🪙';
+  if (/rocket|astro|moon|space|apollo|mars/.test(s)) return '🚀';
+  return '✨';
+}
+
 export function buildYouTubeMetadata(manifest, config) {
   const objName = manifest.englishName || manifest.name || 'Impossible Object';
   const aAn = articleFor(objName);
   const maxCuts = Math.max(...(manifest.rounds || [1000])).toLocaleString('en-US');
-  const maxCubes = (manifest.maxCubes || 0).toLocaleString('en-US');
   const compactCubes = formatCompactCubes(manifest.maxCubes);
-  const handle = manifest.handle || config.brand?.handle || '@atomslice3d';
-  const cubesTag = compactCubes ? `${compactCubes} Cubes! ` : '';
+  const spelledCubes = formatSpelledCubes(manifest.maxCubes);
+  const objEmoji = emojiForObject(objName);
+  const objTag = objName.toLowerCase().replace(/[^a-z0-9]+/g, '');
+  const fandomTag = /mario|yoshi|luigi/.test(objTag)
+    ? '#nintendo #supermario'
+    : /thor|hulk|avengers/.test(objTag)
+    ? '#marvel #avengers'
+    : /dragon|dino|triceratops/.test(objTag)
+    ? '#dinosaur #jurassic'
+    : /apple|watermelon|strawberry|banana|burger|pizza|fries|cake/.test(objTag)
+    ? '#fruit #food #cooking'
+    : /robot|headset|laptop|console|android/.test(objTag)
+    ? '#gaming #tech'
+    : '#blender3d #kineticsand';
 
-  // Data-backed viral Shorts title formulas: our #1 (15.4K) & #2 (8.7K) both use "10 → 1,000 Cuts on..." + cube count!
+  // Exact high-CTR curiosity question formula proven by top niche channel (21M+ views / 25 days)
   const titles = [
-    `10 → ${maxCuts} Cuts on ${aAn} ${objName}! ${cubesTag}🤯 #shorts #asmr #satisfying`,
-    `Slicing ${aAn} ${objName} ${maxCuts} Times! ${cubesTag}🔊 #shorts #asmr #satisfying`,
-    `10 → ${maxCuts} Cuts on ${aAn} ${objName}! Wait for the Crunch 🎧 #shorts #asmr #satisfying`,
+    `How Many Cuts to Turn ${aAn} ${objName} Into ${spelledCubes}? ${objEmoji}🔪🤯 #Shorts`,
+    `How Many Cuts to Turn ${aAn} ${objName} Into Dust? ${spelledCubes}! ${objEmoji}🔪🤯 #Shorts`,
   ];
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   let title = titles[hash % titles.length];
   if (title.length > 100) {
-    title = `10 → ${maxCuts} Cuts on ${aAn} ${objName}! 🤯 #shorts #asmr #satisfying`.slice(0, 100);
+    title = `How Many Cuts to Turn ${aAn} ${objName} Into ${spelledCubes}? ${objEmoji}🔪 #Shorts`.slice(0, 100);
   }
 
+  // Clean Shorts description: pure comment magnet + niche/fandom hashtags (ZERO external links on Shorts!)
   const description = [
-    `Headphones ON 🎧 Watch ${aAn} ${objName} get sliced from 10 → ${maxCuts} cuts${maxCubes && maxCubes !== '0' ? ` into ${maxCubes} micro-cubes` : ''}! 🔪✨`,
+    `What should we cut next? Drop it in the comments 👇`,
     ``,
-    `👇 Rate that final 1,000-cut crunch from 1–10! Comment the next impossible object ${handle} should slice tomorrow!`,
+    `🔪 Like satisfying 3D slicing? Subscribe to @atomslice3d for daily 1,000-cut ASMR!`,
     ``,
-    `🎬 Want 11+ MINUTES of non-stop 60 FPS 3D Slicing ASMR? Watch our daily long-form marathons right here on @atomslice3d!`,
-    ``,
-    `🎨 Create your own 60 FPS 3D slicing videos:`,
-    `https://atomslice3d.netlify.app`,
-    ``,
-    `#shorts #oddlysatisfying #asmr #satisfying #3dart #slicing #infiniteslice #3danimation #1000cuts #notalking`,
+    `${objTag ? `#${objTag} ` : ''}${fandomTag} #satisfying #asmr #cutting #3danimation #oddlysatisfying #1000cuts #shorts`,
   ].join('\n');
 
   const tags = [
@@ -77,20 +119,16 @@ export function buildYouTubeMetadata(manifest, config) {
     'asmr slicing',
     'no talking asmr',
     '3d animation',
-    '3d art',
     '3d slicing',
-    'slicing',
+    'how many cuts',
+    'turn into dust',
     '1000 cuts',
-    'infinite slice',
     'kinetic sand',
-    'is it cake',
-    'relaxing',
-    'stress relief',
     objName.toLowerCase(),
     'atomslice3d',
   ];
 
-  const tiktokCaption = `10 → ${maxCuts} cuts on ${aAn} ${objName}!${compactCubes ? ` ${compactCubes} cubes 🤯` : ''} #oddlysatisfying #asmr #3dart #satisfying #fyp`;
+  const tiktokCaption = `How many cuts to turn ${aAn} ${objName} into ${spelledCubes.toLowerCase()}? ${objEmoji}🔪🤯 #${objTag || '3d'} #oddlysatisfying #asmr #satisfying #fyp`;
 
   return { title, description, tags, tiktokCaption };
 }
