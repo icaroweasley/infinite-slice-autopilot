@@ -3946,6 +3946,62 @@
           "url": "https://www.youtube.com/shorts/5Eo0TRxh7-M"
         }
       }
+    },
+    {
+      "id": "slice-1796120651229",
+      "createdAt": "2026-12-01T10:24:11.229Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "polyhaven",
+      "modelAssetId": "cassette_player",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.7062,
+      "slug": "3d-retro-cassette-deck",
+      "name": "Retro Cassette Player",
+      "englishName": "Retro Cassette Player",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted lavender glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Retro Cassette Player [polyhaven:cassette_player | interior=tech-pcb] | blade=Neon purple plasma lightsaber | board=Frosted lavender glass slab with glow edge | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 18597378,
+      "durationSec": 14.333,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-retro-cassette-deck-espresso-bronze-industrial-coppe-2026-12-01T10-18-20.mp4",
+      "caption": "10 → 1,000 cuts on a Retro Cassette Player = 18.6M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-01T10:25:14.592Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870416038684267",
+        "mediaId": "18054997103814840",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870416038684267",
+        "firstCommentId": "18135115463507814",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2187468635137496",
+          "postId": "122107810035557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2187468635137496/",
+          "firstCommentId": null
+        },
+        "caption": "10 → 1,000 cuts on a Retro Cassette Player = 18.6M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "0lPZPrDPohY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/0lPZPrDPohY"
+        }
+      }
     }
   ]
 }
