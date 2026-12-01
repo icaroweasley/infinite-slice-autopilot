@@ -4705,6 +4705,62 @@
           "url": "https://www.youtube.com/shorts/vjMakYg5Oio"
         }
       }
+    },
+    {
+      "id": "slice-1796165574320",
+      "createdAt": "2026-12-01T22:52:54.320Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "nasa:advanced-crew-escape-suit",
+      "interiorStyle": "galaxy-nebula",
+      "solidRatio": 0.2127,
+      "slug": "3d-nasa-advanced-crew-escape-suit",
+      "name": "Advanced Crew Escape Suit",
+      "englishName": "Advanced Crew Escape Suit",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted lavender glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "conceptSummary": "Advanced Crew Escape Suit [hf:nasa:advanced-crew-escape-suit | interior=galaxy-nebula] | blade=Glowing lava magma cleaver | board=Frosted lavender glass slab with glow edge | studio=Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 6163010,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-nasa-advanced-crew-escape-sui-mint-sage-nordic-daylight-cerami-2026-12-01T22-11-06.mp4",
+      "caption": "10 → 1,000 cuts on an Advanced Crew Escape Suit = 6.2M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-01T22:53:32.640Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870536437684267",
+        "mediaId": "18121405621789457",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870536437684267",
+        "firstCommentId": "18125469719094066",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1688501022923040",
+          "postId": "122108333853557835",
+          "permalinkUrl": null,
+          "firstCommentId": null
+        },
+        "caption": "10 → 1,000 cuts on an Advanced Crew Escape Suit = 6.2M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "2OyiVnbIn7g",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/2OyiVnbIn7g"
+        }
+      }
     }
   ]
 }
