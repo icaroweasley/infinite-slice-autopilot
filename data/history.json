@@ -4817,6 +4817,62 @@
           "url": "https://www.youtube.com/shorts/QFyWion4ud8"
         }
       }
+    },
+    {
+      "id": "slice-1796217031710",
+      "createdAt": "2026-12-02T13:10:31.710Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:keyboard-fp-s--t1boz",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.1648,
+      "slug": "3d-poly-keyboard-fp-s-t1boz",
+      "name": "Mechanical RGB Keyboard",
+      "englishName": "Mechanical RGB Keyboard",
+      "cutterId": "custom",
+      "cutterPrompt": "Iridescent rainbow titanium heavy cleaver with a white leather grip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Electric yellow neon acrylic cutting board with floating silver glitter",
+      "envId": "custom",
+      "envPrompt": "Vibrant electric orange fluted wall studio with cool teal accent lighting",
+      "conceptSummary": "Mechanical RGB Keyboard [hf:poly:keyboard-fp-s--t1boz | interior=tech-pcb] | blade=Iridescent rainbow titanium heavy cleaver with a white leather grip | board=Electric yellow neon acrylic cutting board with floating silver glitter | studio=Vibrant electric orange fluted wall studio with cool teal accent lighting",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 3386834,
+      "durationSec": 14.333,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-keyboard-fp-s-t1boz-vibrant-electric-orange-fluted-w-2026-12-02T12-53-37.mp4",
+      "caption": "The 1,000 cut reveal inside this Mechanical Keyboard is pure digital ASMR! ⌨️✨\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-02T13:11:21.303Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870646528684267",
+        "mediaId": "18020696465974410",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870646528684267",
+        "firstCommentId": "17998894812060405",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1457077436078275",
+          "postId": "122108808549557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1457077436078275/",
+          "firstCommentId": null
+        },
+        "caption": "The 1,000 cut reveal inside this Mechanical Keyboard is pure digital ASMR! ⌨️✨\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "PZCEeR2Ix1I",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/PZCEeR2Ix1I"
+        }
+      }
     }
   ]
 }
