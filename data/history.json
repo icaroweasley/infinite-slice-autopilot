@@ -5512,6 +5512,62 @@
           "url": "https://www.youtube.com/shorts/RumtlMneZpM"
         }
       }
+    },
+    {
+      "id": "slice-1796251232114",
+      "createdAt": "2026-12-02T22:40:32.114Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:beer-0o4ac2o90hu",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.7764,
+      "slug": "3d-poly-beer-0o4ac2o90hu",
+      "name": "Beer",
+      "englishName": "Beer",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and turquoise epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "conceptSummary": "Beer [hf:poly:beer-0o4ac2o90hu | interior=amethyst-crystal] | blade=Emerald green plasma lightsaber | board=Walnut wood and turquoise epoxy resin river board | studio=Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 25098569,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-beer-0o4ac2o90hu-turquoise-coastal-spa-hex-mosaic-2026-12-02T22-10-45.mp4",
+      "caption": "Headphones ON 🎧 Slicing a Beer 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-02T22:41:21.403Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870730402684267",
+        "mediaId": "18101419046112362",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870730402684267",
+        "firstCommentId": "18136253755765753",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1707415160923047",
+          "postId": "122109048729557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1707415160923047/",
+          "firstCommentId": null
+        },
+        "caption": "Headphones ON 🎧 Slicing a Beer 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "feRMSpeay1c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/feRMSpeay1c"
+        }
+      }
     }
   ]
 }
