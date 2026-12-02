@@ -4761,6 +4761,62 @@
           "url": "https://www.youtube.com/shorts/2OyiVnbIn7g"
         }
       }
+    },
+    {
+      "id": "slice-1796185767162",
+      "createdAt": "2026-12-02T04:29:27.162Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:bottle-of-champagne-fcwg2z6osku",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.4483,
+      "slug": "3d-poly-bottle-of-champagne-fcwg2z6osku",
+      "name": "Bottle Of Champagne",
+      "englishName": "Bottle Of Champagne",
+      "cutterId": "custom",
+      "cutterPrompt": "Crimson ruby crystal laser blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Opal white quartz slab with brass geometric inlay",
+      "envId": "custom",
+      "envPrompt": "Vibrant royal magenta fluted wall luxury studio with warm spotlighting",
+      "conceptSummary": "Bottle Of Champagne [hf:poly:bottle-of-champagne-fcwg2z6osku | interior=amethyst-crystal] | blade=Crimson ruby crystal laser blade | board=Opal white quartz slab with brass geometric inlay | studio=Vibrant royal magenta fluted wall luxury studio with warm spotlighting",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 10836246,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-bottle-of-champagne-fcwg-vibrant-royal-magenta-fluted-wal-2026-12-02T04-12-05.mp4",
+      "caption": "Wait until you see what's inside this Champagne Bottle at 1,000 cuts 🍾✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-02T04:30:06.410Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870577060684267",
+        "mediaId": "18098711447176106",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870577060684267",
+        "firstCommentId": "18112155287309793",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1846110499769202",
+          "postId": "122108538261557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1846110499769202/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Champagne Bottle at 1,000 cuts 🍾✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "QFyWion4ud8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/QFyWion4ud8"
+        }
+      }
     }
   ]
 }
