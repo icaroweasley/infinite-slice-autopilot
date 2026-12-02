@@ -5456,6 +5456,62 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796229268939",
+      "createdAt": "2026-12-02T16:34:28.939Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:rocketship-ah8wsbbiza6",
+      "interiorStyle": "galaxy-nebula",
+      "solidRatio": 0.1622,
+      "slug": "3d-poly-rocketship-ah8wsbbiza6",
+      "name": "Rocketship",
+      "englishName": "Rocketship",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Coral peach ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "conceptSummary": "Rocketship [hf:poly:rocketship-ah8wsbbiza6 | interior=galaxy-nebula] | blade=Chrome steel pastry scraper blade | board=Coral peach ceramic checkerboard tile cutting board | studio=Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 6948770,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-rocketship-ah8wsbbiza6-dusty-lavender-architectural-min-2026-12-02T16-10-31.mp4",
+      "caption": "Wait until you see what's inside this Rocketship at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-02T16:35:26.679Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870682594684267",
+        "mediaId": "18131967805862806",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870682594684267",
+        "firstCommentId": "17942996775397020",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1704369991197191",
+          "postId": "122108899821557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1704369991197191/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Rocketship at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "RumtlMneZpM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/RumtlMneZpM"
+        }
+      }
     }
   ]
 }
