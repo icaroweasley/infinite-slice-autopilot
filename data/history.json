@@ -5736,6 +5736,546 @@
           "url": "https://www.youtube.com/shorts/wRkFBRfATKE"
         }
       }
+    },
+    {
+      "id": "slice-1796330046707",
+      "createdAt": "2026-12-03T20:34:06.707Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:toaster-pastry-73sqmo8b99v",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.3992,
+      "slug": "3d-poly-toaster-pastry-73sqmo8b99v",
+      "name": "Toaster Pastry",
+      "englishName": "Toaster Pastry",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald jade stone slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 7050751,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.705Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046711",
+      "createdAt": "2026-12-03T20:34:06.711Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:flan-bmbevldr8-q",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.2277,
+      "slug": "3d-poly-flan-bmbevldr8-q",
+      "name": "Flan",
+      "englishName": "Flan",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep navy indigo marble slab with silver veins",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 5748060,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.710Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046715",
+      "createdAt": "2026-12-03T20:34:06.715Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:gisele-the-giant-bird-56zyhefr0h4",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.2455,
+      "slug": "3d-poly-gisele-the-giant-bird-56zyhefr0h",
+      "name": "Gisele The Giant Bird !",
+      "englishName": "Gisele The Giant Bird !",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and coral sunset epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 7346168,
+      "durationSec": 57.3,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.713Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046718",
+      "createdAt": "2026-12-03T20:34:06.718Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:grapes-csu4smr2-av",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.1602,
+      "slug": "3d-poly-grapes-csu4smr2-av",
+      "name": "Grapes",
+      "englishName": "Grapes",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted lavender glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6666979,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.717Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046723",
+      "createdAt": "2026-12-03T20:34:06.723Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:bread-slice-scanned-with-qlone-518sgifzfaq",
+      "interiorStyle": "croissant-pastry",
+      "solidRatio": 0.3664,
+      "slug": "3d-poly-bread-slice-scanned-with-qlone-5",
+      "name": "Bread Slice Scanned With Qlone",
+      "englishName": "Bread Slice Scanned With Qlone",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black volcanic stone with glowing orange magma veins",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 7559948,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.720Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046726",
+      "createdAt": "2026-12-03T20:34:06.726Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:cupcake-5v4yg2elgbu",
+      "interiorStyle": "cake-chocolate",
+      "solidRatio": 0.3828,
+      "slug": "3d-poly-cupcake-5v4yg2elgbu",
+      "name": "Cupcake",
+      "englishName": "Cupcake",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic Michelin slab",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 15401109,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.725Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046730",
+      "createdAt": "2026-12-03T20:34:06.730Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:eagle-d7cslvshuly",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.2068,
+      "slug": "3d-poly-eagle-d7cslvshuly",
+      "name": "Eagle",
+      "englishName": "Eagle",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6525340,
+      "durationSec": 57.266667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.728Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046734",
+      "createdAt": "2026-12-03T20:34:06.734Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:goat-bnys7etdnct",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.1714,
+      "slug": "3d-poly-goat-bnys7etdnct",
+      "name": "Goat",
+      "englishName": "Goat",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Coral peach ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4422965,
+      "durationSec": 57.3,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.732Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046737",
+      "createdAt": "2026-12-03T20:34:06.737Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:cabbage-dnus4xc0d6c",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.1711,
+      "slug": "3d-poly-cabbage-dnus4xc0d6c",
+      "name": "Cabbage",
+      "englishName": "Cabbage",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Warm honey oak wood butcher block",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6948324,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.736Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046741",
+      "createdAt": "2026-12-03T20:34:06.741Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:carrot-3ofknid6ofx",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.1547,
+      "slug": "3d-poly-carrot-3ofknid6ofx",
+      "name": "Carrot",
+      "englishName": "Carrot",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural green Japanese bamboo cutting board",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 3651239,
+      "durationSec": 57.25,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.739Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046744",
+      "createdAt": "2026-12-03T20:34:06.744Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:high-tea-2cx88a40pmz",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.153,
+      "slug": "3d-poly-high-tea-2cx88a40pmz",
+      "name": "High Tea",
+      "englishName": "High Tea",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 5513219,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.742Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796330046747",
+      "createdAt": "2026-12-03T20:34:06.747Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep5",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:breakfast-2n4spxmrqmm",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.2424,
+      "slug": "3d-poly-breakfast-2n4spxmrqmm",
+      "name": "Breakfast",
+      "englishName": "Breakfast",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and turquoise epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 5379951,
+      "durationSec": 58.65,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-03T20:34:06.746Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "longform-ep5-1796330046751",
+      "createdAt": "2026-12-03T20:34:06.751Z",
+      "publishedAt": "2026-12-03T20:34:06.751Z",
+      "status": "published",
+      "format": "youtube-longform",
+      "episodeNumber": 5,
+      "englishName": "Slicing Toaster Pastry, Flan & 10 More! 11 Min 60 FPS ASMR #5",
+      "objectCount": 12,
+      "durationSec": 692.1,
+      "durationFormatted": "11:32",
+      "totalCubes": 82214053,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "APPwdE2OUjM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=APPwdE2OUjM",
+          "thumbnailSet": true
+        }
+      }
     }
   ]
 }
