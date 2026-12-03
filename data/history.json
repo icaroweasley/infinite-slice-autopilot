@@ -5680,6 +5680,62 @@
           "url": "https://www.youtube.com/shorts/JxiikS55dwM"
         }
       }
+    },
+    {
+      "id": "slice-1796317577661",
+      "createdAt": "2026-12-03T17:06:17.661Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:sammich-csfvg3qqdr7",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.541,
+      "slug": "3d-poly-sammich-csfvg3qqdr7",
+      "name": "Sammich",
+      "englishName": "Sammich",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural green Japanese bamboo cutting board",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Sammich [hf:poly:sammich-csfvg3qqdr7 | interior=amethyst-crystal] | blade=Translucent sapphire diamond crystal blade | board=Natural green Japanese bamboo cutting board | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 18257844,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-sammich-csfvg3qqdr7-emerald-botanical-ceramic-fluted-2026-12-03T16-17-35.mp4",
+      "caption": "Headphones ON 🎧 Slicing a Sammich 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-03T17:07:07.333Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870887926684267",
+        "mediaId": "18027854420866626",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870887926684267",
+        "firstCommentId": "18109607609202240",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1455291519540270",
+          "postId": "122109524325557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1455291519540270/",
+          "firstCommentId": null
+        },
+        "caption": "Headphones ON 🎧 Slicing a Sammich 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "wRkFBRfATKE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/wRkFBRfATKE"
+        }
+      }
     }
   ]
 }
