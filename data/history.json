@@ -5624,6 +5624,62 @@
           "url": "https://www.youtube.com/shorts/wxwX4r5iA68"
         }
       }
+    },
+    {
+      "id": "slice-1796295086756",
+      "createdAt": "2026-12-03T10:51:26.757Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:egg-3xseqxxmxpl",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.526,
+      "slug": "3d-poly-egg-3xseqxxmxpl",
+      "name": "Egg",
+      "englishName": "Egg",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic Michelin slab",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Egg [hf:poly:egg-3xseqxxmxpl | interior=matcha-cream] | blade=Brushed titanium santoku knife with coral handle | board=Brushed copper metallic Michelin slab | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 20009951,
+      "durationSec": 14.333,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-egg-3xseqxxmxpl-warm-fluted-wood-japanese-minima-2026-12-03T10-12-28.mp4",
+      "caption": "Is this Egg real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-03T10:52:23.125Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870824086684267",
+        "mediaId": "18114647855339052",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870824086684267",
+        "firstCommentId": "18458501758135300",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1467237755558500",
+          "postId": "122109360273557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1467237755558500/",
+          "firstCommentId": null
+        },
+        "caption": "Is this Egg real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "JxiikS55dwM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/JxiikS55dwM"
+        }
+      }
     }
   ]
 }
