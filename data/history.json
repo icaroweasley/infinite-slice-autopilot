@@ -5568,6 +5568,62 @@
           "url": "https://www.youtube.com/shorts/feRMSpeay1c"
         }
       }
+    },
+    {
+      "id": "slice-1796273255733",
+      "createdAt": "2026-12-03T04:47:35.733Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:bullet-2-ejpkc-a-d",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.5808,
+      "slug": "3d-poly-bullet-2-ejpkc-a-d",
+      "name": "Bullet",
+      "englishName": "Bullet",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Bullet [hf:poly:bullet-2-ejpkc-a-d | interior=cake-rainbow] | blade=Solid 24k gold Chinese cleaver | board=Sage green pastel Venetian terrazzo stone slab | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 15535561,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-bullet-2-ejpkc-a-d-deep-midnight-navy-luxury-hex-mo-2026-12-03T04-14-16.mp4",
+      "caption": "Wait until you see what's inside this Bullet at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-03T04:48:30.572Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870778369684267",
+        "mediaId": "18016167287979231",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870778369684267",
+        "firstCommentId": "18078932477751028",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "40504472065864100",
+          "postId": "122109180975557835",
+          "permalinkUrl": "https://www.facebook.com/reel/40504472065864100/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Bullet at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "wxwX4r5iA68",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/wxwX4r5iA68"
+        }
+      }
     }
   ]
 }
