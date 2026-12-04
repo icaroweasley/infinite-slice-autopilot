@@ -6388,6 +6388,62 @@
           "url": "https://www.youtube.com/shorts/y5AFvamSoOQ"
         }
       }
+    },
+    {
+      "id": "slice-1796383468525",
+      "createdAt": "2026-12-04T11:24:28.525Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "polyhaven",
+      "modelAssetId": "lion_head",
+      "interiorStyle": "magma-core",
+      "solidRatio": 0.2701,
+      "slug": "3d-royal-lion-sculpture",
+      "name": "Royal Lion Head Sculpture",
+      "englishName": "Royal Lion Head Sculpture",
+      "cutterId": "custom",
+      "cutterPrompt": "Deep amethyst purple crystal cleaver with polished brass spine",
+      "surfaceId": "custom",
+      "surfacePrompt": "Midnight navy ceramic tile cutting board with gold grout lines",
+      "envId": "custom",
+      "envPrompt": "Warm peach pastel architectural studio backdrop",
+      "conceptSummary": "Royal Lion Head Sculpture [polyhaven:lion_head | interior=magma-core] | blade=Deep amethyst purple crystal cleaver with polished brass spine | board=Midnight navy ceramic tile cutting board with gold grout lines | studio=Warm peach pastel architectural studio backdrop",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 9708787,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-royal-lion-sculpture-warm-peach-pastel-architectural--2026-12-04T10-44-27.mp4",
+      "caption": "Wait until you see what's inside this Royal Lion Head at 1,000 cuts 🤯\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-04T11:25:17.742Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871029166684267",
+        "mediaId": "18095678090206379",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871029166684267",
+        "firstCommentId": "18122672533782171",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1198473865857931",
+          "postId": "122109980595557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1198473865857931/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Royal Lion Head at 1,000 cuts 🤯\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "bdVZk2nQRSw",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/bdVZk2nQRSw"
+        }
+      }
     }
   ]
 }
