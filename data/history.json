@@ -6500,6 +6500,62 @@
           "url": "https://www.youtube.com/shorts/k61qxVIhE0I"
         }
       }
+    },
+    {
+      "id": "slice-1796422892150",
+      "createdAt": "2026-12-04T22:21:32.150Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:pineapple-7b-hercgtzw",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.4384,
+      "slug": "3d-poly-pineapple-7b-hercgtzw",
+      "name": "Golden Tropical Pineapple",
+      "englishName": "Golden Tropical Pineapple",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k mirror-polished gold nakiri cleaver with pearl grip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Lilac purple ceramic checkerboard tile cutting board with crisp white grout",
+      "envId": "custom",
+      "envPrompt": "Crisp periwinkle blue architectural studio with soft morning daylight",
+      "conceptSummary": "Golden Tropical Pineapple [hf:poly:pineapple-7b-hercgtzw | interior=amethyst-crystal] | blade=Solid 24k mirror-polished gold nakiri cleaver with pearl grip | board=Lilac purple ceramic checkerboard tile cutting board with crisp white grout | studio=Crisp periwinkle blue architectural studio with soft morning daylight",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 14644963,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-pineapple-7b-hercgtzw-crisp-periwinkle-blue-architectu-2026-12-04T22-10-12.mp4",
+      "caption": "Slicing this Golden Pineapple into 1,000 cuts revealed pure magic 🍍✨\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-04T22:22:18.279Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871132606684267",
+        "mediaId": "17999134497099612",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871132606684267",
+        "firstCommentId": "18041472572653963",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1525440369459549",
+          "postId": "122110366269557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1525440369459549/",
+          "firstCommentId": null
+        },
+        "caption": "Slicing this Golden Pineapple into 1,000 cuts revealed pure magic 🍍✨\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "qh3aPyCuPKs",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/qh3aPyCuPKs"
+        }
+      }
     }
   ]
 }
