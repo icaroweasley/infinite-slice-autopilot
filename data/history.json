@@ -6276,6 +6276,62 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796359593085",
+      "createdAt": "2026-12-04T04:46:33.085Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:shower-f0zi4v-qab1",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.4129,
+      "slug": "3d-poly-shower-f0zi4v-qab1",
+      "name": "Shower",
+      "englishName": "Shower",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sky blue pastel ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "conceptSummary": "Shower [hf:poly:shower-f0zi4v-qab1 | interior=cake-rainbow] | blade=Mirror-polished Japanese chef knife with dark walnut handle | board=Sky blue pastel ceramic checkerboard tile cutting board | studio=Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 13913670,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-shower-f0zi4v-qab1-cream-travertine-warm-daylight-i-2026-12-04T04-09-55.mp4",
+      "caption": "Wait until you see what's inside this Shower at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-04T04:47:18.697Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17870976159684267",
+        "mediaId": "17902482870398641",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17870976159684267",
+        "firstCommentId": "18033458291691657",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1446375053881349",
+          "postId": "122109784953557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1446375053881349/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Shower at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "icm4dL9pkE0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/icm4dL9pkE0"
+        }
+      }
     }
   ]
 }
