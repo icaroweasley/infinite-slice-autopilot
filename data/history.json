@@ -6332,6 +6332,62 @@
           "url": "https://www.youtube.com/shorts/icm4dL9pkE0"
         }
       }
+    },
+    {
+      "id": "slice-1796380292344",
+      "createdAt": "2026-12-04T10:31:32.344Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:brain-5mprpzki3qt",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.3729,
+      "slug": "3d-poly-brain-5mprpzki3qt",
+      "name": "Human Brain Model",
+      "englishName": "Human Brain Model",
+      "cutterId": "custom",
+      "cutterPrompt": "Iridescent rainbow titanium chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Bright lemon yellow acrylic cutting board with polished edges",
+      "envId": "custom",
+      "envPrompt": "Vibrant electric cobalt blue modern studio background",
+      "conceptSummary": "Human Brain Model [hf:poly:brain-5mprpzki3qt | interior=cake-rainbow] | blade=Iridescent rainbow titanium chef knife | board=Bright lemon yellow acrylic cutting board with polished edges | studio=Vibrant electric cobalt blue modern studio background",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 14957037,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-brain-5mprpzki3qt-vibrant-electric-cobalt-blue-mod-2026-12-04T09-50-52.mp4",
+      "caption": "Wait until you see what's inside this Brain at 1,000 cuts 🤯\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-04T10:32:22.149Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871023208684267",
+        "mediaId": "18144470536714741",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871023208684267",
+        "firstCommentId": "18142565456502258",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1138842015427849",
+          "postId": "122109928149557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1138842015427849/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Brain at 1,000 cuts 🤯\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "y5AFvamSoOQ",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/y5AFvamSoOQ"
+        }
+      }
     }
   ]
 }
