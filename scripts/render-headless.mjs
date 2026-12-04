@@ -444,7 +444,52 @@ export async function capturePreFlightFrames({
     const bootErr = await page.evaluate(() => window.__HEADLESS_ERROR__ || null);
     if (bootErr) throw new Error(`Pre-flight boot failed: ${bootErr}`);
 
+    const initialMeta = modelMeta?.keepOrientation
+      ? modelMeta
+      : { ...(modelMeta || {}), keepOrientation: true, rotateY: 0 };
+
     const meta = await page.evaluate(
+      (opts) => window.__HEADLESS_API__.configure(opts),
+      {
+        objectId, objectPrompt, modelUrl,
+        modelMeta: initialMeta,
+        cutterId, cutterPrompt, surfaceId, surfacePrompt, envId, envPrompt,
+        handle, width, height,
+        rounds: [10],
+        durationScale: 1.0,
+        showHud: true,
+        ctaOutro: null,
+      }
+    );
+
+    // Frame 1..4: test all 4 cardinal horizontal angles (0, 90, 180, 270 deg) so Vision QA picks the TRUE FRONT!
+    const angleJpegs = [];
+    const yawAngles = [0, Math.PI * 0.5, Math.PI, Math.PI * 1.5];
+    for (let ai = 0; ai < yawAngles.length; ai++) {
+      if (ai > 0) {
+        await page.evaluate(
+          (opts) => window.__HEADLESS_API__.configure(opts),
+          {
+            objectId, objectPrompt, modelUrl,
+            modelMeta: { ...(modelMeta || {}), keepOrientation: true, rotateY: yawAngles[ai] },
+            cutterId, cutterPrompt, surfaceId, surfacePrompt, envId, envPrompt,
+            handle, width, height,
+            rounds: [10],
+            durationScale: 1.0,
+            showHud: true,
+            ctaOutro: null,
+          }
+        );
+      }
+      const snap = await page.evaluate(() => {
+        window.__HEADLESS_API__.stepAndCapture(0.04, 0.86);
+        return window.__HEADLESS_API__.stepAndCapture(0.04, 0.88);
+      });
+      angleJpegs.push(snap.base64);
+    }
+
+    // Re-restore preferred/initial angle (0 or meta.rotateY) BEFORE stepping to t ~ 7.7s sliced frame
+    await page.evaluate(
       (opts) => window.__HEADLESS_API__.configure(opts),
       {
         objectId, objectPrompt, modelUrl, modelMeta,
@@ -456,12 +501,7 @@ export async function capturePreFlightFrames({
         ctaOutro: null,
       }
     );
-
-    // Frame 1: intact hero object at t = 0.08s
-    const intact = await page.evaluate(() => {
-      window.__HEADLESS_API__.stepAndCapture(0.04, 0.88);
-      return window.__HEADLESS_API__.stepAndCapture(0.04, 0.90);
-    });
+    const intact = { base64: angleJpegs[0] };
 
     // Step forward cleanly at 30fps to t ~ 7.7s (mid-Z-slice of 10-cut round) where front slices drop open showing the solid interior!
     const sliced = await page.evaluate(() => {
@@ -475,6 +515,7 @@ export async function capturePreFlightFrames({
       meta,
       consoleErrors,
       intactJpegB64: intact.base64,
+      angleJpegs,
       slicedJpegB64: sliced.base64,
     };
   } finally {

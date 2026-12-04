@@ -833,17 +833,78 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
   box.getSize(size);
   box.getCenter(center);
 
-  // Auto-orient longest horizontal span along X so our 3/4 camera & knife see the best silhouette!
-  if (!meta.keepOrientation && size.z > size.x * 1.15) {
-    const rotY90 = new THREE.Matrix4().makeRotationY(Math.PI * 0.5);
-    box.makeEmpty();
-    for (const part of parts) {
-      part.geo.applyMatrix4(rotY90);
-      part.geo.computeBoundingBox();
-      box.union(part.geo.boundingBox);
+  // Smart Front-Facing Heuristic (only when explicit rotateY / keepOrientation was NOT locked by catalog or Vision QA):
+  // Our 3/4 camera looks from (+5.85, +7.55, +8.10) — i.e., normalized horizontal front direction (+0.585, +0.811).
+  // Evaluate all 4 cardinal yaw angles [0, 90, 180, 270] and prefer the angle whose front-facing hemisphere
+  // has higher vertex/normal complexity (eyes, snout, buttons, screen, headlights) vs smoother back geometry!
+  if (!meta.keepOrientation && meta.rotateY === undefined) {
+    const camX = 0.585;
+    const camZ = 0.811;
+    const angles = [0, Math.PI * 0.5, Math.PI, Math.PI * 1.5];
+    let bestAngle = 0;
+    let bestScore = -Infinity;
+
+    for (const yaw of angles) {
+      const cosA = Math.cos(yaw);
+      const sinA = Math.sin(yaw);
+      let frontVerts = 0;
+      let backVerts = 0;
+      let frontFacingArea = 0;
+      let minX = Infinity, maxX = -Infinity, minZ = Infinity, maxZ = -Infinity;
+
+      for (const part of parts) {
+        const pos = part.geo.attributes.position;
+        const nrm = part.geo.attributes.normal;
+        const step = Math.max(1, Math.floor(pos.count / 1500));
+        for (let i = 0; i < pos.count; i += step) {
+          const px = pos.getX(i) - center.x;
+          const pz = pos.getZ(i) - center.z;
+          const rx = px * cosA + pz * sinA;
+          const rz = -px * sinA + pz * cosA;
+          if (rx < minX) minX = rx;
+          if (rx > maxX) maxX = rx;
+          if (rz < minZ) minZ = rz;
+          if (rz > maxZ) maxZ = rz;
+
+          const dotPos = rx * camX + rz * camZ;
+          if (dotPos > 0) frontVerts++;
+          else if (dotPos < 0) backVerts++;
+
+          if (nrm) {
+            const nx = nrm.getX(i);
+            const nz = nrm.getZ(i);
+            const rnx = nx * cosA + nz * sinA;
+            const rnz = -nx * sinA + nz * cosA;
+            const facing = rnx * camX + rnz * camZ;
+            if (facing > 0.15) frontFacingArea += facing;
+          }
+        }
+      }
+
+      const spanX = Math.max(1e-4, maxX - minX);
+      const spanZ = Math.max(1e-4, maxZ - minZ);
+      const detailAsym = (frontVerts - backVerts) / Math.max(1, frontVerts + backVerts);
+      // Slight tie-breaker for canonical glTF +Z/+X silhouette visibility (panoramic aspect toward camera)
+      const widthBonus = spanX >= spanZ ? 0.08 : 0.0;
+      const yawPrior = yaw === 0 ? 0.05 : yaw === Math.PI * 0.5 ? 0.03 : 0.0;
+      const totalScore = detailAsym * 2.2 + (frontFacingArea / Math.max(1, frontVerts + backVerts)) * 0.4 + widthBonus + yawPrior;
+      if (totalScore > bestScore) {
+        bestScore = totalScore;
+        bestAngle = yaw;
+      }
     }
-    box.getSize(size);
-    box.getCenter(center);
+
+    if (bestAngle !== 0) {
+      const rotMatY = new THREE.Matrix4().makeRotationY(bestAngle);
+      box.makeEmpty();
+      for (const part of parts) {
+        part.geo.applyMatrix4(rotMatY);
+        part.geo.computeBoundingBox();
+        box.union(part.geo.boundingBox);
+      }
+      box.getSize(size);
+      box.getCenter(center);
+    }
   }
 
   // Fit hero bounding box into studio cutting board frame (sits flush at y = 0)

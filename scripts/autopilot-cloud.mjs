@@ -268,33 +268,44 @@ RULES:
  * Inspects the actual rendered 0-CUTS intact silhouette + 10-CUTS sliced-open interior
  * BEFORE spending 20+ minutes rendering 60fps MP4 — rejects any broken/ugly/hollow model!
  */
-async function runGeminiVisionQA(englishName, intactJpegB64, slicedJpegB64, apiKey, models) {
-  const prompt = `You are the strict Visual Quality Gate for @atomslice3d (viral 3D slicing Reels).
-Image 1 shows the uncut 3D model of "${englishName}" on a cutting board.
-Image 2 shows the exact same model mid-slice revealing its solid interior.
+async function runGeminiVisionQA(englishName, angleJpegs, slicedJpegB64, apiKey, models) {
+  const prompt = `You are the strict Visual Quality & Orientation Gate for @atomslice3d (viral 3D slicing Shorts/Reels).
+Images 1, 2, 3, and 4 show the SAME uncut 3D model of "${englishName}" on a cutting board rotated at 4 horizontal angles:
+- Image 1 = Angle A (0 degrees)
+- Image 2 = Angle B (90 degrees)
+- Image 3 = Angle C (180 degrees)
+- Image 4 = Angle D (270 degrees)
+Image 5 shows the model mid-slice revealing its solid interior.
 
-Inspect BOTH images carefully and return ONLY valid JSON:
+Inspect ALL 5 images carefully and return ONLY valid JSON:
 {
   "pass": true or false,
   "score": integer 1 to 10,
-  "reason": "short 1-sentence visual verdict"
+  "bestAngle": "A" or "B" or "C" or "D",
+  "reason": "short 1-sentence verdict explaining pass/fail and why this angle faces forward"
 }
 
-FAIL (pass: false) ONLY if:
-- The object looks like a plain untextured rectangular box, a broken flat sheet, invisible/tiny, or clipped wildly off-screen.
-- The sliced interior in Image 2 looks hollow/empty/broken instead of a solid colorful interior.
+STRICT RULES:
+1. FAIL (pass: false) if:
+   - The object in Images 1-4 is clearly the WRONG object for "${englishName}" (e.g., an empty plastic storage box instead of an action figure, or an Android logo instead of a dinosaur).
+   - It looks like a plain untextured rectangular box, broken flat sheet, invisible/tiny, or clipped off-screen.
+   - The sliced interior in Image 5 looks hollow/empty/broken instead of a colorful solid interior.
+2. FRONT-FACING ORIENTATION (CRITICAL!):
+   - Pick "bestAngle" ("A", "B", "C", or "D") that clearly shows the TRUE FRONT of the object facing toward the camera viewer (eyes, face, mouth, headlights, screen, front detail, recognizable heroic pose).
+   - NEVER pick an angle where a character, animal, head, or gadget has its BACK turned away from the viewer!`;
 
-PASS (pass: true) if the 3D object is clearly recognizable, sits nicely on the cutting board, and looks solid and visually engaging!`;
-
+  const imgs = Array.isArray(angleJpegs) && angleJpegs.length === 4 ? angleJpegs : [angleJpegs?.[0] || angleJpegs];
   const parts = [
     { text: prompt },
-    { inlineData: { mimeType: 'image/jpeg', data: intactJpegB64 } },
+    ...imgs.map((b64) => ({ inlineData: { mimeType: 'image/jpeg', data: b64 } })),
     { inlineData: { mimeType: 'image/jpeg', data: slicedJpegB64 } },
   ];
 
   const { model, data } = await callGeminiJson(parts, apiKey, models);
-  console.log(`[autopilot] Gemini Vision QA (${model}): pass=${data.pass} score=${data.score}/10 — ${data.reason}`);
-  return data;
+  const angleIdxMap = { A: 0, B: 1, C: 2, D: 3 };
+  const bestAngleIndex = angleIdxMap[String(data.bestAngle || 'A').toUpperCase().trim()] ?? 0;
+  console.log(`[autopilot] Gemini Vision QA (${model}): pass=${data.pass} score=${data.score}/10 bestAngle=${data.bestAngle || 'A'} — ${data.reason}`);
+  return { ...data, bestAngleIndex };
 }
 
 async function main() {
@@ -347,18 +358,10 @@ async function main() {
   }
   console.log(`[autopilot] Fresh NEVER-POSTED real 3D models available: ${freshPool.length} (top 5: ${freshPool.slice(0, 5).map((m) => m.assetId).join(', ')})`);
 
-  // Blend top-tier legends (priority >= 9) + rotating live Mega-Catalog gems (priority 8) so EVERY day mixes all 12 sources!
-  const tierS = freshPool.filter((m) => (m.priority || 5) >= 9).sort(() => Math.random() - 0.5);
-  const tierA = freshPool.filter((m) => (m.priority || 5) === 8).sort(() => Math.random() - 0.5);
-  const tierB = freshPool.filter((m) => (m.priority || 5) < 8).sort(() => Math.random() - 0.5);
-  const orderedPool = [];
-  let iS = 0, iA = 0;
-  while (iS < tierS.length || iA < tierA.length) {
-    if (iS < tierS.length) orderedPool.push(tierS[iS++]);
-    if (iS < tierS.length) orderedPool.push(tierS[iS++]);
-    if (iA < tierA.length) orderedPool.push(tierA[iA++]);
-  }
-  orderedPool.push(...tierB);
+  // Keep top viral-scored candidates on top (small jitter inside top 12 ONLY; never let dull Tier-A props jump ahead!)
+  const orderedPool = [...freshPool];
+  const topSlice = orderedPool.slice(0, 12).sort(() => Math.random() - 0.5);
+  orderedPool.splice(0, topSlice.length, ...topSlice);
 
   // 3. Optional Gemini Creative Director (picks best unused 3D model + fresh blade/board/studio + hook)
   const apiKey = process.env.GEMINI_API_KEY || '';
@@ -455,12 +458,13 @@ async function main() {
           throw new Error(`Solid voxel ratio too thin/spindly (${qa.meta.solidRatio} < 0.15 — only chunky satisfying 3D shapes allowed!)`);
         }
 
-        // Optional Gemini Vision QA Art-Director Check (when GEMINI_API_KEY is available)
+        // Optional Gemini Vision QA + 4-Angle Front Orientation Selector (always active in GitHub Actions!)
+        const yawAngles = [0, Math.PI * 0.5, Math.PI, Math.PI * 1.5];
         if (apiKey && geminiModels.length > 0) {
           try {
             const verdict = await runGeminiVisionQA(
               cand.asset.englishName,
-              qa.intactJpegB64,
+              qa.angleJpegs || [qa.intactJpegB64],
               qa.slicedJpegB64,
               apiKey,
               geminiModels
@@ -469,8 +473,13 @@ async function main() {
               console.warn(`[autopilot] Vision QA REJECTED "${cand.asset.englishName}": ${verdict.reason}`);
               continue;
             }
+            if (verdict && typeof verdict.bestAngleIndex === 'number' && !cand.asset.keepOrientation) {
+              cand.asset.keepOrientation = true;
+              cand.asset.rotateY = yawAngles[verdict.bestAngleIndex] ?? 0;
+              console.log(`[autopilot] Front Orientation Locked -> angle=${verdict.bestAngle || 'A'} (rotateY=${cand.asset.rotateY.toFixed(2)} rad)`);
+            }
           } catch (visionErr) {
-            console.warn(`[autopilot] Vision QA skipped (${visionErr.message?.slice(0, 140)}) — programmatic solid-mesh QA passed!`);
+            console.warn(`[autopilot] Vision QA skipped (${visionErr.message?.slice(0, 140)}) — programmatic solid-mesh + front heuristic passed!`);
           }
         }
 
@@ -551,7 +560,9 @@ async function main() {
       ctaOutro: false,
     });
 
-    // Optional dedicated 55s 6-round progression render for YouTube Shorts + TikTok (watch-time optimized!)
+    // Optional dedicated ~26-28s 4-round high-retention progression for YouTube Shorts + TikTok!
+    // Data showed 57s slow Round 1 dropped avg views (762) vs fast 15-19s (1,621);
+    // 4 rapid rounds [10, 50, 150, 1000] @ scale 0.62 finishes Round 1 in ~4.2s & hits ~26s total (high % + 2x watch time!)
     const needsLongShort =
       !quick &&
       !args.includes('--single-render') &&
@@ -560,7 +571,7 @@ async function main() {
     let ytManifest = null;
     if (needsLongShort) {
       const ytFps = process.env.CI ? Math.min(fps, 30) : fps;
-      console.log(`\n[autopilot] Rendering dedicated 6-round ~54s YouTube Shorts + TikTok edition (${width}x${height} @ ${ytFps}fps)...`);
+      console.log(`\n[autopilot] Rendering dedicated 4-round ~26s high-retention YouTube Shorts + TikTok edition (${width}x${height} @ ${ytFps}fps)...`);
       ytManifest = await renderHeadlessVideo({
         objectId: 'external-glb',
         modelUrl: approved.modelUrl,
@@ -577,8 +588,8 @@ async function main() {
         width,
         height,
         fps: ytFps,
-        rounds: [10, 50, 100, 250, 500, 1000],
-        durationScale: 0.83,
+        rounds: [10, 50, 150, 1000],
+        durationScale: 0.62,
         showHud: true,
         ctaOutro: false,
         outputName: `${manifest.slug}-ytshorts-${Date.now()}`,

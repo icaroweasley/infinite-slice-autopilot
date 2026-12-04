@@ -89,10 +89,10 @@ export function buildYouTubeMetadata(manifest, config) {
     ? '#gaming #tech'
     : '#blender3d #kineticsand';
 
-  // Exact high-CTR curiosity question formula proven by top niche channel (21M+ views / 25 days)
+  // Mix our two highest-performing YouTube Shorts title archetypes (curiosity question + numeric 10->1,000 reveal!)
   const titles = [
     `How Many Cuts to Turn ${aAn} ${objName} Into ${spelledCubes}? ${objEmoji}🔪🤯 #Shorts`,
-    `How Many Cuts to Turn ${aAn} ${objName} Into Dust? ${spelledCubes}! ${objEmoji}🔪🤯 #Shorts`,
+    `10 → ${maxCuts} Cuts on ${aAn} ${objName}! ${compactCubes ? `${compactCubes} Cubes! ` : ''}${objEmoji}🤯 #Shorts`,
   ];
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   let title = titles[hash % titles.length];
