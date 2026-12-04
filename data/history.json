@@ -6444,6 +6444,62 @@
           "url": "https://www.youtube.com/shorts/bdVZk2nQRSw"
         }
       }
+    },
+    {
+      "id": "slice-1796401221626",
+      "createdAt": "2026-12-04T16:20:21.626Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:penguin-fbxvsc6pe-v",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.3457,
+      "slug": "3d-poly-penguin-fbxvsc6pe-v",
+      "name": "Cute Toy Penguin",
+      "englishName": "Cute Toy Penguin",
+      "cutterId": "custom",
+      "cutterPrompt": "Laser-etched polished obsidian butcher knife with glowing warm amber edge",
+      "surfaceId": "custom",
+      "surfacePrompt": "Vibrant ultramarine blue matte ceramic tile cutting board with crisp white grout",
+      "envId": "custom",
+      "envPrompt": "Bright sunshine yellow plaster studio background with soft warm architectural lighting",
+      "conceptSummary": "Cute Toy Penguin [hf:poly:penguin-fbxvsc6pe-v | interior=cake-rainbow] | blade=Laser-etched polished obsidian butcher knife with glowing warm amber edge | board=Vibrant ultramarine blue matte ceramic tile cutting board with crisp white grout | studio=Bright sunshine yellow plaster studio background with soft warm architectural lighting",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 11978076,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-penguin-fbxvsc6pe-v-bright-sunshine-yellow-plaster-s-2026-12-04T16-10-26.mp4",
+      "caption": "You won't believe what's hiding inside this Penguin at 1,000 cuts! 🐧✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-04T16:21:11.790Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871082797684267",
+        "mediaId": "18118254605145438",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871082797684267",
+        "firstCommentId": "17892966210477728",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1135812959214529",
+          "postId": "122110212879557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1135812959214529/",
+          "firstCommentId": null
+        },
+        "caption": "You won't believe what's hiding inside this Penguin at 1,000 cuts! 🐧✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "k61qxVIhE0I",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/k61qxVIhE0I"
+        }
+      }
     }
   ]
 }
