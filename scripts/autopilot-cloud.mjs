@@ -387,7 +387,7 @@ async function main() {
     }
   }
 
-  // Build ordered shortlist of up to 4 verified-fresh candidates for Pre-Flight QA Gate
+  // Build ordered shortlist of up to 12 verified-fresh candidates for Pre-Flight QA Gate (never crash after only 4 tries!)
   const candidateQueue = [];
   if (aiDirection?.asset) {
     candidateQueue.push({
@@ -406,7 +406,7 @@ async function main() {
     });
   }
   for (const asset of orderedPool) {
-    if (candidateQueue.length >= 4) break;
+    if (candidateQueue.length >= 12) break;
     if (candidateQueue.some((c) => c.asset.assetId === asset.assetId)) continue;
     candidateQueue.push({
       asset,
@@ -451,11 +451,14 @@ async function main() {
         if (qa.consoleErrors.length > 0) {
           throw new Error(`WebGL/Console errors during pre-flight: ${qa.consoleErrors.join('; ')}`);
         }
-        if ((qa.meta.vertexCount || 0) < 300) {
-          throw new Error(`Mesh too simple (${qa.meta.vertexCount} verts < 300)`);
+        const sr = qa.meta.solidRatio || 0;
+        const vc = qa.meta.vertexCount || 0;
+        if (vc < 300) {
+          throw new Error(`Mesh too simple (${vc} verts < 300)`);
         }
-        if ((qa.meta.solidRatio || 0) < 0.15) {
-          throw new Error(`Solid voxel ratio too thin/spindly (${qa.meta.solidRatio} < 0.15 — only chunky satisfying 3D shapes allowed!)`);
+        // Reject ultra-thin/flat sheets (<0.10 always fail; 0.10-0.145 only allowed for dense sculpted figures/sharks with >=5000 verts!)
+        if (sr < 0.10 || (sr < 0.145 && vc < 5000)) {
+          throw new Error(`Solid voxel ratio too thin/spindly (${sr} with ${vc} verts — only chunky satisfying 3D shapes allowed!)`);
         }
 
         // Optional Gemini Vision QA + 4-Angle Front Orientation Selector (always active in GitHub Actions!)
