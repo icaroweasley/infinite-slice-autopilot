@@ -7259,6 +7259,62 @@
           "url": "https://www.youtube.com/shorts/G5gi2JYZuPM"
         }
       }
+    },
+    {
+      "id": "slice-1796508880397",
+      "createdAt": "2026-12-05T22:14:40.397Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:christmas-presents-cpgfk22tprp",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.244,
+      "slug": "3d-poly-christmas-presents-cpgfk22tprp",
+      "name": "Christmas Presents",
+      "englishName": "Christmas Presents",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald jade stone slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Christmas Presents [hf:poly:christmas-presents-cpgfk22tprp | interior=amethyst-crystal] | blade=Emerald green plasma lightsaber | board=Deep emerald jade stone slab with gold veins | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 8349729,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-christmas-presents-cpgfk-warm-terracotta-sunset-plaster-a-2026-12-05T22-02-56.mp4",
+      "caption": "Headphones ON 🎧 Slicing a Christmas Presents 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-05T22:15:24.188Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871343221684267",
+        "mediaId": "18435955327148273",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871343221684267",
+        "firstCommentId": "18013905254990882",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2154700405437326",
+          "postId": "122110895517557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2154700405437326/",
+          "firstCommentId": null
+        },
+        "caption": "Headphones ON 🎧 Slicing a Christmas Presents 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "SnWMs9tr1ro",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/SnWMs9tr1ro"
+        }
+      }
     }
   ]
 }
