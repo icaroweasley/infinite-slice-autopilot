@@ -7203,6 +7203,62 @@
           "publicPostIds": []
         }
       }
+    },
+    {
+      "id": "slice-1796488693552",
+      "createdAt": "2026-12-05T16:38:13.552Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "obja:l-p-shark-cage-diving-scene-5bf4fcbb",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.5005,
+      "slug": "3d-obja-l-p-shark-cage-diving-scene-5bf4",
+      "name": "L P Shark Cage Diving",
+      "englishName": "L P Shark Cage Diving",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Rose pink marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "L P Shark Cage Diving [hf:obja:l-p-shark-cage-diving-scene-5bf4fcbb | interior=amethyst-crystal] | blade=Glowing lava magma cleaver | board=Rose pink marble slab with gold veins | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 19160950,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-obja-l-p-shark-cage-diving-sc-deep-midnight-navy-luxury-hex-mo-2026-12-05T16-11-57.mp4",
+      "caption": "Headphones ON 🎧 Slicing a L P Shark Cage Diving 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-05T16:39:01.862Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871296562684267",
+        "mediaId": "18073985126787458",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871296562684267",
+        "firstCommentId": "18505104019101784",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1146064688416584",
+          "postId": "122110769307557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1146064688416584/",
+          "firstCommentId": null
+        },
+        "caption": "Headphones ON 🎧 Slicing a L P Shark Cage Diving 1,000 times into dust 🔪✨\n\nDid you guess what was inside before 0:04? Comment YES or NO 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "G5gi2JYZuPM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/G5gi2JYZuPM"
+        }
+      }
     }
   ]
 }
