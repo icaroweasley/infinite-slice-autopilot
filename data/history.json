@@ -7139,6 +7139,70 @@
           "thumbnailSet": false
         }
       }
+    },
+    {
+      "id": "slice-1796488237895",
+      "createdAt": "2026-12-05T16:30:37.895Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:sandwich-and-fries-bz0wadql7ma",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.1272,
+      "slug": "3d-poly-sandwich-and-fries-bz0wadql7ma",
+      "name": "Sandwich And Fries",
+      "englishName": "Sandwich And Fries",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Rose pink marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Sandwich And Fries [hf:poly:sandwich-and-fries-bz0wadql7ma | interior=marble-damascus] | blade=Glowing lava magma cleaver | board=Rose pink marble slab with gold veins | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 4575594,
+      "durationSec": 14.283,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-sandwich-and-fries-bz0wa-deep-midnight-navy-luxury-hex-mo-2026-12-05T16-29-27.mp4",
+      "caption": "10 → 1,000 cuts on a Sandwich And Fries = 4.6M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-05T16:31:29.485Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871295479684267",
+        "mediaId": "18426807157153902",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871295479684267",
+        "firstCommentId": "18153009736549060",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4075393082756209",
+          "postId": "122110764573557835",
+          "permalinkUrl": "https://www.facebook.com/reel/4075393082756209/",
+          "firstCommentId": null
+        },
+        "caption": "10 → 1,000 cuts on a Sandwich And Fries = 4.6M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "o_GAbBWg4rI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/o_GAbBWg4rI"
+        },
+        "tiktok": {
+          "provider": "tiktok-api",
+          "mode": "inbox",
+          "privacyLevel": "INBOX_DRAFT",
+          "publishId": "v_inbox_file~v2.7715858338290157588",
+          "status": "SEND_TO_USER_INBOX",
+          "publicPostIds": []
+        }
+      }
     }
   ]
 }
