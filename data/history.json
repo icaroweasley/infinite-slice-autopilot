@@ -7315,6 +7315,62 @@
           "url": "https://www.youtube.com/shorts/SnWMs9tr1ro"
         }
       }
+    },
+    {
+      "id": "slice-1796509998230",
+      "createdAt": "2026-12-05T22:33:18.230Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:french-press-6w6oraqiqks",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.4323,
+      "slug": "3d-poly-french-press-6w6oraqiqks",
+      "name": "French Press",
+      "englishName": "French Press",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic Michelin slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "French Press [hf:poly:french-press-6w6oraqiqks | interior=matcha-cream] | blade=Mirror-polished Japanese chef knife with dark walnut handle | board=Brushed copper metallic Michelin slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 17337938,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-french-press-6w6oraqiqks-amalfi-lemon-yellow-sunny-medite-2026-12-05T22-19-08.mp4",
+      "caption": "Is this French Press real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-05T22:34:03.928Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871346272684267",
+        "mediaId": "17867755830692442",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871346272684267",
+        "firstCommentId": "18083265332766047",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1778651519892163",
+          "postId": "122110899303557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1778651519892163/",
+          "firstCommentId": null
+        },
+        "caption": "Is this French Press real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "0l0NNdM9lvQ",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/0l0NNdM9lvQ"
+        }
+      }
     }
   ]
 }
