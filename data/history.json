@@ -7954,6 +7954,62 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796528876879",
+      "createdAt": "2026-12-06T03:47:56.879Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:espresso-pot-fsquynyjkya",
+      "interiorStyle": "cake-chocolate",
+      "solidRatio": 0.3026,
+      "slug": "3d-poly-espresso-pot-fsquynyjkya",
+      "name": "Italian Moka Espresso Pot",
+      "englishName": "Italian Moka Espresso Pot",
+      "cutterId": "custom",
+      "cutterPrompt": "Iridescent rainbow anodized titanium cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Polished rose quartz crystal slab with brass inlay",
+      "envId": "custom",
+      "envPrompt": "Vibrant cobalt blue Moroccan zellige tile studio",
+      "conceptSummary": "Italian Moka Espresso Pot [hf:poly:espresso-pot-fsquynyjkya | interior=cake-chocolate] | blade=Iridescent rainbow anodized titanium cleaver | board=Polished rose quartz crystal slab with brass inlay | studio=Vibrant cobalt blue Moroccan zellige tile studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 12273182,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-espresso-pot-fsquynyjkya-vibrant-cobalt-blue-moroccan-zel-2026-12-06T03-31-13.mp4",
+      "caption": "Wait until you see what's inside this Italian Espresso Pot at 1,000 cuts ☕🤯\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-06T03:48:39.931Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871395814684267",
+        "mediaId": "18232657084334075",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871395814684267",
+        "firstCommentId": "18025228850731570",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2959156381150603",
+          "postId": "122110972011557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2959156381150603/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Italian Espresso Pot at 1,000 cuts ☕🤯\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "aAjYJk10tOs",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/aAjYJk10tOs"
+        }
+      }
     }
   ]
 }
