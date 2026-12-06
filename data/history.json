@@ -8234,6 +8234,62 @@
           "url": "https://www.youtube.com/shorts/TQO51xy9rK8"
         }
       }
+    },
+    {
+      "id": "slice-1796597119068",
+      "createdAt": "2026-12-06T22:45:19.068Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:peapod-5nbjieddcuj",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.2937,
+      "slug": "3d-poly-peapod-5nbjieddcuj",
+      "name": "Peapod",
+      "englishName": "Peapod",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "conceptSummary": "Peapod [hf:poly:peapod-5nbjieddcuj | interior=marble-damascus] | blade=Glowing lava magma cleaver | board=Frosted mint ice glass slab with glow edge | studio=Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 5259352,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-peapod-5nbjieddcuj-cyberpunk-violet-neon-brushed-me-2026-12-06T22-29-10.mp4",
+      "caption": "10 → 1,000 cuts on a Peapod = 5.3M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-06T22:46:01.728Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871582579684267",
+        "mediaId": "18127890844911324",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871582579684267",
+        "firstCommentId": "18096056777290349",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1860929355112034",
+          "postId": "122111390715557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1860929355112034/",
+          "firstCommentId": null
+        },
+        "caption": "10 → 1,000 cuts on a Peapod = 5.3M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "mrOfEFQ59DU",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/mrOfEFQ59DU"
+        }
+      }
     }
   ]
 }
