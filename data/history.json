@@ -8122,6 +8122,62 @@
           "url": "https://www.youtube.com/shorts/UJQaQxyF3mI"
         }
       }
+    },
+    {
+      "id": "slice-1796574442029",
+      "createdAt": "2026-12-06T16:27:22.029Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "obja:froggie-pie-by-lemonscribs-41e0a74b",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.1485,
+      "slug": "3d-obja-froggie-pie-by-lemonscribs-41e0a",
+      "name": "Kawaii Froggie Pie",
+      "englishName": "Kawaii Froggie Pie",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword with polished brass tsuba",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and turquoise epoxy resin river cutting board",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist ceramic studio with soft daylight",
+      "conceptSummary": "Kawaii Froggie Pie [hf:obja:froggie-pie-by-lemonscribs-41e0a74b | interior=cake-rainbow] | blade=Rose pink crystal katana sword with polished brass tsuba | board=Walnut wood and turquoise epoxy resin river cutting board | studio=Dusty lavender architectural minimalist ceramic studio with soft daylight",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 6405934,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-obja-froggie-pie-by-lemonscri-dusty-lavender-architectural-min-2026-12-06T16-14-07.mp4",
+      "caption": "Slicing this cute Froggie Pie into 1,000 pieces reveals pure magic 🐸✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-06T16:28:11.698Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871523950684267",
+        "mediaId": "18125686051980004",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871523950684267",
+        "firstCommentId": "18080043935773384",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1475458284554262",
+          "postId": "122111248125557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1475458284554262/",
+          "firstCommentId": null
+        },
+        "caption": "Slicing this cute Froggie Pie into 1,000 pieces reveals pure magic 🐸✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "bej2-TKdJkk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/bej2-TKdJkk"
+        }
+      }
     }
   ]
 }
