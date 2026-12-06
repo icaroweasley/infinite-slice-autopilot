@@ -8066,6 +8066,62 @@
           "url": "https://www.youtube.com/shorts/0G1qWDUZBJ0"
         }
       }
+    },
+    {
+      "id": "slice-1796553149785",
+      "createdAt": "2026-12-06T10:32:29.785Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:broccoli-e2z3xdxtt41",
+      "interiorStyle": "marble-damascus",
+      "solidRatio": 0.2368,
+      "slug": "3d-poly-broccoli-e2z3xdxtt41",
+      "name": "Broccoli",
+      "englishName": "Broccoli",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Broccoli [hf:poly:broccoli-e2z3xdxtt41 | interior=marble-damascus] | blade=Mint frosted crystal butcher cleaver | board=Sage green pastel Venetian terrazzo stone slab | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 9349696,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-broccoli-e2z3xdxtt41-peach-coral-warm-summer-tile-stu-2026-12-06T10-14-53.mp4",
+      "caption": "10 → 1,000 cuts on a Broccoli = 9.3M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-06T10:33:16.332Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871451932684267",
+        "mediaId": "18130616965894900",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871451932684267",
+        "firstCommentId": "18003009507047662",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "30071654082441907",
+          "postId": "122111094837557835",
+          "permalinkUrl": "https://www.facebook.com/reel/30071654082441907/",
+          "firstCommentId": null
+        },
+        "caption": "10 → 1,000 cuts on a Broccoli = 9.3M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "UJQaQxyF3mI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/UJQaQxyF3mI"
+        }
+      }
     }
   ]
 }
