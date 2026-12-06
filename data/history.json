@@ -8010,6 +8010,62 @@
           "url": "https://www.youtube.com/shorts/aAjYJk10tOs"
         }
       }
+    },
+    {
+      "id": "slice-1796530792736",
+      "createdAt": "2026-12-06T04:19:52.736Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:toco-toucan-ffvqukpnc62",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.1374,
+      "slug": "3d-poly-toco-toucan-ffvqukpnc62",
+      "name": "Tropical Toco Toucan",
+      "englishName": "Tropical Toco Toucan",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green Damascus steel cleaver with brass handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Speckled peach and mint Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Sunlit apricot orange arched gallery studio with soft bounce lighting",
+      "conceptSummary": "Tropical Toco Toucan [hf:poly:toco-toucan-ffvqukpnc62 | interior=cake-rainbow] | blade=Emerald green Damascus steel cleaver with brass handle | board=Speckled peach and mint Venetian terrazzo stone slab | studio=Sunlit apricot orange arched gallery studio with soft bounce lighting",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 4189606,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-toco-toucan-ffvqukpnc62-sunlit-apricot-orange-arched-gal-2026-12-06T04-11-01.mp4",
+      "caption": "Wait until you see what's inside this Tropical Toucan at 1,000 cuts! 🤯\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-06T04:20:43.594Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871398907684267",
+        "mediaId": "18065660288575221",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871398907684267",
+        "firstCommentId": "18510178075098605",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1173954455370780",
+          "postId": "122110979193557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1173954455370780/",
+          "firstCommentId": null
+        },
+        "caption": "Wait until you see what's inside this Tropical Toucan at 1,000 cuts! 🤯\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "0G1qWDUZBJ0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/0G1qWDUZBJ0"
+        }
+      }
     }
   ]
 }
