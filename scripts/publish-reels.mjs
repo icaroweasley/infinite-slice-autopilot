@@ -144,16 +144,17 @@ async function publishViaN8n(videoPath, manifest, caption) {
   return { provider: 'n8n', status: res.status, response: text.slice(0, 400) };
 }
 
-async function publishViaMetaGraph(videoPath, manifest, caption) {
+function resolveInstagramAuthConfig() {
   const token = (process.env.IG_ACCESS_TOKEN || '').trim();
   if (!token) {
     throw new Error('IG_ACCESS_TOKEN must be set in .env / GitHub Secrets for Instagram publishing.');
   }
-
-  // Auto-detect Instagram Login token (starts with "IG") vs Facebook Graph token (starts with "EAA")
   const isIgLogin = token.startsWith('IG');
   const apiBase = (process.env.IG_API_BASE || (isIgLogin ? 'https://graph.instagram.com/v21.0' : 'https://graph.facebook.com/v21.0')).replace(/\/$/, '');
+  return { token, isIgLogin, apiBase };
+}
 
+async function resolveInstagramUserId({ token, isIgLogin, apiBase }) {
   let igUserId = (process.env.IG_USER_ID || '').trim();
   if (!igUserId) {
     if (isIgLogin) {
@@ -168,58 +169,58 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
       throw new Error('IG_USER_ID must be set in .env / GitHub Secrets when using a Facebook Graph (EAA...) token.');
     }
   }
+  return igUserId;
+}
 
-  let videoUrl = process.env.PUBLIC_VIDEO_BASE_URL
-    ? `${process.env.PUBLIC_VIDEO_BASE_URL.replace(/\/$/, '')}/${path.basename(videoPath)}`
-    : await uploadToCloudinary(videoPath);
-
+/**
+ * Shared Instagram container uploader + status poller + media_publish (used for both REELS and STORIES).
+ */
+async function uploadAndPublishInstagramContainer({
+  apiBase,
+  igUserId,
+  token,
+  mediaType,
+  videoPath,
+  videoUrl = null,
+  extraParams = {},
+  logTag = 'publish',
+}) {
   let creationId = null;
+  let resolvedUrl = videoUrl;
 
-  // Pick a vibrant mid-slice cover frame (~3.5s on 12.6s loops, right when Round 1/2 opens the colorful solid interior!)
-  const thumbOffsetMs = Math.round(
-    Math.min(4800, Math.max(2600, Number(manifest.durationSec || 12.6) * 280))
-  );
-
-  if (videoUrl) {
-    // 1A. Create Reels media container from public HTTPS video URL (Cloudinary or custom CDN)
-    console.log(`[publish] Creating Reels container on ${apiBase} via public video_url (cover=${thumbOffsetMs}ms)...`);
+  if (resolvedUrl) {
+    console.log(`[${logTag}] Creating ${mediaType} container on ${apiBase} via public video_url...`);
     const createParams = new URLSearchParams({
-      media_type: 'REELS',
-      video_url: videoUrl,
-      caption,
-      share_to_feed: 'true',
-      thumb_offset: String(thumbOffsetMs),
+      media_type: mediaType,
+      video_url: resolvedUrl,
+      ...extraParams,
       access_token: token,
     });
     const createRes = await fetch(`${apiBase}/${igUserId}/media?${createParams}`, { method: 'POST' });
     const createJson = await createRes.json();
     if (!createRes.ok || !createJson.id) {
-      throw new Error(`Meta Graph container error: ${JSON.stringify(createJson)}`);
+      throw new Error(`Meta Graph ${mediaType} container error: ${JSON.stringify(createJson)}`);
     }
     creationId = createJson.id;
   } else {
-    // 1B. Direct Resumable Binary Upload to Meta with automatic 3x transient retry (no external CDN needed!)
     const fileBuf = fs.readFileSync(videoPath);
     let lastUpErr = null;
     for (let attempt = 1; attempt <= 3; attempt++) {
-      console.log(`[publish] No Cloudinary/CDN configured — using direct Meta resumable binary upload on ${apiBase} (cover=${thumbOffsetMs}ms, attempt ${attempt}/3)...`);
+      console.log(`[${logTag}] Creating ${mediaType} resumable container on ${apiBase} (attempt ${attempt}/3)...`);
       const createParams = new URLSearchParams({
-        media_type: 'REELS',
+        media_type: mediaType,
         upload_type: 'resumable',
-        caption,
-        share_to_feed: 'true',
-        thumb_offset: String(thumbOffsetMs),
+        ...extraParams,
         access_token: token,
       });
       const createRes = await fetch(`${apiBase}/${igUserId}/media?${createParams}`, { method: 'POST' });
       const createJson = await createRes.json();
       if (!createRes.ok || !createJson.id || !createJson.uri) {
         lastUpErr = new Error(
-          `Meta resumable container init failed: ${JSON.stringify(createJson)}. ` +
-          `If your token does not support direct resumable upload, configure CLOUDINARY_CLOUD_NAME + CLOUDINARY_UPLOAD_PRESET.`
+          `Meta resumable ${mediaType} container init failed: ${JSON.stringify(createJson)}`
         );
         if (attempt < 3) {
-          console.warn(`[publish] Container init warning (attempt ${attempt}/3): ${lastUpErr.message.slice(0, 200)} — retrying in 6s...`);
+          console.warn(`[${logTag}] Container init warning (attempt ${attempt}/3): ${lastUpErr.message.slice(0, 200)} — retrying in 6s...`);
           await new Promise((r) => setTimeout(r, 6000));
           continue;
         }
@@ -227,7 +228,7 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
       }
       creationId = createJson.id;
       const uploadUri = createJson.uri;
-      console.log(`[publish] Streaming ${(fileBuf.length / (1024 * 1024)).toFixed(2)} MB binary directly to ${uploadUri}...`);
+      console.log(`[${logTag}] Streaming ${(fileBuf.length / (1024 * 1024)).toFixed(2)} MB binary to ${uploadUri}...`);
       const upRes = await fetch(uploadUri, {
         method: 'POST',
         headers: {
@@ -240,21 +241,20 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
       });
       const upText = await upRes.text();
       if (upRes.ok) {
-        console.log(`[publish] Binary upload accepted: ${upText.slice(0, 160)}`);
-        videoUrl = uploadUri;
+        console.log(`[${logTag}] Binary upload accepted: ${upText.slice(0, 160)}`);
+        resolvedUrl = uploadUri;
         lastUpErr = null;
         break;
       }
       lastUpErr = new Error(`Meta binary rupload failed (${upRes.status}): ${upText.slice(0, 400)}`);
       if (attempt < 3) {
-        console.warn(`[publish] Transient rupload error (attempt ${attempt}/3): ${lastUpErr.message} — retrying fresh container in 8s...`);
+        console.warn(`[${logTag}] Transient rupload error (attempt ${attempt}/3): ${lastUpErr.message} — retrying fresh container in 8s...`);
         await new Promise((r) => setTimeout(r, 8000));
       }
     }
     if (lastUpErr) throw lastUpErr;
   }
 
-  // 2. Poll container processing status until FINISHED (max ~4 minutes)
   let status = 'IN_PROGRESS';
   for (let i = 0; i < 48; i++) {
     await new Promise((r) => setTimeout(r, 5000));
@@ -263,17 +263,16 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
     );
     const pollJson = await pollRes.json();
     status = pollJson.status_code || 'UNKNOWN';
-    console.log(`[publish] IG container ${creationId} status: ${status}${pollJson.status ? ` (${pollJson.status})` : ''}`);
+    console.log(`[${logTag}] IG ${mediaType} container ${creationId} status: ${status}${pollJson.status ? ` (${pollJson.status})` : ''}`);
     if (status === 'FINISHED') break;
     if (status === 'ERROR' || status === 'EXPIRED') {
-      throw new Error(`IG container failed with status: ${status} (${JSON.stringify(pollJson)})`);
+      throw new Error(`IG ${mediaType} container failed with status: ${status} (${JSON.stringify(pollJson)})`);
     }
   }
   if (status !== 'FINISHED') {
-    throw new Error(`Timed out waiting for IG container ${creationId} (last status: ${status})`);
+    throw new Error(`Timed out waiting for IG ${mediaType} container ${creationId} (last status: ${status})`);
   }
 
-  // 3. Publish Reel
   const pubParams = new URLSearchParams({
     creation_id: creationId,
     access_token: token,
@@ -281,14 +280,45 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
   const pubRes = await fetch(`${apiBase}/${igUserId}/media_publish?${pubParams}`, { method: 'POST' });
   const pubJson = await pubRes.json();
   if (!pubRes.ok || !pubJson.id) {
-    throw new Error(`Meta Graph media_publish error: ${JSON.stringify(pubJson)}`);
+    throw new Error(`Meta Graph ${mediaType} media_publish error: ${JSON.stringify(pubJson)}`);
   }
+
+  return { creationId, mediaId: pubJson.id, videoUrl: resolvedUrl };
+}
+
+async function publishViaMetaGraph(videoPath, manifest, caption) {
+  const { token, isIgLogin, apiBase } = resolveInstagramAuthConfig();
+  const igUserId = await resolveInstagramUserId({ token, isIgLogin, apiBase });
+
+  const cdnUrl = process.env.PUBLIC_VIDEO_BASE_URL
+    ? `${process.env.PUBLIC_VIDEO_BASE_URL.replace(/\/$/, '')}/${path.basename(videoPath)}`
+    : await uploadToCloudinary(videoPath);
+
+  // Pick a vibrant mid-slice cover frame (~3.5s on 12.6s loops, right when Round 1/2 opens the colorful solid interior!)
+  const thumbOffsetMs = Math.round(
+    Math.min(4800, Math.max(2600, Number(manifest.durationSec || 12.6) * 280))
+  );
+
+  const { creationId, mediaId, videoUrl } = await uploadAndPublishInstagramContainer({
+    apiBase,
+    igUserId,
+    token,
+    mediaType: 'REELS',
+    videoPath,
+    videoUrl: cdnUrl,
+    extraParams: {
+      caption,
+      share_to_feed: 'true',
+      thumb_offset: String(thumbOffsetMs),
+    },
+    logTag: 'publish',
+  });
 
   // 4. Auto-post an engaging conversation-starter 1st comment (breaks the "0 comments" dead-zone!)
   let firstCommentId = null;
   try {
     const commentText = buildInstagramFirstComment(manifest);
-    const cRes = await fetch(`${apiBase}/${pubJson.id}/comments`, {
+    const cRes = await fetch(`${apiBase}/${mediaId}/comments`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({
@@ -299,7 +329,7 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
     const cJson = await cRes.json();
     if (cRes.ok && cJson.id) {
       firstCommentId = cJson.id;
-      console.log(`[publish] Auto-posted 1st engagement comment on Reel ${pubJson.id} (commentId=${firstCommentId})`);
+      console.log(`[publish] Auto-posted 1st engagement comment on Reel ${mediaId} (commentId=${firstCommentId})`);
     } else {
       console.warn(`[publish] 1st comment warning: ${JSON.stringify(cJson).slice(0, 200)}`);
     }
@@ -307,7 +337,27 @@ async function publishViaMetaGraph(videoPath, manifest, caption) {
     console.warn(`[publish] 1st comment skipped: ${cErr.message}`);
   }
 
-  return { provider: isIgLogin ? 'instagram-api' : 'meta-graph', creationId, mediaId: pubJson.id, videoUrl, firstCommentId };
+  return { provider: isIgLogin ? 'instagram-api' : 'meta-graph', creationId, mediaId, videoUrl, cdnUrl, firstCommentId };
+}
+
+/**
+ * Publishes the short 9:16 MP4 directly to Instagram Stories (media_type=STORIES).
+ */
+export async function publishInstagramStory({ videoPath, cdnUrl = null } = {}) {
+  const { token, isIgLogin, apiBase } = resolveInstagramAuthConfig();
+  const igUserId = await resolveInstagramUserId({ token, isIgLogin, apiBase });
+  const res = await uploadAndPublishInstagramContainer({
+    apiBase,
+    igUserId,
+    token,
+    mediaType: 'STORIES',
+    videoPath,
+    videoUrl: cdnUrl,
+    extraParams: {},
+    logTag: 'publish-ig-story',
+  });
+  console.log(`[publish-ig-story] Instagram Story PUBLISHED! mediaId=${res.mediaId}`);
+  return { status: 'published', mediaId: res.mediaId, creationId: res.creationId };
 }
 
 /**
@@ -351,6 +401,86 @@ async function resolveFacebookPageCredentials() {
 }
 
 /**
+ * Shared 3-phase Facebook Page video uploader (used by both /{page-id}/video_reels and /{page-id}/video_stories).
+ */
+async function uploadFacebookThreePhaseVideo({ pageId, pageToken, pageName, edge, fileBuf, finishExtras = {}, logTag = 'publish-fb' }) {
+  const apiBase = 'https://graph.facebook.com/v21.0';
+  let videoId = null;
+  let lastErr = null;
+
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    console.log(`[${logTag}] Starting ${edge} upload to "${pageName}" (${pageId}) (attempt ${attempt}/3)...`);
+    const startRes = await fetch(`${apiBase}/${pageId}/${edge}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        upload_phase: 'start',
+        access_token: pageToken,
+      }),
+    });
+    const startJson = await startRes.json();
+    if (!startRes.ok || !startJson.video_id || !startJson.upload_url) {
+      lastErr = new Error(`FB ${edge} start failed (${startRes.status}): ${JSON.stringify(startJson).slice(0, 320)}`);
+      if (attempt < 3) {
+        console.warn(`[${logTag}] ${lastErr.message} — retrying in 6s...`);
+        await new Promise((r) => setTimeout(r, 6000));
+        continue;
+      }
+      throw lastErr;
+    }
+
+    videoId = startJson.video_id;
+    const uploadUrl = startJson.upload_url;
+
+    console.log(`[${logTag}] Streaming ${(fileBuf.length / (1024 * 1024)).toFixed(2)} MB to Facebook ${edge} (${videoId})...`);
+    const upRes = await fetch(uploadUrl, {
+      method: 'POST',
+      headers: {
+        Authorization: `OAuth ${pageToken}`,
+        offset: '0',
+        file_size: String(fileBuf.length),
+        'Content-Type': 'application/octet-stream',
+      },
+      body: fileBuf,
+    });
+    const upText = await upRes.text();
+    if (!upRes.ok) {
+      lastErr = new Error(`FB ${edge} rupload failed (${upRes.status}): ${upText.slice(0, 320)}`);
+      if (attempt < 3) {
+        console.warn(`[${logTag}] ${lastErr.message} — retrying fresh session in 8s...`);
+        await new Promise((r) => setTimeout(r, 8000));
+        continue;
+      }
+      throw lastErr;
+    }
+
+    const finishRes = await fetch(`${apiBase}/${pageId}/${edge}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        upload_phase: 'finish',
+        video_id: videoId,
+        ...finishExtras,
+        access_token: pageToken,
+      }),
+    });
+    const finishJson = await finishRes.json();
+    if (!finishRes.ok || finishJson.error) {
+      lastErr = new Error(`FB ${edge} finish failed (${finishRes.status}): ${JSON.stringify(finishJson).slice(0, 320)}`);
+      if (attempt < 3) {
+        console.warn(`[${logTag}] ${lastErr.message} — retrying in 8s...`);
+        await new Promise((r) => setTimeout(r, 8000));
+        continue;
+      }
+      throw lastErr;
+    }
+
+    return { videoId, postId: finishJson.post_id || null, finishJson, apiBase };
+  }
+  throw lastErr || new Error(`Facebook ${edge} upload failed`);
+}
+
+/**
  * Publishes the exact same 9:16 MP4 directly to the linked Facebook Page as a native Facebook Reel
  * using Meta's official 3-phase /{page-id}/video_reels API (start -> rupload -> finish).
  */
@@ -368,122 +498,76 @@ export async function publishFacebookReel({ videoPath, manifest = {}, caption, t
   const fbTitle = title || fbMeta.title;
 
   const { pageId, pageToken, pageName } = creds;
-  const apiBase = 'https://graph.facebook.com/v21.0';
   const fileBuf = fs.readFileSync(videoPath);
+  const finishExtras = { video_state: 'PUBLISHED', description: fbDescription };
+  if (fbTitle) finishExtras.title = fbTitle;
 
-  let videoId = null;
-  let lastErr = null;
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    console.log(`[publish-fb] Starting Facebook Page Reel upload to "${pageName}" (${pageId}) (attempt ${attempt}/3)...`);
-    // Phase 1: start
-    const startRes = await fetch(`${apiBase}/${pageId}/video_reels`, {
+  const { videoId, postId, apiBase } = await uploadFacebookThreePhaseVideo({
+    pageId,
+    pageToken,
+    pageName,
+    edge: 'video_reels',
+    fileBuf,
+    finishExtras,
+    logTag: 'publish-fb',
+  });
+
+  let permalinkUrl = null;
+  try {
+    const infoRes = await fetch(`${apiBase}/${videoId}?fields=permalink_url&access_token=${encodeURIComponent(pageToken)}`);
+    const infoJson = await infoRes.json();
+    if (infoJson.permalink_url) permalinkUrl = `https://www.facebook.com${infoJson.permalink_url}`;
+  } catch {}
+
+  let firstCommentId = null;
+  const commentTarget = postId || videoId;
+  try {
+    const fbCommentText = buildInstagramFirstComment(manifest);
+    const cRes = await fetch(`${apiBase}/${commentTarget}/comments`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({
-        upload_phase: 'start',
+        message: fbCommentText,
         access_token: pageToken,
       }),
     });
-    const startJson = await startRes.json();
-    if (!startRes.ok || !startJson.video_id || !startJson.upload_url) {
-      lastErr = new Error(`FB video_reels start failed (${startRes.status}): ${JSON.stringify(startJson).slice(0, 320)}`);
-      if (attempt < 3) {
-        console.warn(`[publish-fb] ${lastErr.message} — retrying in 6s...`);
-        await new Promise((r) => setTimeout(r, 6000));
-        continue;
-      }
-      throw lastErr;
+    const cJson = await cRes.json();
+    if (cRes.ok && cJson.id) {
+      firstCommentId = cJson.id;
+      console.log(`[publish-fb] Auto-posted 1st engagement comment on FB Reel (${firstCommentId})`);
     }
-
-    videoId = startJson.video_id;
-    const uploadUrl = startJson.upload_url;
-
-    // Phase 2: binary upload to rupload.facebook.com
-    console.log(`[publish-fb] Streaming ${(fileBuf.length / (1024 * 1024)).toFixed(2)} MB to Facebook Reels (${videoId})...`);
-    const upRes = await fetch(uploadUrl, {
-      method: 'POST',
-      headers: {
-        Authorization: `OAuth ${pageToken}`,
-        offset: '0',
-        file_size: String(fileBuf.length),
-        'Content-Type': 'application/octet-stream',
-      },
-      body: fileBuf,
-    });
-    const upText = await upRes.text();
-    if (!upRes.ok) {
-      lastErr = new Error(`FB video_reels rupload failed (${upRes.status}): ${upText.slice(0, 320)}`);
-      if (attempt < 3) {
-        console.warn(`[publish-fb] ${lastErr.message} — retrying fresh session in 8s...`);
-        await new Promise((r) => setTimeout(r, 8000));
-        continue;
-      }
-      throw lastErr;
-    }
-
-    // Phase 3: finish & publish
-    const finishParams = {
-      upload_phase: 'finish',
-      video_id: videoId,
-      video_state: 'PUBLISHED',
-      description: fbDescription,
-      access_token: pageToken,
-    };
-    if (fbTitle) finishParams.title = fbTitle;
-
-    const finishRes = await fetch(`${apiBase}/${pageId}/video_reels`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(finishParams),
-    });
-    const finishJson = await finishRes.json();
-    if (!finishRes.ok || finishJson.error) {
-      lastErr = new Error(`FB video_reels finish failed (${finishRes.status}): ${JSON.stringify(finishJson).slice(0, 320)}`);
-      if (attempt < 3) {
-        console.warn(`[publish-fb] ${lastErr.message} — retrying in 8s...`);
-        await new Promise((r) => setTimeout(r, 8000));
-        continue;
-      }
-      throw lastErr;
-    }
-
-    const postId = finishJson.post_id || null;
-    let permalinkUrl = null;
-    try {
-      const infoRes = await fetch(`${apiBase}/${videoId}?fields=permalink_url&access_token=${encodeURIComponent(pageToken)}`);
-      const infoJson = await infoRes.json();
-      if (infoJson.permalink_url) permalinkUrl = `https://www.facebook.com${infoJson.permalink_url}`;
-    } catch {}
-
-    // Auto-post engaging 1st comment on Facebook Page Reel to trigger early comment velocity
-    let firstCommentId = null;
-    const commentTarget = postId || videoId;
-    try {
-      const fbCommentText = buildInstagramFirstComment(manifest);
-      const cRes = await fetch(`${apiBase}/${commentTarget}/comments`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({
-          message: fbCommentText,
-          access_token: pageToken,
-        }),
-      });
-      const cJson = await cRes.json();
-      if (cRes.ok && cJson.id) {
-        firstCommentId = cJson.id;
-        console.log(`[publish-fb] Auto-posted 1st engagement comment on FB Reel (${firstCommentId})`);
-      }
-    } catch (cErr) {
-      console.warn(`[publish-fb] 1st comment skipped: ${cErr.message}`);
-    }
-
-    console.log(`[publish-fb] Facebook Page Reel PUBLISHED on "${pageName}"! videoId=${videoId}${permalinkUrl ? ` (${permalinkUrl})` : ''}`);
-    return { status: 'published', pageId, pageName, videoId, postId, permalinkUrl, firstCommentId };
+  } catch (cErr) {
+    console.warn(`[publish-fb] 1st comment skipped: ${cErr.message}`);
   }
-  throw lastErr || new Error('Facebook Reel upload failed');
+
+  console.log(`[publish-fb] Facebook Page Reel PUBLISHED on "${pageName}"! videoId=${videoId}${permalinkUrl ? ` (${permalinkUrl})` : ''}`);
+  return { status: 'published', pageId, pageName, videoId, postId, permalinkUrl, firstCommentId };
 }
 
-export async function publishReel({ videoPath, manifestPath, dryRun = false, captionOverride, crosspostFacebook = true } = {}) {
+/**
+ * Publishes the short 9:16 MP4 directly to the linked Facebook Page Video Stories (/{page-id}/video_stories).
+ */
+export async function publishFacebookStory({ videoPath }) {
+  const creds = await resolveFacebookPageCredentials();
+  if (!creds) return { status: 'skipped' };
+
+  const { pageId, pageToken, pageName } = creds;
+  const fileBuf = fs.readFileSync(videoPath);
+  const { videoId, postId } = await uploadFacebookThreePhaseVideo({
+    pageId,
+    pageToken,
+    pageName,
+    edge: 'video_stories',
+    fileBuf,
+    finishExtras: {},
+    logTag: 'publish-fb-story',
+  });
+
+  console.log(`[publish-fb-story] Facebook Page Story PUBLISHED on "${pageName}"! videoId=${videoId}${postId ? ` postId=${postId}` : ''}`);
+  return { status: 'published', pageId, pageName, videoId, postId };
+}
+
+export async function publishReel({ videoPath, manifestPath, dryRun = false, captionOverride, crosspostFacebook = true, publishStories = process.env.DISABLE_STORIES !== 'true' } = {}) {
   loadDotEnv();
   const cfg = loadConfig();
   const absVideo = path.resolve(ROOT, videoPath);
@@ -514,16 +598,29 @@ export async function publishReel({ videoPath, manifestPath, dryRun = false, cap
     console.log(`IG Caption:\n---\n${caption}\n---`);
     console.log(`FB Title:   ${fbMeta.title}`);
     console.log(`FB Caption:\n---\n${fbMeta.description}\n---`);
+    console.log(`Stories: ${publishStories ? 'Instagram Story + Facebook Page Story (same 9:16 clip)' : 'disabled'}`);
     console.log('To publish live, add N8N_WEBHOOK_URL or IG_USER_ID + IG_ACCESS_TOKEN to .env.\n');
-    return { provider: 'dry-run', caption, fbMeta, videoPath: absVideo };
+    return { provider: 'dry-run', caption, fbMeta, publishStories, videoPath: absVideo };
   }
 
   const result = mode === 'n8n'
     ? await publishViaN8n(absVideo, manifest, caption)
     : await publishViaMetaGraph(absVideo, manifest, caption);
 
-  // Automatically cross-post the exact same Reel to the linked Facebook Page (when FB permissions/token are present)
+  // Also publish to Instagram Stories automatically when enabled
+  let igStory = null;
+  if (publishStories && mode === 'meta-graph') {
+    try {
+      igStory = await publishInstagramStory({ videoPath: absVideo, cdnUrl: result.cdnUrl || null });
+    } catch (stErr) {
+      console.warn(`[publish-ig-story] Instagram Story warning (Reel succeeded): ${stErr.message}`);
+      igStory = { status: 'error', error: stErr.message };
+    }
+  }
+
+  // Automatically cross-post the exact same Reel + Story to the linked Facebook Page (when FB permissions/token are present)
   let facebook = null;
+  let fbStory = null;
   if (crosspostFacebook && mode === 'meta-graph') {
     try {
       facebook = await publishFacebookReel({
@@ -536,11 +633,19 @@ export async function publishReel({ videoPath, manifestPath, dryRun = false, cap
       console.error(`[publish-fb] Facebook Page cross-post warning (IG post succeeded): ${fbErr.message}`);
       facebook = { status: 'error', error: fbErr.message };
     }
+    if (publishStories) {
+      try {
+        fbStory = await publishFacebookStory({ videoPath: absVideo });
+      } catch (fbStErr) {
+        console.warn(`[publish-fb-story] Facebook Story warning (Reel succeeded): ${fbStErr.message}`);
+        fbStory = { status: 'error', error: fbStErr.message };
+      }
+    }
   }
 
-  markPublished(manifest.videoFile || absVideo, { ...result, facebook, caption });
-  console.log(`[publish] Published successfully via ${result.provider}!`, result);
-  return { ...result, facebook, caption };
+  markPublished(manifest.videoFile || absVideo, { ...result, igStory, facebook, fbStory, caption });
+  console.log(`[publish] Published successfully via ${result.provider}!`, { ...result, igStory, fbStory });
+  return { ...result, igStory, facebook, fbStory, caption };
 }
 
 // CLI entrypoint
