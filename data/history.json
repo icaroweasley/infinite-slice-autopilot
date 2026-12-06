@@ -8178,6 +8178,62 @@
           "url": "https://www.youtube.com/shorts/bej2-TKdJkk"
         }
       }
+    },
+    {
+      "id": "slice-1796595760707",
+      "createdAt": "2026-12-06T22:22:40.707Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:barbecue-grill-c53qxq1ofin",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.1827,
+      "slug": "3d-poly-barbecue-grill-c53qxq1ofin",
+      "name": "Barbecue Grill",
+      "englishName": "Barbecue Grill",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural green Japanese bamboo cutting board",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "conceptSummary": "Barbecue Grill [hf:poly:barbecue-grill-c53qxq1ofin | interior=matcha-cream] | blade=1000C glowing red-hot chef knife | board=Natural green Japanese bamboo cutting board | studio=Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 6834549,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-barbecue-grill-c53qxq1of-cream-travertine-warm-daylight-i-2026-12-06T22-10-13.mp4",
+      "caption": "Is this Barbecue Grill real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-06T22:23:31.696Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871580677684267",
+        "mediaId": "18080767310451238",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871580677684267",
+        "firstCommentId": "18106495046397735",
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4144744649001689",
+          "postId": "122111385285557835",
+          "permalinkUrl": "https://www.facebook.com/reel/4144744649001689/",
+          "firstCommentId": null
+        },
+        "caption": "Is this Barbecue Grill real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "TQO51xy9rK8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/TQO51xy9rK8"
+        }
+      }
     }
   ]
 }
