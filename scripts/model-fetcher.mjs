@@ -177,13 +177,19 @@ export function inferInteriorForConcept(text) {
     return { interiorStyle: 'anatomy-bones', soundProfile: 'bone' };
   }
 
-  // 6. Timber, Guitars, Musical Instruments & Woodwork -> Real Wood Grain
-  if (/guitar|violin|cello|ukulele|piano|drum|wood|chair|table|stool|crate|barrel|bench|boat|canoe|bat|axe|hammer|cello|violin/.test(txt)) {
+  // 6. Hollow Acoustic Instruments & Hollow Vessels vs Solid Timber!
+  if (/violin|cello|guitar|ukulele|mandolin|banjo|drum|barrel/.test(txt)) {
+    return { interiorStyle: 'wood-hollow', soundProfile: 'wood' };
+  }
+  if (/piano|wood|chair|table|stool|crate|bench|boat|canoe|bat|axe|hammer/.test(txt)) {
     return { interiorStyle: 'wood-grain', soundProfile: 'wood' };
   }
 
-  // 7. Ceramic, Porcelain, Cups, Teapots, Bowls -> Porcelain wall + Tea/Liquid or Ceramic core
-  if (/cup|mug|tea|teapot|vase|pot|bowl|plate|pitcher|jug|ceramic|porcelain|bottle|jar/.test(txt)) {
+  // 7. Ceramic, Porcelain, Cups, Vases, Bowls -> True Hollow Shell!
+  if (/cup|mug|tea|teapot|vase|pot|bowl|pitcher|jug|ceramic|porcelain|bottle|jar|urn|bucket/.test(txt)) {
+    return { interiorStyle: 'ceramic-hollow', soundProfile: 'ceramic' };
+  }
+  if (/plate/.test(txt)) {
     return { interiorStyle: 'ceramic-liquid', soundProfile: 'ceramic' };
   }
 

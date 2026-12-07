@@ -304,8 +304,11 @@ if (uSandGrain > 0.01) {
   grainSpark = (gHash - 0.5) * 0.16 * uSandGrain * scoredRegion;
 }
 
-// Crisp shaded surface + tight dark knife slits
+// Crisp shaded surface + darkened inside cavity wall when viewing hollow interiors + tight dark knife slits
 vec3 shadedCol = volLinear * (1.0 - cutIntensity * 0.66) + vec3(grainSpark * 0.35);
+if (uIsCap < 0.5 && !gl_FrontFacing) {
+  shadedCol *= 0.42;
+}
 diffuseColor.rgb *= max(shadedCol, vec3(0.004));`
         )
         .replace(

@@ -37,7 +37,9 @@ function loadDotEnv() {
 const VALID_INTERIOR_STYLES = [
   'egg-yolk',
   'anatomy-bones',
+  'wood-hollow',
   'wood-grain',
+  'ceramic-hollow',
   'hotdog-sausage',
   'burger-layers',
   'salmon-fillet',
@@ -264,7 +266,7 @@ RULES:
   {
     "assetId": "exact assetId from the fresh list above",
     "englishName": "Punchy 2-4 word viral English title (e.g. Yellow Rubber Duck, Pirate Treasure Chest)",
-    "interiorStyle": "MUST match real-world internal anatomy/material! Egg -> egg-yolk (white + yellow center), Animals/Creatures/Toys/Characters -> anatomy-bones (flesh + ivory bones), Guitar/Wood -> wood-grain, Cup/Vase -> ceramic-liquid, Robot/Electronics -> tech-pcb/clockwork, Car/Metal -> mech-steel, Fruits/Food -> their true food style! NEVER put cake inside non-desserts!",
+    "interiorStyle": "MUST match real-world internal anatomy & hollow construction! Egg -> egg-yolk, Animals/Creatures/Toys -> anatomy-bones (flesh + ivory bones), Violin/Guitar/Drum -> wood-hollow (hollow wooden soundbox!), Cup/Vase/Bowl/Helmet -> ceramic-hollow (hollow vessel!), Timber/Chair/Table -> wood-grain, Robot/Electronics -> tech-pcb/clockwork, Car/Metal -> mech-steel, Foods -> hotdog-sausage/burger-layers/fruit! NEVER put cake inside non-desserts!",
     "cutterPrompt": "1 vivid English phrase for a brand-new blade (e.g. Mirror-polished Japanese chef knife, Sapphire crystal katana, Copper-forged precision cleaver, Titanium santoku blade)",
     "surfacePrompt": "1 vivid English phrase for a RICH HIGH-CONTRAST cutting board that strongly contrasts the object color! Never put a light/white/cream/yellow object on a pale/white/cream board — pair light objects with Deep Emerald Jade Marble, Royal Navy Cobalt Stone, Deep Obsidian Gold Stone, or Dark Espresso Walnut; pair dark objects with Vivid Turquoise Epoxy, Sunny Honey Oak, or Coral Terracotta!",
     "envPrompt": "1 vivid English phrase for a rich, colorful studio backdrop with crisp contrast against both board and object",

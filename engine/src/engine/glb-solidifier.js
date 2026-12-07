@@ -26,18 +26,31 @@ function isValidImageSource(img) {
 
 /**
  * Computes a 3D solid occupancy voxel grid + smoothed density field + normalized depth-from-surface
- * from any non-indexed triangle list inside [x ∈ -w/2..w/2, y ∈ 0..h, z ∈ -d/2..d/2].
+ * + nearest-surface part RGB propagation + optional true-scale hollow interior carving.
  */
-function voxelizeMeshSolid(posArray, bounds, rx = 96, ry = 72, rz = 80) {
+function voxelizeMeshSolid(
+  posArray,
+  bounds,
+  rx = 96,
+  ry = 72,
+  rz = 80,
+  { uvArray = null, colorData = null, atlasSize = 1024, hollowWallRatio = 0 } = {}
+) {
   const { w, h, d } = bounds;
   const halfW = w * 0.5;
   const halfD = d * 0.5;
   const triCount = Math.floor(posArray.length / 9);
   const total = rx * ry * rz;
+  const dxStep = w / rx;
+  const dyStep = h / ry;
+  const dzStep = d / rz;
 
   const parityVotes = new Uint8Array(total);
   const spanVotes = new Uint8Array(total);
   const shell = new Uint8Array(total);
+  const shellR = new Uint8Array(total);
+  const shellG = new Uint8Array(total);
+  const shellB = new Uint8Array(total);
 
   const zHits = Array.from({ length: rx * ry }, () => []);
   const yHits = Array.from({ length: rx * rz }, () => []);
@@ -45,11 +58,34 @@ function voxelizeMeshSolid(posArray, bounds, rx = 96, ry = 72, rz = 80) {
 
   const idx3 = (ix, iy, iz) => (iz * ry + iy) * rx + ix;
 
-  const markShellPoint = (x, y, z) => {
+  const sampleTriColor = (triIdx) => {
+    if (!uvArray || !colorData) return [215, 185, 140];
+    const uo = triIdx * 6;
+    const u = clamp((uvArray[uo] + uvArray[uo + 2] + uvArray[uo + 4]) / 3, 0, 0.9999);
+    const v = clamp((uvArray[uo + 1] + uvArray[uo + 3] + uvArray[uo + 5]) / 3, 0, 0.9999);
+    const px = Math.min(atlasSize - 1, Math.max(0, Math.floor(u * atlasSize)));
+    const py = Math.min(atlasSize - 1, Math.max(0, Math.floor(v * atlasSize)));
+    const pOff = (py * atlasSize + px) * 4;
+    if (colorData[pOff + 3] < 32) return [215, 185, 140];
+    return [colorData[pOff], colorData[pOff + 1], colorData[pOff + 2]];
+  };
+
+  let yellowShellCount = 0;
+  let totalShellCount = 0;
+
+  const markShellPoint = (x, y, z, sr, sg, sb) => {
     const ix = Math.max(0, Math.min(rx - 1, Math.floor(((x + halfW) / w) * rx)));
     const iy = Math.max(0, Math.min(ry - 1, Math.floor((y / h) * ry)));
     const iz = Math.max(0, Math.min(rz - 1, Math.floor(((z + halfD) / d) * rz)));
-    shell[idx3(ix, iy, iz)] = 1;
+    const k = idx3(ix, iy, iz);
+    if (!shell[k]) {
+      totalShellCount++;
+      if (sr > 155 && sg > 115 && sb < 115 && (sr - sb) > 65) yellowShellCount++;
+    }
+    shell[k] = 1;
+    shellR[k] = sr;
+    shellG[k] = sg;
+    shellB[k] = sb;
   };
 
   // Helper: barycentric test + interpolated 3rd coord on 2D projected triangle
@@ -83,20 +119,21 @@ function voxelizeMeshSolid(posArray, bounds, rx = 96, ry = 72, rz = 80) {
     }
   };
 
-  // Pass 1: Project all triangles onto XY, XZ, YZ scanline buckets + rasterize shell samples
+  // Pass 1: Project all triangles onto XY, XZ, YZ scanline buckets + rasterize shell samples + part RGB
   for (let t = 0; t < triCount; t++) {
     const o = t * 9;
     const x0 = posArray[o], y0 = posArray[o + 1], z0 = posArray[o + 2];
     const x1 = posArray[o + 3], y1 = posArray[o + 4], z1 = posArray[o + 5];
     const x2 = posArray[o + 6], y2 = posArray[o + 7], z2 = posArray[o + 8];
+    const [sr, sg, sb] = sampleTriColor(t);
 
-    markShellPoint(x0, y0, z0);
-    markShellPoint(x1, y1, z1);
-    markShellPoint(x2, y2, z2);
-    markShellPoint((x0 + x1 + x2) / 3, (y0 + y1 + y2) / 3, (z0 + z1 + z2) / 3);
-    markShellPoint((x0 + x1) * 0.5, (y0 + y1) * 0.5, (z0 + z1) * 0.5);
-    markShellPoint((x1 + x2) * 0.5, (y1 + y2) * 0.5, (z1 + z2) * 0.5);
-    markShellPoint((x2 + x0) * 0.5, (y2 + y0) * 0.5, (z2 + z0) * 0.5);
+    markShellPoint(x0, y0, z0, sr, sg, sb);
+    markShellPoint(x1, y1, z1, sr, sg, sb);
+    markShellPoint(x2, y2, z2, sr, sg, sb);
+    markShellPoint((x0 + x1 + x2) / 3, (y0 + y1 + y2) / 3, (z0 + z1 + z2) / 3, sr, sg, sb);
+    markShellPoint((x0 + x1) * 0.5, (y0 + y1) * 0.5, (z0 + z1) * 0.5, sr, sg, sb);
+    markShellPoint((x1 + x2) * 0.5, (y1 + y2) * 0.5, (z1 + z2) * 0.5, sr, sg, sb);
+    markShellPoint((x2 + x0) * 0.5, (y2 + y0) * 0.5, (z2 + z0) * 0.5, sr, sg, sb);
 
     rasterizeAxis(x0, y0, z0, x1, y1, z1, x2, y2, z2, -halfW, w, rx, 0, h, ry, zHits);
     rasterizeAxis(x0, z0, y0, x1, z1, y1, x2, z2, y2, -halfW, w, rx, -halfD, d, rz, yHits);
@@ -240,44 +277,120 @@ function voxelizeMeshSolid(posArray, bounds, rx = 96, ry = 72, rz = 80) {
     }
   }
 
-  // Pass 7: Fast 3D Chamfer distance-from-skin field (for realistic rind/shell/crust thickness!)
+  // Pass 7: True physical world-unit Chamfer distance-from-skin + Nearest-Surface Part RGB propagation!
   const dist = new Float32Array(total);
+  const partR = new Uint8Array(total);
+  const partG = new Uint8Array(total);
+  const partB = new Uint8Array(total);
+  const minStep = Math.min(dxStep, dyStep, dzStep);
   const INF = 9999;
-  for (let i = 0; i < total; i++) dist[i] = occ[i] ? INF : 0;
+  for (let i = 0; i < total; i++) {
+    if (!occ[i]) {
+      dist[i] = 0;
+    } else if (shell[i]) {
+      dist[i] = minStep;
+      partR[i] = shellR[i];
+      partG[i] = shellG[i];
+      partB[i] = shellB[i];
+    } else {
+      dist[i] = INF;
+    }
+  }
 
-  // Forward sweep
+  // Forward sweep (world units + nearest part RGB propagation)
   for (let iz = 0; iz < rz; iz++) {
     for (let iy = 0; iy < ry; iy++) {
       for (let ix = 0; ix < rx; ix++) {
         const k = idx3(ix, iy, iz);
         let v = dist[k];
         if (v === 0) continue;
-        if (ix === 0 || iy === 0 || iz === 0) v = 1;
-        if (ix > 0) v = Math.min(v, dist[idx3(ix - 1, iy, iz)] + 1);
-        if (iy > 0) v = Math.min(v, dist[idx3(ix, iy - 1, iz)] + 1);
-        if (iz > 0) v = Math.min(v, dist[idx3(ix, iy, iz - 1)] + 1);
+        if (ix === 0) v = Math.min(v, dxStep);
+        if (iy === 0) v = Math.min(v, dyStep);
+        if (iz === 0) v = Math.min(v, dzStep);
+        if (ix > 0) {
+          const nk = idx3(ix - 1, iy, iz);
+          const cand = dist[nk] + dxStep;
+          if (cand < v) {
+            v = cand;
+            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+          }
+        }
+        if (iy > 0) {
+          const nk = idx3(ix, iy - 1, iz);
+          const cand = dist[nk] + dyStep;
+          if (cand < v) {
+            v = cand;
+            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+          }
+        }
+        if (iz > 0) {
+          const nk = idx3(ix, iy, iz - 1);
+          const cand = dist[nk] + dzStep;
+          if (cand < v) {
+            v = cand;
+            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+          }
+        }
         dist[k] = v;
       }
     }
   }
-  // Backward sweep
-  let maxDist = 1;
+  // Backward sweep (world units + nearest part RGB propagation)
+  let maxDist = minStep;
   for (let iz = rz - 1; iz >= 0; iz--) {
     for (let iy = ry - 1; iy >= 0; iy--) {
       for (let ix = rx - 1; ix >= 0; ix--) {
         const k = idx3(ix, iy, iz);
         let v = dist[k];
         if (v === 0) continue;
-        if (ix === rx - 1 || iy === ry - 1 || iz === rz - 1) v = Math.min(v, 1);
-        if (ix + 1 < rx) v = Math.min(v, dist[idx3(ix + 1, iy, iz)] + 1);
-        if (iy + 1 < ry) v = Math.min(v, dist[idx3(ix, iy + 1, iz)] + 1);
-        if (iz + 1 < rz) v = Math.min(v, dist[idx3(ix, iy, iz + 1)] + 1);
+        if (ix === rx - 1) v = Math.min(v, dxStep);
+        if (iy === ry - 1) v = Math.min(v, dyStep);
+        if (iz === rz - 1) v = Math.min(v, dzStep);
+        if (ix + 1 < rx) {
+          const nk = idx3(ix + 1, iy, iz);
+          const cand = dist[nk] + dxStep;
+          if (cand < v) {
+            v = cand;
+            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+          }
+        }
+        if (iy + 1 < ry) {
+          const nk = idx3(ix, iy + 1, iz);
+          const cand = dist[nk] + dyStep;
+          if (cand < v) {
+            v = cand;
+            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+          }
+        }
+        if (iz + 1 < rz) {
+          const nk = idx3(ix, iy, iz + 1);
+          const cand = dist[nk] + dzStep;
+          if (cand < v) {
+            v = cand;
+            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+          }
+        }
         dist[k] = v;
         if (v < INF && v > maxDist) maxDist = v;
       }
     }
   }
-  const invMaxDist = 1.0 / Math.max(1, maxDist);
+
+  // Optional Authentic Hollow Chamber Carving (for naturally hollow vessels & acoustic bodies like violins/guitars/vases!)
+  const solidBeforeCarve = solidCount;
+  if (hollowWallRatio > 0 && maxDist >= minStep * 4.5) {
+    const wallThickness = Math.max(minStep * 2.2, Math.min(maxDist * 0.45, maxDist * hollowWallRatio));
+    let carvedCount = 0;
+    for (let i = 0; i < total; i++) {
+      if (occ[i] && dist[i] > wallThickness && dist[i] < INF) {
+        occ[i] = 0;
+        carvedCount++;
+      }
+    }
+    solidCount = Math.max(1, solidCount - carvedCount);
+  }
+
+  const invMaxDist = 1.0 / Math.max(1e-4, maxDist);
   for (let i = 0; i < total; i++) {
     dist[i] = dist[i] >= INF ? 1.0 : clamp(dist[i] * invMaxDist, 0, 1);
   }
@@ -344,18 +457,29 @@ function voxelizeMeshSolid(posArray, bounds, rx = 96, ry = 72, rz = 80) {
     return c0 + (c1 - c0) * fz;
   };
 
+  const hasYellowSurface = totalShellCount > 0 && (yellowShellCount / totalShellCount) > 0.03;
+
   return {
     rx, ry, rz,
     occ,
     density,
     dist,
-    solidRatio: solidCount / total,
+    solidRatio: solidBeforeCarve / total,
+    shellSolidRatio: solidCount / total,
+    hasYellowSurface,
     contains(nx, ny, nz) {
       if (nx < -0.5 || nx > 0.5 || ny < 0 || ny > 1 || nz < -0.5 || nz > 0.5) return false;
       return sampleGridTrilinear(density, nx, ny, nz) >= 0.44;
     },
     depthAt(nx, ny, nz) {
       return sampleGridTrilinear(dist, nx, ny, nz);
+    },
+    partRgbAt(nx, ny, nz) {
+      const ix = Math.max(0, Math.min(rx - 1, Math.floor((nx + 0.5) * rx)));
+      const iy = Math.max(0, Math.min(ry - 1, Math.floor(ny * ry)));
+      const iz = Math.max(0, Math.min(rz - 1, Math.floor((nz + 0.5) * rz)));
+      const k = idx3(ix, iy, iz);
+      return [partR[k] / 255, partG[k] / 255, partB[k] / 255];
     },
   };
 }
@@ -364,16 +488,26 @@ function voxelizeMeshSolid(posArray, bounds, rx = 96, ry = 72, rz = 80) {
  * Rich, hyper-detailed procedural 3D volumetric interior recipes for sliced real 3D models.
  * Every recipe produces crisp sRGB [0..1] + PBR properties with dramatic contrast between skin and core.
  */
-export function evaluateInteriorStyle(style, nx, ny, nz, depth, skinRgb = [0.85, 0.72, 0.55]) {
+export function evaluateInteriorStyle(
+  style,
+  nx,
+  ny,
+  nz,
+  depth,
+  skinRgb = [0.85, 0.72, 0.55],
+  partRgb = null,
+  ctxFlags = {}
+) {
   const n1 = fbm3(nx * 14, ny * 14, nz * 14, 3);
   const n2 = fbm3(nx * 32 + 7.1, ny * 32 - 3.4, nz * 32 + 1.9, 2);
+  const rimCol = partRgb || skinRgb;
 
-  // Preserve a thin crisp outer shell color right along the rim of the cut cross-section!
+  // Preserve a thin crisp outer shell color right along the rim of each cut cross-section!
   if (depth < 0.08) {
     return {
-      r: clamp(skinRgb[0] * (0.94 + n2 * 0.12), 0, 1),
-      g: clamp(skinRgb[1] * (0.94 + n2 * 0.12), 0, 1),
-      b: clamp(skinRgb[2] * (0.94 + n2 * 0.12), 0, 1),
+      r: clamp(rimCol[0] * (0.94 + n2 * 0.12), 0, 1),
+      g: clamp(rimCol[1] * (0.94 + n2 * 0.12), 0, 1),
+      b: clamp(rimCol[2] * (0.94 + n2 * 0.12), 0, 1),
       roughness: 0.34,
       metalness: 0.06,
       emissive: 0.0,
@@ -382,26 +516,29 @@ export function evaluateInteriorStyle(style, nx, ny, nz, depth, skinRgb = [0.85,
 
   switch (style) {
     case 'egg-yolk': {
-      // Authentic hard/soft-boiled or whole egg: pure creamy-white albumen around a rich golden centered yolk!
-      const ry = (ny - 0.44) * 1.12;
-      const rCore = Math.hypot(nx * 1.42, ry * 1.42, nz * 1.42);
-      if (rCore < 0.29) {
-        const yolkRim = smoothstep(0.18, 0.25, rCore);
+      // Fried sunny-side-up egg: yolk ONLY under the exterior yellow dome, pure egg white everywhere else!
+      // Whole closed 3D egg: crisp pure white albumen surrounding a spherical golden yolk core!
+      const [pr, pg, pb] = partRgb || [0.95, 0.95, 0.95];
+      const hasYellowTop = Boolean(ctxFlags.hasYellowSurface);
+      const isYellowZone = hasYellowTop
+        ? (pr > 0.55 && pg > 0.40 && pb < 0.48 && (pr - pb) > 0.22 && ny > 0.10)
+        : (Math.hypot(nx * 1.42, (ny - 0.44) * 1.12 * 1.42, nz * 1.42) < 0.29);
+
+      if (isYellowZone) {
         const shade = n2 * 0.05;
         return {
-          r: clamp(lerp(0.99, 0.96, yolkRim) + shade, 0, 1),
-          g: clamp(lerp(0.76, 0.58, yolkRim) + shade, 0, 1),
-          b: clamp(lerp(0.08, 0.04, yolkRim), 0, 1),
-          roughness: lerp(0.24, 0.36, yolkRim),
+          r: clamp(0.98 + shade, 0, 1),
+          g: clamp(0.68 + shade, 0, 1),
+          b: 0.06,
+          roughness: 0.26,
           metalness: 0.0,
           emissive: 0.04,
         };
       }
-      const whiteGrad = smoothstep(0.25, 0.45, rCore);
       return {
-        r: clamp(lerp(0.98, 0.95, whiteGrad) + n2 * 0.02, 0, 1),
-        g: clamp(lerp(0.97, 0.93, whiteGrad) + n2 * 0.02, 0, 1),
-        b: clamp(lerp(0.93, 0.88, whiteGrad) + n2 * 0.02, 0, 1),
+        r: clamp(0.97 + n2 * 0.02, 0, 1),
+        g: clamp(0.96 + n2 * 0.02, 0, 1),
+        b: clamp(0.92 + n2 * 0.02, 0, 1),
         roughness: 0.16,
         metalness: 0.0,
         emissive: 0.0,
@@ -440,59 +577,81 @@ export function evaluateInteriorStyle(style, nx, ny, nz, depth, skinRgb = [0.85,
       };
     }
 
+    case 'wood-hollow':
     case 'wood-grain': {
-      // Natural timber / guitar / furniture wood interior: concentric growth rings & warm honey-to-walnut fibers!
+      // Natural timber / guitar / violin wood interior (when wood-hollow, inner cavity is air!)
       const ringR = Math.hypot(nx * 1.8, nz * 1.8) * 14.0 + n1 * 2.4 + Math.sin(ny * 8.0) * 0.4;
       const ring = 0.5 + 0.5 * Math.sin(ringR * 3.14159);
       const fiber = n2 * 0.12;
       return {
-        r: clamp(lerp(0.46, 0.78, ring) + fiber, 0, 1),
-        g: clamp(lerp(0.24, 0.48, ring) + fiber * 0.7, 0, 1),
-        b: clamp(lerp(0.10, 0.22, ring) + fiber * 0.4, 0, 1),
+        r: clamp(lerp(0.44, 0.76, ring) + fiber, 0, 1),
+        g: clamp(lerp(0.22, 0.46, ring) + fiber * 0.7, 0, 1),
+        b: clamp(lerp(0.09, 0.20, ring) + fiber * 0.4, 0, 1),
         roughness: lerp(0.62, 0.44, ring),
         metalness: 0.0,
         emissive: 0.0,
       };
     }
 
+    case 'ceramic-hollow': {
+      // Hollow ceramic vase, cup, pot, bowl, or helmet shell wall
+      return {
+        r: clamp((rimCol[0] * 0.4 + 0.56) + n2 * 0.03, 0, 1),
+        g: clamp((rimCol[1] * 0.4 + 0.55) + n2 * 0.03, 0, 1),
+        b: clamp((rimCol[2] * 0.4 + 0.53) + n2 * 0.03, 0, 1),
+        roughness: 0.28,
+        metalness: 0.02,
+        emissive: 0.0,
+      };
+    }
+
     case 'hotdog-sausage': {
-      // Authentic hot dog cross-section: smoky pink-red sausage center inside warm golden toasted bun!
-      const rCenter = Math.hypot(nx * 1.5, (ny - 0.56) * 1.5);
-      const isMustard = ny > 0.72 && Math.abs(Math.sin(nx * 26 + nz * 18)) > 0.6;
+      // True nearest-surface segmentation: cut the bread bun -> airy bread crumb! Cut the sausage -> savory sausage meat!
+      const [pr, pg, pb] = partRgb || [0.90, 0.78, 0.55];
+      const isMustard = pg - pb > 0.38 && pr > 0.65 && (pr - pg) < 0.18;
+      const isSausage = !isMustard && (pr - pg) > 0.14 && pr > 0.50;
       if (isMustard) {
-        return { r: 0.96, g: 0.80, b: 0.12, roughness: 0.28, metalness: 0.0, emissive: 0.0 };
+        return { r: 0.96, g: 0.80, b: 0.10, roughness: 0.26, metalness: 0.0, emissive: 0.0 };
       }
-      if (rCenter < 0.26 || (depth > 0.32 && ny > 0.38)) {
-        const fleck = n2 > 0.55 ? 0.08 : 0.0;
+      if (isSausage) {
+        const fleck = n2 > 0.52 ? 0.09 : 0.0;
         return {
           r: clamp(0.86 + fleck, 0, 1),
-          g: clamp(0.30 + fleck * 0.5, 0, 1),
-          b: clamp(0.28 + fleck * 0.4, 0, 1),
-          roughness: 0.32,
+          g: clamp(0.26 + fleck * 0.45, 0, 1),
+          b: clamp(0.25 + fleck * 0.40, 0, 1),
+          roughness: 0.30,
           metalness: 0.0,
           emissive: 0.0,
         };
       }
-      // Soft cream-golden bread crumb
+      // Airy golden-cream toasted bread crumb strictly inside the bun!
+      const pore = smoothstep(0.45, 0.80, n1 + n2 * 0.5) * 0.10;
       return {
-        r: clamp(0.96 + n2 * 0.04, 0, 1),
-        g: clamp(0.87 + n2 * 0.05, 0, 1),
-        b: clamp(0.66 + n2 * 0.06, 0, 1),
-        roughness: 0.78,
+        r: clamp(0.95 - pore * 0.7, 0, 1),
+        g: clamp(0.84 - pore * 0.8, 0, 1),
+        b: clamp(0.58 - pore * 0.9, 0, 1),
+        roughness: 0.80,
         metalness: 0.0,
         emissive: 0.0,
       };
     }
 
     case 'burger-layers': {
-      // Distinct stacked burger anatomy: sesame bun top/bottom, melted cheddar, seared beef, crisp lettuce & tomato!
-      if (ny > 0.70 || ny < 0.22) {
-        return { r: clamp(0.95 + n2 * 0.04, 0, 1), g: clamp(0.83 + n2 * 0.05, 0, 1), b: clamp(0.56 + n2 * 0.06, 0, 1), roughness: 0.74, metalness: 0.0, emissive: 0.0 };
+      // Part-matched burger: bun -> bread crumb, green -> lettuce, red -> tomato, yellow -> cheddar, brown -> beef!
+      const [pr, pg, pb] = partRgb || [0.85, 0.70, 0.45];
+      if (pg > pr + 0.08 && pg > pb + 0.08) {
+        return { r: 0.28, g: 0.76, b: 0.26, roughness: 0.42, metalness: 0.0, emissive: 0.0 }; // lettuce
       }
-      if (ny > 0.58) return { r: 0.98, g: 0.74, b: 0.12, roughness: 0.25, metalness: 0.0, emissive: 0.02 }; // cheddar
-      if (ny > 0.44) return { r: 0.22, g: 0.74, b: 0.24, roughness: 0.45, metalness: 0.0, emissive: 0.0 };  // lettuce
-      if (ny > 0.35) return { r: 0.90, g: 0.16, b: 0.14, roughness: 0.20, metalness: 0.0, emissive: 0.02 }; // tomato
-      return { r: clamp(0.38 + n2 * 0.08, 0, 1), g: clamp(0.18 + n2 * 0.05, 0, 1), b: clamp(0.11 + n2 * 0.04, 0, 1), roughness: 0.64, metalness: 0.0, emissive: 0.0 }; // beef
+      if (pr - pg > 0.22 && pr - pb > 0.22) {
+        return { r: 0.90, g: 0.16, b: 0.14, roughness: 0.20, metalness: 0.0, emissive: 0.02 }; // tomato
+      }
+      if (pr > 0.72 && pg > 0.54 && pb < 0.28 && (pr - pb) > 0.44) {
+        return { r: 0.98, g: 0.74, b: 0.12, roughness: 0.24, metalness: 0.0, emissive: 0.02 }; // cheddar
+      }
+      if ((0.2126 * pr + 0.7152 * pg + 0.0722 * pb) < 0.34) {
+        return { r: clamp(0.38 + n2 * 0.08, 0, 1), g: clamp(0.18 + n2 * 0.05, 0, 1), b: clamp(0.11 + n2 * 0.04, 0, 1), roughness: 0.64, metalness: 0.0, emissive: 0.0 }; // seared beef
+      }
+      return { r: clamp(0.95 + n2 * 0.04, 0, 1), g: clamp(0.83 + n2 * 0.05, 0, 1), b: clamp(0.56 + n2 * 0.06, 0, 1), roughness: 0.76, metalness: 0.0, emissive: 0.0 };
     }
 
     case 'salmon-fillet': {
@@ -1401,6 +1560,55 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
   const colorData = new Uint8Array(cCtx.getImageData(0, 0, ATLAS_SIZE, ATLAS_SIZE).data);
   const propsData = new Uint8Array(pCtx.getImageData(0, 0, ATLAS_SIZE, ATLAS_SIZE).data);
 
+  // Studio Brightness Normalization + Adaptive Color Vibrancy Boost across the 3D object's actual exterior pixels:
+  // Keeps pure whites & neutral grays clean while rescuing washed-out pale foods and lifting muddy crushed blacks!
+  let statLumaSum = 0, statSatSum = 0, statCount = 0;
+  for (let i = 0; i < colorData.length; i += 16) {
+    if (colorData[i + 3] < 128) continue;
+    const r = colorData[i] / 255, g = colorData[i + 1] / 255, b = colorData[i + 2] / 255;
+    const maxC = Math.max(r, g, b), minC = Math.min(r, g, b);
+    statLumaSum += 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    statSatSum += maxC > 1e-4 ? (maxC - minC) / maxC : 0;
+    statCount++;
+  }
+  const avgAtlasLuma = statCount > 0 ? statLumaSum / statCount : 0.5;
+  const avgAtlasSat = statCount > 0 ? statSatSum / statCount : 0.3;
+  const satBoost = avgAtlasSat < 0.34 ? 1.44 : 1.24;
+  const tmpNormCol = new THREE.Color();
+  const tmpHsl = { h: 0, s: 0, l: 0 };
+  let normR = 0, normG = 0, normB = 0, normN = 0;
+
+  for (let i = 0; i < colorData.length; i += 4) {
+    if (colorData[i + 3] < 16) continue;
+    tmpNormCol.setRGB(colorData[i] / 255, colorData[i + 1] / 255, colorData[i + 2] / 255);
+    tmpNormCol.getHSL(tmpHsl);
+    // Normalize over-dark crushed textures up & tame washed-out bright whites slightly so detail & hue shine
+    let l = tmpHsl.l;
+    if (avgAtlasLuma < 0.24) {
+      l = clamp(l * clamp(0.34 / Math.max(0.08, avgAtlasLuma), 1.10, 1.52) + 0.06, 0, 0.94);
+    } else if (avgAtlasLuma > 0.62) {
+      l = clamp(l * clamp(0.55 / avgAtlasLuma, 0.78, 0.94), 0, 0.95);
+    }
+    // Boost saturation on colored zones while leaving clean whites/neutrals crisp white
+    const colorMask = smoothstep(0.04, 0.14, tmpHsl.s);
+    const s = clamp(tmpHsl.s * lerp(1.0, satBoost, colorMask) + 0.06 * colorMask, 0, 0.95);
+    tmpNormCol.setHSL(tmpHsl.h, s, l);
+    const nr = Math.round(clamp(tmpNormCol.r, 0, 1) * 255);
+    const ng = Math.round(clamp(tmpNormCol.g, 0, 1) * 255);
+    const nb = Math.round(clamp(tmpNormCol.b, 0, 1) * 255);
+    colorData[i] = nr;
+    colorData[i + 1] = ng;
+    colorData[i + 2] = nb;
+    if ((i & 12) === 0 && colorData[i + 3] >= 128) {
+      normR += tmpNormCol.r; normG += tmpNormCol.g; normB += tmpNormCol.b; normN++;
+    }
+  }
+  const normAvgSkinRgb = normN > 0 ? [normR / normN, normG / normN, normB / normN] : finalAvgSkinRgb;
+  const normSkinLuma =
+    0.2126 * normAvgSkinRgb[0] +
+    0.7152 * normAvgSkinRgb[1] +
+    0.0722 * normAvgSkinRgb[2];
+
   const surfColorTex = new THREE.DataTexture(colorData, ATLAS_SIZE, ATLAS_SIZE, THREE.RGBAFormat, THREE.UnsignedByteType);
   surfColorTex.minFilter = THREE.LinearMipmapLinearFilter;
   surfColorTex.magFilter = THREE.LinearFilter;
@@ -1421,10 +1629,22 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
   surfPropsTex.flipY = false;
   surfPropsTex.needsUpdate = true;
 
-  // Voxelize 100% SOLID interior!
-  const voxel = voxelizeMeshSolid(outPos, bounds, 96, 72, 80);
   const interiorStyle = meta.interiorStyle || 'wood-grain';
   const soundProfile = meta.soundProfile || 'culinary';
+  const hollowWallRatio =
+    typeof meta.hollowWallRatio === 'number'
+      ? meta.hollowWallRatio
+      : interiorStyle === 'wood-hollow' || interiorStyle === 'ceramic-hollow'
+      ? 0.28
+      : 0;
+
+  // Voxelize 3D interior (solid with nearest-part color propagation + authentic hollow shell when hollowWallRatio > 0)
+  const voxel = voxelizeMeshSolid(outPos, bounds, 96, 72, 80, {
+    uvArray: outUv,
+    colorData,
+    atlasSize: ATLAS_SIZE,
+    hollowWallRatio,
+  });
 
   // Optional custom AI interior evaluator (safe sandboxed pure function if provided)
   let customInteriorFn = null;
@@ -1455,8 +1675,8 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
     solidRatio: voxel.solidRatio,
     vertexCount: totalVerts,
     surfaceColorStats: {
-      rgb: finalAvgSkinRgb,
-      luma: Number(skinLuma.toFixed(4)),
+      rgb: normAvgSkinRgb,
+      luma: Number(normSkinLuma.toFixed(4)),
     },
     physics: {
       restitution: soundProfile === 'crystal' || soundProfile === 'metal' || soundProfile === 'tech' || soundProfile === 'ceramic' || soundProfile === 'shell' ? 0.28 : 0.16,
@@ -1475,9 +1695,10 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
     },
     sampleVolume(nx, ny, nz) {
       const depth = voxel.depthAt(nx, ny, nz);
+      const partRgb = voxel.partRgbAt(nx, ny, nz);
       if (customInteriorFn) {
         try {
-          const out = customInteriorFn(nx, ny, nz, depth, finalAvgSkinRgb);
+          const out = customInteriorFn(nx, ny, nz, depth, normAvgSkinRgb);
           if (out && Number.isFinite(out.r) && Number.isFinite(out.g) && Number.isFinite(out.b)) {
             return {
               r: clamp(out.r, 0, 1),
@@ -1492,7 +1713,9 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
           // fall through to reliable recipe
         }
       }
-      return evaluateInteriorStyle(interiorStyle, nx, ny, nz, depth, finalAvgSkinRgb);
+      return evaluateInteriorStyle(interiorStyle, nx, ny, nz, depth, normAvgSkinRgb, partRgb, {
+        hasYellowSurface: voxel.hasYellowSurface,
+      });
     },
     createOuterGeometry() {
       return mergedGeo.clone();
