@@ -299,7 +299,7 @@ export class InfiniteSliceEngine {
       // Locked 9:16 vertical Reels/Shorts/TikTok composition — bold full-stage hero while preserving clean HUD margins
       this.camera.fov = 33;
       this.camera.position.set(4.72, 6.20, 6.58);
-      this.camera.lookAt(0.0, 0.55, 0.08);
+      this.camera.lookAt(0.0, 0.58, 0.08);
     }
     this.camera.updateProjectionMatrix();
   }
