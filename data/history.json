@@ -8566,6 +8566,75 @@
           "url": "https://www.youtube.com/shorts/7Pra_iJHzt8"
         }
       }
+    },
+    {
+      "id": "slice-1796682388136",
+      "createdAt": "2026-12-07T22:26:28.136Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "abo:B075X2LLTD",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.1401,
+      "slug": "3d-abo-b075x2lltd",
+      "name": "Niet Geo Diamond Black Moderne",
+      "englishName": "Niet Geo Diamond Black Moderne",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep navy indigo marble slab with silver veins",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Niet Geo Diamond Black Moderne [hf:abo:B075X2LLTD | interior=amethyst-crystal] | blade=Luxury metallic black credit card with gold chip | board=Deep navy indigo marble slab with silver veins | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 4915163,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-abo-b075x2lltd-espresso-bronze-industrial-coppe-2026-12-07T22-13-06.mp4",
+      "caption": "Is this Niet Geo Diamond Black Moderne real or CAKE? Watch till 1,000 cuts 🍰✨\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-07T22:28:01.176Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871800811684267",
+        "mediaId": "18101512145109836",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871800811684267",
+        "cdnUrl": null,
+        "firstCommentId": "18132385615880043",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18454772218130519",
+          "creationId": "17871800940684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2244290639827561",
+          "postId": "122111895837557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2244290639827561/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1266198722728270",
+          "postId": "1684932146764448"
+        },
+        "caption": "Is this Niet Geo Diamond Black Moderne real or CAKE? Watch till 1,000 cuts 🍰✨\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "st_LZcp5lME",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/st_LZcp5lME"
+        }
+      }
     }
   ]
 }
