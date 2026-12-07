@@ -8497,6 +8497,75 @@
           "url": "https://www.youtube.com/shorts/9Tz96EzP_78"
         }
       }
+    },
+    {
+      "id": "slice-1796661309166",
+      "createdAt": "2026-12-07T16:35:09.166Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "direct-glb",
+      "modelAssetId": "os3a:pm-crystal-crossroads/FlowerPot_Small_03",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.2026,
+      "slug": "3d-os3a-flowerpot-small-03",
+      "name": "FlowerPot Small",
+      "englishName": "FlowerPot Small",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted lavender glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "conceptSummary": "FlowerPot Small [direct-glb:os3a:pm-crystal-crossroads/FlowerPot_Small_03 | interior=matcha-cream] | blade=Solid 24k gold Chinese cleaver | board=Frosted lavender glass slab with glow edge | studio=Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        10,
+        150,
+        1000
+      ],
+      "maxCubes": 7609161,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-os3a-flowerpot-small-03-mint-sage-nordic-daylight-cerami-2026-12-07T16-12-10.mp4",
+      "caption": "Is this FlowerPot Small real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-07T16:36:38.030Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871746154684267",
+        "mediaId": "18144415960531654",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871746154684267",
+        "cdnUrl": null,
+        "firstCommentId": "18355093357280470",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18147161935721912",
+          "creationId": "17871746298684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1707174110891761",
+          "postId": "122111748279557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1707174110891761/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1700199451890724",
+          "postId": "1579744397291896"
+        },
+        "caption": "Is this FlowerPot Small real or CAKE? Wait for 0:04 👀✨\n\nRate that final 1,000-cut crunch 1–10 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "7Pra_iJHzt8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/7Pra_iJHzt8"
+        }
+      }
     }
   ]
 }
