@@ -210,10 +210,10 @@ if (vIsCap > 0.5) {
     vOrigPos.z / uChunkBounds.z + 0.5
   ), vec3(0.002), vec3(0.998));
   volCol = texture(uChunkColorVol, uvw);
-  // Pixel-accurate silhouette trim on flat knife-cut cross-section caps (preserves round/organic & hollow shapes!)
+  // Pixel-accurate silhouette trim on flat knife-cut cross-section caps (clean natural cut edge, zero dark border!)
   if (volCol.a < 0.44) discard;
   volProps = texture(uChunkPropsVol, uvw);
-  cutEdgeShade = mix(0.86, 1.0, smoothstep(0.44, 0.62, volCol.a));
+  cutEdgeShade = 1.0;
 } else {
   // Razor-sharp 1024x1024 anisotropic mipmapped outer surface texture on curved falling pieces!
   volCol = texture2D(uChunkSurfColorMap, vSurfUv);
@@ -337,14 +337,14 @@ vec4 colB = texture2D(uHfTexB, uvSample);
 vec3 srgbGrain = (h2 > 0.50 && colB.a > 0.5) ? colB.rgb : colA.rgb;
 vec3 linGrain = pow(max(srgbGrain, vec3(0.0001)), vec3(2.2));
 
-// Individual micro-cube crevice shadows & discrete per-grain luminance variation
+// Clean micro-cube granular shading (soft organic relief without black square specks!)
 vec3 fCell = fract(vMoundPos * uGrainFreq);
 vec3 edgeDist = min(fCell, 1.0 - fCell);
-float crevice = smoothstep(0.0, 0.18, min(min(edgeDist.x, edgeDist.y), edgeDist.z));
-float grainVar = mix(0.66, 1.24, h3);
-float microGlint = smoothstep(0.982, 1.0, h1 * h2) * 0.28;
+float crevice = smoothstep(0.0, 0.14, min(min(edgeDist.x, edgeDist.y), edgeDist.z));
+float grainVar = mix(0.88, 1.12, h3);
+float microGlint = smoothstep(0.985, 1.0, h1 * h2) * 0.22;
 
-diffuseColor.rgb *= max(linGrain * grainVar * mix(0.72, 1.08, crevice) + vec3(microGlint), vec3(0.004));`
+diffuseColor.rgb *= max(linGrain * grainVar * mix(0.91, 1.05, crevice) + vec3(microGlint), vec3(0.004));`
         )
         .replace(
           '#include <normal_fragment_begin>',

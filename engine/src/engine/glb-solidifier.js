@@ -277,27 +277,75 @@ function voxelizeMeshSolid(
     }
   }
 
-  // Pass 7: True physical world-unit Chamfer distance-from-skin + Nearest-Surface Part RGB propagation!
-  const dist = new Float32Array(total);
+  // Pass 7A: Nearest-Surface Part RGB propagation across the ENTIRE grid (100% seeded — ZERO [0,0,0] unseeded black edges!)
   const partR = new Uint8Array(total);
   const partG = new Uint8Array(total);
   const partB = new Uint8Array(total);
-  const minStep = Math.min(dxStep, dyStep, dzStep);
-  const INF = 9999;
+  const seedDist = new Uint16Array(total);
+  const SEED_INF = 65535;
   for (let i = 0; i < total; i++) {
-    if (!occ[i]) {
-      dist[i] = 0;
-    } else if (shell[i]) {
-      dist[i] = minStep;
+    if (shell[i]) {
+      seedDist[i] = 0;
       partR[i] = shellR[i];
       partG[i] = shellG[i];
       partB[i] = shellB[i];
     } else {
-      dist[i] = INF;
+      seedDist[i] = SEED_INF;
+    }
+  }
+  for (let iz = 0; iz < rz; iz++) {
+    for (let iy = 0; iy < ry; iy++) {
+      for (let ix = 0; ix < rx; ix++) {
+        const k = idx3(ix, iy, iz);
+        let sd = seedDist[k];
+        if (sd === 0) continue;
+        if (ix > 0) {
+          const nk = idx3(ix - 1, iy, iz);
+          if (seedDist[nk] + 1 < sd) { sd = seedDist[nk] + 1; partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+        }
+        if (iy > 0) {
+          const nk = idx3(ix, iy - 1, iz);
+          if (seedDist[nk] + 1 < sd) { sd = seedDist[nk] + 1; partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+        }
+        if (iz > 0) {
+          const nk = idx3(ix, iy, iz - 1);
+          if (seedDist[nk] + 1 < sd) { sd = seedDist[nk] + 1; partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+        }
+        seedDist[k] = sd;
+      }
+    }
+  }
+  for (let iz = rz - 1; iz >= 0; iz--) {
+    for (let iy = ry - 1; iy >= 0; iy--) {
+      for (let ix = rx - 1; ix >= 0; ix--) {
+        const k = idx3(ix, iy, iz);
+        let sd = seedDist[k];
+        if (sd === 0) continue;
+        if (ix + 1 < rx) {
+          const nk = idx3(ix + 1, iy, iz);
+          if (seedDist[nk] + 1 < sd) { sd = seedDist[nk] + 1; partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+        }
+        if (iy + 1 < ry) {
+          const nk = idx3(ix, iy + 1, iz);
+          if (seedDist[nk] + 1 < sd) { sd = seedDist[nk] + 1; partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+        }
+        if (iz + 1 < rz) {
+          const nk = idx3(ix, iy, iz + 1);
+          if (seedDist[nk] + 1 < sd) { sd = seedDist[nk] + 1; partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
+        }
+        seedDist[k] = sd;
+      }
     }
   }
 
-  // Forward sweep (world units + nearest part RGB propagation)
+  // Pass 7B: True physical world-unit Chamfer distance-from-skin field (separate from part RGB!)
+  const dist = new Float32Array(total);
+  const minStep = Math.min(dxStep, dyStep, dzStep);
+  const INF = 9999;
+  for (let i = 0; i < total; i++) {
+    dist[i] = occ[i] ? (shell[i] ? minStep : INF) : 0;
+  }
+
   for (let iz = 0; iz < rz; iz++) {
     for (let iy = 0; iy < ry; iy++) {
       for (let ix = 0; ix < rx; ix++) {
@@ -307,35 +355,13 @@ function voxelizeMeshSolid(
         if (ix === 0) v = Math.min(v, dxStep);
         if (iy === 0) v = Math.min(v, dyStep);
         if (iz === 0) v = Math.min(v, dzStep);
-        if (ix > 0) {
-          const nk = idx3(ix - 1, iy, iz);
-          const cand = dist[nk] + dxStep;
-          if (cand < v) {
-            v = cand;
-            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
-          }
-        }
-        if (iy > 0) {
-          const nk = idx3(ix, iy - 1, iz);
-          const cand = dist[nk] + dyStep;
-          if (cand < v) {
-            v = cand;
-            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
-          }
-        }
-        if (iz > 0) {
-          const nk = idx3(ix, iy, iz - 1);
-          const cand = dist[nk] + dzStep;
-          if (cand < v) {
-            v = cand;
-            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
-          }
-        }
+        if (ix > 0) v = Math.min(v, dist[idx3(ix - 1, iy, iz)] + dxStep);
+        if (iy > 0) v = Math.min(v, dist[idx3(ix, iy - 1, iz)] + dyStep);
+        if (iz > 0) v = Math.min(v, dist[idx3(ix, iy, iz - 1)] + dzStep);
         dist[k] = v;
       }
     }
   }
-  // Backward sweep (world units + nearest part RGB propagation)
   let maxDist = minStep;
   for (let iz = rz - 1; iz >= 0; iz--) {
     for (let iy = ry - 1; iy >= 0; iy--) {
@@ -346,30 +372,9 @@ function voxelizeMeshSolid(
         if (ix === rx - 1) v = Math.min(v, dxStep);
         if (iy === ry - 1) v = Math.min(v, dyStep);
         if (iz === rz - 1) v = Math.min(v, dzStep);
-        if (ix + 1 < rx) {
-          const nk = idx3(ix + 1, iy, iz);
-          const cand = dist[nk] + dxStep;
-          if (cand < v) {
-            v = cand;
-            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
-          }
-        }
-        if (iy + 1 < ry) {
-          const nk = idx3(ix, iy + 1, iz);
-          const cand = dist[nk] + dyStep;
-          if (cand < v) {
-            v = cand;
-            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
-          }
-        }
-        if (iz + 1 < rz) {
-          const nk = idx3(ix, iy, iz + 1);
-          const cand = dist[nk] + dzStep;
-          if (cand < v) {
-            v = cand;
-            if (occ[nk] || shell[nk]) { partR[k] = partR[nk]; partG[k] = partG[nk]; partB[k] = partB[nk]; }
-          }
-        }
+        if (ix + 1 < rx) v = Math.min(v, dist[idx3(ix + 1, iy, iz)] + dxStep);
+        if (iy + 1 < ry) v = Math.min(v, dist[idx3(ix, iy + 1, iz)] + dyStep);
+        if (iz + 1 < rz) v = Math.min(v, dist[idx3(ix, iy, iz + 1)] + dzStep);
         dist[k] = v;
         if (v < INF && v > maxDist) maxDist = v;
       }
@@ -502,12 +507,12 @@ export function evaluateInteriorStyle(
   const n2 = fbm3(nx * 32 + 7.1, ny * 32 - 3.4, nz * 32 + 1.9, 2);
   const rimCol = partRgb || skinRgb;
 
-  // Preserve a thin crisp outer shell color right along the rim of each cut cross-section!
-  if (depth < 0.08) {
+  // Preserve a subtle outer shell skin only right at the outermost voxel border (zero thick black rim!)
+  if (depth < 0.05) {
     return {
-      r: clamp(rimCol[0] * (0.94 + n2 * 0.12), 0, 1),
-      g: clamp(rimCol[1] * (0.94 + n2 * 0.12), 0, 1),
-      b: clamp(rimCol[2] * (0.94 + n2 * 0.12), 0, 1),
+      r: clamp(rimCol[0] * (0.96 + n2 * 0.06), 0, 1),
+      g: clamp(rimCol[1] * (0.96 + n2 * 0.06), 0, 1),
+      b: clamp(rimCol[2] * (0.96 + n2 * 0.06), 0, 1),
       roughness: 0.34,
       metalness: 0.06,
       emissive: 0.0,

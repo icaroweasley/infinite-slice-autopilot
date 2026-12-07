@@ -304,8 +304,9 @@ if (uSandGrain > 0.01) {
   grainSpark = (gHash - 0.5) * 0.16 * uSandGrain * scoredRegion;
 }
 
-// Crisp shaded surface + darkened inside cavity wall when viewing hollow interiors + tight dark knife slits
-vec3 shadedCol = volLinear * (1.0 - cutIntensity * 0.66) + vec3(grainSpark * 0.35);
+// Clean natural hairline cut crease (ZERO black borders on cut caps, zero black squares at high cut counts!)
+float slitShade = uIsCap > 0.5 ? 0.0 : 0.09;
+vec3 shadedCol = volLinear * (1.0 - cutIntensity * slitShade) + vec3(grainSpark * 0.35);
 if (uIsCap < 0.5 && !gl_FrontFacing) {
   shadedCol *= 0.42;
 }
@@ -314,17 +315,17 @@ diffuseColor.rgb *= max(shadedCol, vec3(0.004));`
         .replace(
           '#include <roughnessmap_fragment>',
           `#include <roughnessmap_fragment>
-roughnessFactor = clamp(volProps.r + cutIntensity * 0.35, 0.06, 0.96);`
+roughnessFactor = clamp(volProps.r + cutIntensity * 0.12, 0.06, 0.96);`
         )
         .replace(
           '#include <metalnessmap_fragment>',
           `#include <metalnessmap_fragment>
-metalnessFactor = clamp(volProps.g * (1.0 - cutIntensity * 0.7), 0.0, 0.96);`
+metalnessFactor = clamp(volProps.g * (1.0 - cutIntensity * 0.15), 0.0, 0.96);`
         )
         .replace(
           '#include <emissivemap_fragment>',
           `#include <emissivemap_fragment>
-totalEmissiveRadiance += volLinear * volProps.b * 1.55 * (1.0 - cutIntensity * 0.8);`
+totalEmissiveRadiance += volLinear * volProps.b * 1.55 * (1.0 - cutIntensity * 0.15);`
         );
     };
 
