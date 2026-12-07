@@ -908,11 +908,11 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
   }
 
   // Fit hero bounding box into studio cutting board frame (sits flush at y = 0)
-  // Give tall upright figurines (Mario, Astronaut, Alien) slightly extra vertical presence so they fill the 9:16 frame heroically!
+  // Maximize visual presence on vertical 9:16 Reels/Shorts while keeping clean margins inside the 4.55x3.35 cutting board
   const isTallHero = size.y > Math.max(size.x, size.z) * 1.25;
-  const maxW = meta.maxW || 2.28;
-  const maxH = meta.maxH || (isTallHero ? 1.78 : 1.50);
-  const maxD = meta.maxD || 1.65;
+  const maxW = meta.maxW || 2.74;
+  const maxH = meta.maxH || (isTallHero ? 2.00 : 1.80);
+  const maxD = meta.maxD || 2.00;
   const scale = Math.min(
     maxW / Math.max(1e-4, size.x),
     maxH / Math.max(1e-4, size.y),

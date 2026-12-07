@@ -516,10 +516,34 @@ async function main() {
     const fps = Number(getFlag('fps', quick ? '30' : String(cfg.render.fps || 60)));
     const durationScale = quick ? 0.35 : Number(getFlag('scale', '0.35'));
 
-    const cleanObjName = approved.asset.englishName;
-    const objArticleUpper = /^[aeiou8]/i.test(cleanObjName) ? 'AN' : 'A';
-    const objArticleLower = /^[aeiou8]/i.test(cleanObjName) ? 'an' : 'a';
-    const hookText = `HOW MANY CUTS TO TURN|${objArticleUpper} ${cleanObjName.toUpperCase()} INTO DUST?`;
+    const cleanObjName = (approved.asset.englishName || 'Mystery Object')
+      .replace(/^(?:l\s+p|lp|a|an|the)\s+/i, '')
+      .trim() || 'Mystery Object';
+    approved.asset.englishName = cleanObjName;
+    const isNamedChar = /\b(mario|luigi|yoshi|sonic|goku|shrek|pikachu|spongebob|freddy|steve|batman|deadpool|zelda|kirby|peach|bowser)\b/i.test(cleanObjName);
+    const isVowelSound = /^[aeio]|^u(?![nrt]i)|^8/i.test(cleanObjName) && !/^(uni|use|ufo|uka|eu)/i.test(cleanObjName);
+    const objArticleLower = isNamedChar ? '' : (isVowelSound ? 'an ' : 'a ');
+    const nameUpper = cleanObjName.toUpperCase();
+    const objHash = [...cleanObjName].reduce((a, c) => a + c.charCodeAt(0), 0);
+
+    // Unspoiled curiosity & debate hooks (make viewers stop, watch till 1,000 cuts, AND comment!)
+    const hookOptions = [
+      `CAN U GUESS WHAT'S INSIDE|${isNamedChar ? '' : 'THIS '}${nameUpper}? 👇`,
+      `IS ${isNamedChar ? '' : 'THIS '}${nameUpper}|REAL OR CAKE? COMMENT 👇`,
+      `WAIT FOR 1,000 CUTS ON|${isNamedChar ? '' : 'THIS '}${nameUpper} 🤯🔪`,
+      `RATE THIS ${nameUpper}|SLICE 1–10 IN COMMENTS 👇`,
+      `WHAT SHOULD WE SLICE NEXT?|DROP IT BELOW 👇`,
+    ];
+    const hookText = hookOptions[objHash % hookOptions.length];
+
+    // On-screen final comment challenge (pops cleanly above the cubes during last ~1.8s)
+    const endHookOptions = [
+      `WHAT SHOULD WE SLICE NEXT? 👇|MOST LIKED COMMENT WINS 🔪`,
+      `RATE THAT 1,000-CUT CRUNCH!|COMMENT 1 TO 10 👇`,
+      `DID U GUESS WHAT WAS INSIDE? 👀|COMMENT YES OR NO 👇`,
+      `COMMENT A CHARACTER TO SLICE!|GOKU, SHREK, MARIO? 👇`,
+    ];
+    const endHookText = endHookOptions[(objHash + 1) % endHookOptions.length];
 
     const commentHandles = [
       { user: '@AlexCuts', color: '#6366f1' },
@@ -528,18 +552,24 @@ async function main() {
       { user: '@NoahSlices', color: '#f59e0b' },
       { user: '@SamPlays', color: '#3b82f6' },
     ];
-    const pickedUser = commentHandles[Math.floor(Math.random() * commentHandles.length)];
+    const pickedUser = commentHandles[objHash % commentHandles.length];
+    const badgePrompts = [
+      `wait till 1,000 cuts on ${objArticleLower}${cleanObjName.toLowerCase()} 🤯`,
+      `please do ${objArticleLower}${cleanObjName.toLowerCase()}!! 🔥`,
+      `what's inside ${objArticleLower}${cleanObjName.toLowerCase()}?! 👀`,
+      `bet this crunch is 10/10 🎧🔪`,
+    ];
     const commentBadge = {
       user: pickedUser.user,
       color: pickedUser.color,
-      text: `can u cut ${objArticleLower} ${cleanObjName.toLowerCase()}?`,
+      text: badgePrompts[objHash % badgePrompts.length],
     };
 
     const conceptSummary =
       `${approved.asset.englishName} [${approved.asset.source}:${approved.asset.assetId} | interior=${approved.asset.interiorStyle}] ` +
       `| blade=${approved.cutterPrompt} | board=${approved.surfacePrompt} | studio=${approved.envPrompt}`;
 
-    console.log(`\n[autopilot] Rendering Approved Scene (hook="${hookText}" | badge="${commentBadge.user}: ${commentBadge.text}"):\n  ${conceptSummary}`);
+    console.log(`\n[autopilot] Rendering Approved Scene (hook="${hookText}" | endHook="${endHookText}" | badge="${commentBadge.user}: ${commentBadge.text}"):\n  ${conceptSummary}`);
 
     const manifest = await renderHeadlessVideo({
       objectId: 'external-glb',
@@ -553,6 +583,7 @@ async function main() {
       envPrompt: approved.envPrompt,
       handle: getFlag('handle', cfg.brand?.handle || '@atomslice3d'),
       hookText,
+      endHookText,
       commentBadge,
       width,
       height,
@@ -563,9 +594,9 @@ async function main() {
       ctaOutro: false,
     });
 
-    // Optional dedicated ~26-28s 4-round high-retention progression for YouTube Shorts + TikTok!
-    // Data showed 57s slow Round 1 dropped avg views (762) vs fast 15-19s (1,621);
-    // 4 rapid rounds [10, 50, 150, 1000] @ scale 0.62 finishes Round 1 in ~4.2s & hits ~26s total (high % + 2x watch time!)
+    // Optional dedicated ~25s 4-round high-retention progression for YouTube Shorts + TikTok!
+    // Data showed 57s slow Round 1 dropped avg views (762) vs fast 15-28s (859-1,234+);
+    // 4 rapid rounds [10, 50, 150, 1000] @ scale 0.58 finishes Round 1 in ~3.9s & keeps high watch time!
     const needsLongShort =
       !quick &&
       !args.includes('--single-render') &&
@@ -574,7 +605,7 @@ async function main() {
     let ytManifest = null;
     if (needsLongShort) {
       const ytFps = process.env.CI ? Math.min(fps, 30) : fps;
-      console.log(`\n[autopilot] Rendering dedicated 4-round ~26s high-retention YouTube Shorts + TikTok edition (${width}x${height} @ ${ytFps}fps)...`);
+      console.log(`\n[autopilot] Rendering dedicated 4-round ~25s high-retention YouTube Shorts + TikTok edition (${width}x${height} @ ${ytFps}fps)...`);
       ytManifest = await renderHeadlessVideo({
         objectId: 'external-glb',
         modelUrl: approved.modelUrl,
@@ -587,12 +618,13 @@ async function main() {
         envPrompt: approved.envPrompt,
         handle: getFlag('handle', cfg.brand?.handle || '@atomslice3d'),
         hookText,
+        endHookText,
         commentBadge,
         width,
         height,
         fps: ytFps,
         rounds: [10, 50, 150, 1000],
-        durationScale: 0.62,
+        durationScale: 0.58,
         showHud: true,
         ctaOutro: false,
         outputName: `${manifest.slug}-ytshorts-${Date.now()}`,

@@ -112,9 +112,12 @@ function cleanTitle(raw) {
   let s = String(raw || '')
     .replace(/_0?\d+$/g, '')
     .replace(/^food_/i, '')
-    .replace(/\b(downloadable|free|low\s*poly|3d\s*model|scan|textured|game\s*ready|pbr|asset|hq|hd)\b/gi, '')
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
     .replace(/[_-]+/g, ' ')
+    .replace(/\b(downloadable|free|low\s*poly|lowpoly|l\s+p|lp|3d\s*model|scan|textured|game\s*ready|pbr|asset|hq|hd|small|medium|large)\b/gi, '')
     .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^(?:a|an|the)\s+/i, '')
     .trim();
   if (!s) return 'Mystery 3D Object';
   // Shorten verbose product names cleanly to 2-5 punchy words

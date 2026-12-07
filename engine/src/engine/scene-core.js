@@ -135,7 +135,10 @@ export class InfiniteSliceEngine {
     this.handleText = '@atomslice3d';
     this.chapterLabel = '';
     this.hookText = '';
+    this.endHookText = '';
     this.commentBadge = null;
+    this.endHookActive = false;
+    this.endHookTimer = 0;
     this.showHud = true;
     this.ctaOutro = null;
     this.ctaActive = false;
@@ -204,6 +207,7 @@ export class InfiniteSliceEngine {
     handle = '@cubiccutlab',
     chapterLabel = '',
     hookText = '',
+    endHookText = '',
     commentBadge = null,
     width = 1080,
     height = 1920,
@@ -216,7 +220,10 @@ export class InfiniteSliceEngine {
     this.setHandle(handle);
     this.chapterLabel = (chapterLabel || '').trim();
     this.hookText = (hookText || '').trim();
+    this.endHookText = (endHookText || '').trim();
     this.commentBadge = commentBadge && commentBadge.text ? commentBadge : null;
+    this.endHookActive = false;
+    this.endHookTimer = 0;
     this.showHud = showHud;
     this.ctaOutro = (ctaOutro && ctaOutro.enabled) ? ctaOutro : null;
     this.ctaActive = false;
@@ -289,10 +296,10 @@ export class InfiniteSliceEngine {
       this.camera.position.set(4.15, 5.15, 5.65);
       this.camera.lookAt(0.0, 0.42, 0.08);
     } else {
-      // Locked 9:16 vertical Reels/Shorts/TikTok composition
-      this.camera.fov = 34;
-      this.camera.position.set(5.85, 7.55, 8.10);
-      this.camera.lookAt(0.0, 0.34, 0.14);
+      // Locked 9:16 vertical Reels/Shorts/TikTok composition — bold full-stage hero while preserving clean HUD margins
+      this.camera.fov = 33;
+      this.camera.position.set(4.72, 6.20, 6.58);
+      this.camera.lookAt(0.0, 0.55, 0.08);
     }
     this.camera.updateProjectionMatrix();
   }
@@ -380,6 +387,8 @@ export class InfiniteSliceEngine {
     this.settleTimer = 0;
     this.ctaActive = false;
     this.ctaTimer = 0;
+    this.endHookActive = false;
+    this.endHookTimer = 0;
     this.ctaChimeFired = false;
     this.displayCuts = 0;
     this.targetCuts = round.cuts;
@@ -531,6 +540,18 @@ export class InfiniteSliceEngine {
     this.physics.update(dt);
     this.env.update(dt);
 
+    const isFinalRoundNow = this.autoSequence && this.roundIndex >= this.rounds.length - 1;
+    const hasCtaConfigured = Boolean(this.ctaOutro && this.ctaOutro.enabled);
+    if (
+      isFinalRoundNow &&
+      !hasCtaConfigured &&
+      this.endHookText &&
+      (this.waitingForNextRound || (knifeState.activeAxis >= 2 && this.displayCuts >= Math.round(this.targetCuts * 0.72)))
+    ) {
+      this.endHookActive = true;
+      this.endHookTimer = (this.endHookTimer || 0) + dt;
+    }
+
     this.cutPulse = Math.max(0, this.cutPulse - dt * 5.2);
     this.cubePulse = Math.max(0, this.cubePulse - dt * 4.5);
     this.roundFlash = Math.max(0, this.roundFlash - dt * 1.9);
@@ -571,7 +592,8 @@ export class InfiniteSliceEngine {
       }
 
       const isIntermediateFast = !isFinalRound && round.settleWait < 1.1;
-      const baseWait = isIntermediateFast ? Math.max(0.42, round.settleWait * 0.55) : round.settleWait;
+      const minEndWait = (isFinalRound && !hasCta && this.endHookText) ? 1.15 : 0;
+      const baseWait = isIntermediateFast ? Math.max(0.42, round.settleWait * 0.55) : Math.max(round.settleWait, minEndWait);
       const effectiveWait = hasCta ? Math.max(baseWait, ctaDelay + ctaDur) : baseWait;
       if (this.settleTimer >= effectiveWait) {
         if (this.autoSequence) {
@@ -809,6 +831,73 @@ export class InfiniteSliceEngine {
       this._drawCtaOutro(ctx, W, H, s);
     }
 
+    if (this.endHookActive && this.endHookText) {
+      this._drawEndCommentPrompt(ctx, W, H, s, false);
+    }
+
+    ctx.restore();
+  }
+
+  _drawEndCommentPrompt(ctx, W, H, s, isWidescreen = false) {
+    if (!this.endHookText) return;
+    const t = Math.max(0, this.endHookTimer || 0);
+    const alpha = Math.min(1, t / 0.16);
+    const spring = t < 0.45
+      ? 1.0 - Math.exp(-11.0 * t) * Math.cos(14.0 * t) * 0.22
+      : 1.0;
+
+    const parts = String(this.endHookText).split('|').map((p) => p.trim()).filter(Boolean);
+    const line1 = parts[0] || String(this.endHookText);
+    const line2 = parts[1] || '';
+
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    const cx = W * 0.5;
+    const cy = isWidescreen ? 138 * s : 228 * s;
+    ctx.translate(cx, cy);
+    ctx.scale(spring, spring);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+
+    const f1Size = Math.round((isWidescreen ? 17 : 20) * s);
+    const f2Size = Math.round((isWidescreen ? 14 : 16) * s);
+    ctx.font = `900 ${f1Size}px "Inter", "Segoe UI", system-ui, sans-serif`;
+    const w1 = ctx.measureText(line1).width;
+    ctx.font = `800 ${f2Size}px "Inter", "Segoe UI", system-ui, sans-serif`;
+    const w2 = line2 ? ctx.measureText(line2).width : 0;
+
+    const padX = (isWidescreen ? 24 : 26) * s;
+    const pillW = Math.min(W * (isWidescreen ? 0.52 : 0.90), Math.max(w1, w2) + padX * 2);
+    const pillH = (line2 ? (isWidescreen ? 54 : 64) : (isWidescreen ? 38 : 44)) * s;
+
+    ctx.shadowColor = 'rgba(0, 0, 0, 0.52)';
+    ctx.shadowBlur = 18 * s;
+    ctx.shadowOffsetY = 6 * s;
+    this._drawRoundedRect(ctx, -pillW * 0.5, -pillH * 0.5, pillW, pillH, pillH * 0.36);
+    ctx.fillStyle = 'rgba(11, 15, 28, 0.88)';
+    ctx.fill();
+
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetY = 0;
+    ctx.lineWidth = 2.4 * s;
+    ctx.strokeStyle = 'rgba(255, 224, 71, 0.94)';
+    ctx.stroke();
+
+    const maxTextW = pillW - 22 * s;
+    if (line2) {
+      ctx.font = `900 ${f1Size}px "Inter", "Segoe UI", system-ui, sans-serif`;
+      ctx.fillStyle = '#ffe047';
+      ctx.fillText(line1, 0, -11.5 * s, maxTextW);
+
+      ctx.font = `800 ${f2Size}px "Inter", "Segoe UI", system-ui, sans-serif`;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(line2, 0, 12.5 * s, maxTextW);
+    } else {
+      ctx.font = `900 ${f1Size}px "Inter", "Segoe UI", system-ui, sans-serif`;
+      ctx.fillStyle = '#ffe047';
+      ctx.fillText(line1, 0, 0.5 * s, maxTextW);
+    }
+
     ctx.restore();
   }
 
@@ -950,6 +1039,8 @@ export class InfiniteSliceEngine {
 
     if (this.ctaActive && this.ctaOutro?.enabled) {
       this._drawCtaOutro(ctx, W, H, (H / 540) * 0.84);
+    } else if (this.endHookActive && this.endHookText) {
+      this._drawEndCommentPrompt(ctx, W, H, s, true);
     }
 
     ctx.restore();

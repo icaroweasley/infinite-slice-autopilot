@@ -21,8 +21,25 @@ function loadDotEnv() {
   }
 }
 
+function cleanObjectLabel(raw) {
+  return String(raw || '')
+    .trim()
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/\b(l\s+p|lp|small|medium|large)\b/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^(?:a|an|the)\s+/i, '')
+    .trim() || 'this object';
+}
+
+function isNamedCharacter(phrase) {
+  return /\b(mario|luigi|yoshi|sonic|goku|shrek|pikachu|spongebob|freddy|steve|batman|deadpool|zelda|kirby|peach|bowser)\b/i.test(phrase);
+}
+
 function articleFor(phrase) {
-  const clean = String(phrase || '').trim();
+  const clean = cleanObjectLabel(phrase);
+  if (isNamedCharacter(clean)) return '';
+  if (/^(uni|use|ufo|uka|eu)/i.test(clean)) return 'a';
   return /^[aeiou8]/i.test(clean) ? 'an' : 'a';
 }
 
@@ -34,8 +51,9 @@ function formatCompactCubes(n) {
 }
 
 export function buildEnglishCaption(manifest, config) {
-  const objName = manifest.englishName || manifest.name || 'this object';
+  const objName = cleanObjectLabel(manifest.englishName || manifest.name || 'this object');
   const aAn = articleFor(objName);
+  const aAnPhrase = aAn ? `${aAn} ${objName}` : objName;
   const maxCuts = Math.max(...(manifest.rounds || [1000])).toLocaleString('en-US');
   const compactCubes = formatCompactCubes(manifest.maxCubes);
   const handle = manifest.handle || config.brand?.handle || '@atomslice3d';
@@ -51,18 +69,18 @@ export function buildEnglishCaption(manifest, config) {
 
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   const hooks = [
-    `Wait until you see what's inside this ${objName} at ${maxCuts} cuts 😳🔪`,
-    `10 → ${maxCuts} cuts on ${aAn} ${objName} = ${compactCubes} micro-cubes 🤯🔊`,
-    `Headphones ON 🎧 Slicing ${aAn} ${objName} ${maxCuts} times into dust 🔪✨`,
-    `Is this ${objName} real or CAKE? Wait for 0:04 👀✨`,
+    `Did you guess what's inside ${aAn ? 'this ' : ''}${objName} before 1,000 cuts? 👀🔪`,
+    `Rate this 1,000-cut ${objName} crunch from 1 to 10! 👇🎧`,
+    `Is ${aAn ? 'this ' : ''}${objName} real or CAKE? Watch till ${maxCuts} cuts 🍰✨`,
+    `10 → ${maxCuts} cuts on ${aAnPhrase} = ${compactCubes} micro-cubes 🤯🔊`,
   ];
   const hook = hooks[hash % hooks.length];
 
   const ctas = [
-    `Rate that final 1,000-cut crunch 1–10 👇`,
-    `Drop 1 object below — top comment gets sliced tomorrow 👇`,
-    `Send this to someone who needs 13 seconds of instant stress relief 😌↗️`,
-    `Did you guess what was inside before 0:04? Comment YES or NO 👇`,
+    `Comment ONE character or object to slice next — top comment wins! 👇`,
+    `Scale 1–10: how satisfying was that ending? Drop your score 👇`,
+    `Comment YES if you guessed the inside color, NO if it fooled you! 👀👇`,
+    `Who should I slice next? Goku, Mario, Shrek, or something crazier? 👇`,
   ];
   const cta = ctas[(hash + 1) % ctas.length];
 
@@ -98,12 +116,12 @@ export function buildFacebookCaption(manifest) {
 }
 
 export function buildInstagramFirstComment(manifest) {
-  const objName = manifest.englishName || manifest.name || 'this';
+  const objName = cleanObjectLabel(manifest.englishName || manifest.name || 'this');
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   const prompts = [
-    `Cake 🍰, Crystal 💎, or Gold ✨ — did you guess what was inside this ${objName} before 0:03? Vote below! 👇`,
-    `Wait for the 1,000-cut collapse at the end 🎧🔥 Rate this ${objName} 1–10 — highest request gets sliced tomorrow! 👇`,
-    `Sound ON or OFF? 👀 Comment ONE crazy object you want sliced next and I'll render the top reply! 🔪👇`,
+    `Be honest 1–10: how satisfying was that ${objName} crunch? 👇 Also drop who or what I should slice next — top comment wins! 🔪`,
+    `Did you expect what was inside this ${objName}?! 👀 Comment YES or NO, and name the next character/object! 👇✨`,
+    `Reply with ONE thing you want sliced into 1,000 cubes tomorrow! Most liked reply gets rendered next 🎧👇`,
   ];
   return prompts[hash % prompts.length];
 }
