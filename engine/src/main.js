@@ -78,6 +78,7 @@ if (isHeadless) {
           subtitle: engine.objDef.subtitle,
         },
         envId: engine.currentEnvId,
+        surfaceId: engine.currentSurfaceId,
       };
     },
   };

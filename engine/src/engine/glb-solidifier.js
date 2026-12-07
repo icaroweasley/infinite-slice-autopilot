@@ -1238,14 +1238,24 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
   box.getCenter(center);
 
   // Smart Front-Facing Heuristic (only when explicit rotateY / keepOrientation was NOT locked by catalog or Vision QA):
-  // Our 3/4 camera looks from (+5.85, +7.55, +8.10) — i.e., normalized horizontal front direction (+0.585, +0.811).
-  // Evaluate all 4 cardinal yaw angles [0, 90, 180, 270] and prefer the angle whose front-facing hemisphere
-  // has higher vertex/normal complexity (eyes, snout, buttons, screen, headlights) vs smoother back geometry!
+  // Our 3/4 camera looks from (+4.72, +6.20, +6.58) -> camYaw = atan2(4.72, 6.58) = +0.622 rad (~35.6 deg).
+  // Evaluate 8 orientations (4 canonical angles + 4 camera-aimed 3/4 front angles around camYaw) so characters,
+  // animals, vehicles, and props turn their TRUE FACE squarely toward the camera lens!
   if (!meta.keepOrientation && meta.rotateY === undefined) {
-    const camX = 0.585;
-    const camZ = 0.811;
-    const angles = [0, Math.PI * 0.5, Math.PI, Math.PI * 1.5];
-    let bestAngle = 0;
+    const camX = 0.583;
+    const camZ = 0.813;
+    const camAim = 0.50; // points front (+Z) cleanly toward our camera (+35 deg) with crisp 3D depth!
+    const angles = [
+      camAim,
+      camAim + Math.PI * 0.5,
+      camAim + Math.PI,
+      camAim + Math.PI * 1.5,
+      0,
+      Math.PI * 0.5,
+      Math.PI,
+      Math.PI * 1.5,
+    ];
+    let bestAngle = camAim;
     let bestScore = -Infinity;
 
     for (const yaw of angles) {
@@ -1285,13 +1295,12 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
         }
       }
 
-      const spanX = Math.max(1e-4, maxX - minX);
-      const spanZ = Math.max(1e-4, maxZ - minZ);
       const detailAsym = (frontVerts - backVerts) / Math.max(1, frontVerts + backVerts);
-      // Slight tie-breaker for canonical glTF +Z/+X silhouette visibility (panoramic aspect toward camera)
-      const widthBonus = spanX >= spanZ ? 0.08 : 0.0;
-      const yawPrior = yaw === 0 ? 0.05 : yaw === Math.PI * 0.5 ? 0.03 : 0.0;
-      const totalScore = detailAsym * 2.2 + (frontFacingArea / Math.max(1, frontVerts + backVerts)) * 0.4 + widthBonus + yawPrior;
+      const isCamAimed = Math.abs((yaw - camAim) % (Math.PI * 0.5)) < 0.05;
+      // Strong bonus for camera-aimed face orientation + primary +Z/+X canonical front
+      const aimBonus = isCamAimed ? 0.16 : 0.0;
+      const yawPrior = Math.abs(yaw - camAim) < 0.05 ? 0.08 : Math.abs(yaw - (camAim + Math.PI * 0.5)) < 0.05 ? 0.04 : 0.0;
+      const totalScore = detailAsym * 2.2 + (frontFacingArea / Math.max(1, frontVerts + backVerts)) * 0.55 + aimBonus + yawPrior;
       if (totalScore > bestScore) {
         bestScore = totalScore;
         bestAngle = yaw;

@@ -93,22 +93,22 @@ const CLOUD_EN_CUTTERS = [
 ];
 
 const CLOUD_EN_SURFACES = [
-  'Walnut wood and turquoise epoxy resin river board',
-  'Maple wood and amethyst purple epoxy resin river board',
-  'Walnut wood and coral sunset epoxy resin river board',
-  'Natural green Japanese bamboo cutting board',
+  'Walnut and cherry end-grain butcher block board',
+  'Deep emerald matte mineral slate slab',
+  'Royal cobalt ceramic checkerboard tile cutting board',
+  'Black obsidian terrazzo stone slab with gold chips',
+  'Burgundy mahogany herringbone parquet cutting board',
+  'Dark walnut wood and turquoise epoxy resin river board',
+  'Deep amethyst honeycomb hex ceramic cutting slab',
+  'Terracotta and warm cream ceramic checkerboard board',
+  'Natural golden Japanese striped bamboo board',
+  'Honey oak amber herringbone parquet cutting board',
+  'Brushed copper metallic chef cutting slab',
+  'Frosted mint ice glass slab with bright glow edge',
   'Sage green pastel Venetian terrazzo stone slab',
-  'Coral peach ceramic checkerboard tile cutting board',
-  'Sky blue pastel ceramic checkerboard tile cutting board',
-  'Rose pink marble slab with gold veins',
-  'Deep navy indigo marble slab with silver veins',
-  'White Carrara marble slab with gold veins',
-  'Black volcanic stone with glowing orange magma veins',
-  'Frosted lavender glass slab with glow edge',
-  'Frosted mint ice glass slab with glow edge',
-  'Brushed copper metallic Michelin slab',
-  'Warm honey oak wood butcher block',
-  'Deep emerald jade stone slab with gold veins',
+  'Charcoal matte slate stone with rose-gold flecks',
+  'Maple wood and amethyst purple epoxy resin river board',
+  'White Carrara travertine stone slab with mineral clouds',
 ];
 
 const CLOUD_EN_ENVS = [
@@ -268,7 +268,7 @@ RULES:
     "englishName": "Punchy 2-4 word viral English title (e.g. Yellow Rubber Duck, Pirate Treasure Chest)",
     "interiorStyle": "MUST match real-world internal anatomy & hollow construction! Egg -> egg-yolk, Animals/Creatures/Toys -> anatomy-bones (flesh + ivory bones), Violin/Guitar/Drum -> wood-hollow (hollow wooden soundbox!), Cup/Vase/Bowl/Helmet -> ceramic-hollow (hollow vessel!), Timber/Chair/Table -> wood-grain, Robot/Electronics -> tech-pcb/clockwork, Car/Metal -> mech-steel, Foods -> hotdog-sausage/burger-layers/fruit! NEVER put cake inside non-desserts!",
     "cutterPrompt": "1 vivid English phrase for a brand-new blade (e.g. Mirror-polished Japanese chef knife, Sapphire crystal katana, Copper-forged precision cleaver, Titanium santoku blade)",
-    "surfacePrompt": "1 vivid English phrase for a RICH HIGH-CONTRAST cutting board that strongly contrasts the object color! Never put a light/white/cream/yellow object on a pale/white/cream board — pair light objects with Deep Emerald Jade Marble, Royal Navy Cobalt Stone, Deep Obsidian Gold Stone, or Dark Espresso Walnut; pair dark objects with Vivid Turquoise Epoxy, Sunny Honey Oak, or Coral Terracotta!",
+    "surfacePrompt": "1 vivid English phrase for a RICH HIGH-CONTRAST cutting board using VARIED MATERIALS (never repeat veined marble!). Rotate across End-Grain Walnut Butcher Block, Matte Emerald/Burgundy Mineral Slate, Cobalt/Terracotta Ceramic Checkerboard, Obsidian Terrazzo, Herringbone Parquet, Hex Honeycomb Mosaic, Turquoise Epoxy River Wood, and Natural Bamboo!",
     "envPrompt": "1 vivid English phrase for a rich, colorful studio backdrop with crisp contrast against both board and object",
     "viralHook": "1 punchy scroll-stopping English Reels opening line <= 90 chars mentioning the object (e.g. Look inside this 1,000-cut Fox anatomy 🤯)"
   }`;
@@ -304,7 +304,7 @@ STRICT RULES:
 1. FAIL (pass: false) if:
    - The object in Images 1-4 is clearly the WRONG object for "${englishName}" (e.g., an empty plastic storage box instead of an action figure, or an Android logo instead of a dinosaur).
    - It looks like a plain untextured rectangular box, broken flat sheet, invisible/tiny, or clipped off-screen.
-   - The sliced interior in Image 5 looks hollow/empty/broken instead of a colorful solid interior.
+   - The sliced interior in Image 5 looks broken/collapsed/missing instead of a coherent realistic internal cross-section (thick hollow walls on violins/vessels are good; solid foods/creatures should have realistic layered/anatomy interiors).
 2. FRONT-FACING ORIENTATION (CRITICAL!):
    - Pick "bestAngle" ("A", "B", "C", or "D") that clearly shows the TRUE FRONT of the object facing toward the camera viewer (eyes, face, mouth, headlights, screen, front detail, recognizable heroic pose).
    - NEVER pick an angle where a character, animal, head, or gadget has its BACK turned away from the viewer!`;
@@ -480,8 +480,8 @@ async function main() {
           throw new Error(`Solid voxel ratio too thin/spindly (${sr} with ${vc} verts — only chunky satisfying 3D shapes allowed!)`);
         }
 
-        // Optional Gemini Vision QA + 4-Angle Front Orientation Selector (always active in GitHub Actions!)
-        const yawAngles = [0, Math.PI * 0.5, Math.PI, Math.PI * 1.5];
+        // Optional Gemini Vision QA + 4-Angle Camera-Aimed Front Orientation Selector (always active in GitHub Actions!)
+        const yawAngles = [0.50, 0.50 + Math.PI * 0.5, 0.50 + Math.PI, 0.50 + Math.PI * 1.5];
         if (apiKey && geminiModels.length > 0) {
           try {
             const verdict = await runGeminiVisionQA(
@@ -521,9 +521,10 @@ async function main() {
     //    (A) Instagram + Facebook Reels: ~12.5s (3 rounds) fast completion loop matched to IG ~10s watch time
     //    (B) YouTube Shorts + TikTok: ~54.5s (6 rounds: 10->50->100->250->500->1000) high watch-time progression!
     const roundPresets = [
+      [8, 80, 1000],
       [10, 100, 1000],
       [10, 120, 1000],
-      [10, 150, 1000],
+      [12, 150, 1000],
     ];
     const roundsArg = getFlag('rounds', quick ? '10,100,1000' : null);
     const rounds = roundsArg
@@ -630,7 +631,13 @@ async function main() {
     let ytManifest = null;
     if (needsLongShort) {
       const ytFps = process.env.CI ? Math.min(fps, 30) : fps;
-      console.log(`\n[autopilot] Rendering dedicated 4-round ~25s high-retention YouTube Shorts + TikTok edition (${width}x${height} @ ${ytFps}fps)...`);
+      const ytRoundPresets = [
+        [8, 50, 160, 1000],
+        [10, 60, 200, 1000],
+        [12, 80, 220, 1000],
+      ];
+      const ytRounds = ytRoundPresets[Math.floor(Math.random() * ytRoundPresets.length)];
+      console.log(`\n[autopilot] Rendering dedicated 4-round ~25s high-retention YouTube Shorts + TikTok edition (${width}x${height} @ ${ytFps}fps, rounds=${ytRounds.join('->')})...`);
       ytManifest = await renderHeadlessVideo({
         objectId: 'external-glb',
         modelUrl: approved.modelUrl,
@@ -648,7 +655,7 @@ async function main() {
         width,
         height,
         fps: ytFps,
-        rounds: [10, 50, 150, 1000],
+        rounds: ytRounds,
         durationScale: 0.58,
         showHud: true,
         ctaOutro: false,

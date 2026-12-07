@@ -8,19 +8,29 @@ export const BOARD_H = 0.24;
 
 // --- DECOUPLED CUTTING SURFACES ---
 export const SURFACE_LIST = [
-  { id: 'honey-wood',      name: 'Honey Oak Wood',           subtitle: 'Classic viral oak cutting board with natural grain', surfaceAudio: 'wood' },
-  { id: 'rustic-wood',     name: 'Dark Walnut Wood',         subtitle: 'Artisan dark rustic walnut slab', surfaceAudio: 'wood' },
-  { id: 'tempered-glass',  name: 'Tempered Glass',           subtitle: 'Translucent jade-edged glass cutting board', surfaceAudio: 'glass' },
-  { id: 'banana-leaf',     name: 'Banana Leaf 🌿',           subtitle: 'Giant tropical leaf resting on dark wood', surfaceAudio: 'leaf' },
-  { id: 'obsidian-marble', name: 'Black & Gold Marble',      subtitle: 'Polished obsidian stone with liquid gold veins', surfaceAudio: 'stone' },
-  { id: 'emerald-marble',  name: 'Emerald Jade Marble',      subtitle: 'Deep jewel emerald stone with golden veins', surfaceAudio: 'stone' },
-  { id: 'cobalt-marble',   name: 'Royal Cobalt Marble',      subtitle: 'Rich sapphire-blue stone with bright silver veins', surfaceAudio: 'stone' },
-  { id: 'crimson-slate',   name: 'Crimson Velvet Slate',     subtitle: 'Deep burgundy slate stone with rose-gold flecks', surfaceAudio: 'stone' },
-  { id: 'white-marble',    name: 'White Carrara Marble',     subtitle: 'Luxury white marble with delicate grey veins', surfaceAudio: 'stone' },
-  { id: 'brushed-steel',   name: 'Brushed Stainless Steel',  subtitle: 'Industrial Michelin-kitchen chef surface', surfaceAudio: 'metal' },
-  { id: 'ice-block',       name: 'Arctic Ice Block ❄️',      subtitle: 'Translucent gleaming crystalline ice slab', surfaceAudio: 'ice' },
-  { id: 'pink-terrazzo',   name: 'Pastel Terrazzo Stone',    subtitle: 'Modern pale stone speckled with colorful chips', surfaceAudio: 'stone' },
-  { id: 'neon-grid',       name: 'Cyberpunk Neon Base',      subtitle: 'Matte black board with glowing cyan edge', surfaceAudio: 'glass' },
+  { id: 'honey-wood',          name: 'Honey Oak Wood',           subtitle: 'Classic viral oak cutting board with natural grain', surfaceAudio: 'wood' },
+  { id: 'rustic-wood',         name: 'Dark Walnut Wood',         subtitle: 'Artisan dark rustic walnut slab', surfaceAudio: 'wood' },
+  { id: 'dark-walnut-endgrain',name: 'Walnut End-Grain Block',   subtitle: 'Premium checkered end-grain walnut & cherry butcher block', surfaceAudio: 'wood' },
+  { id: 'honey-bamboo',        name: 'Golden Japanese Bamboo',   subtitle: 'Crisp natural striped bamboo cutting board', surfaceAudio: 'wood' },
+  { id: 'tempered-glass',      name: 'Tempered Glass',           subtitle: 'Translucent jade-edged glass cutting board', surfaceAudio: 'glass' },
+  { id: 'banana-leaf',         name: 'Banana Leaf 🌿',           subtitle: 'Giant tropical leaf resting on dark wood', surfaceAudio: 'leaf' },
+  { id: 'emerald-slate',       name: 'Emerald Matte Slate',      subtitle: 'Deep textured emerald mineral slate with fine flecks', surfaceAudio: 'stone' },
+  { id: 'crimson-slate',       name: 'Crimson Velvet Slate',     subtitle: 'Deep burgundy textured mineral slate', surfaceAudio: 'stone' },
+  { id: 'cobalt-checker',      name: 'Cobalt Ceramic Checker',   subtitle: 'Royal sapphire & cream geometric tile board', surfaceAudio: 'stone' },
+  { id: 'terracotta-checker',  name: 'Terracotta Ceramic Checker',subtitle: 'Warm sunlit terracotta & cream tile board', surfaceAudio: 'stone' },
+  { id: 'obsidian-terrazzo',   name: 'Obsidian Gold Terrazzo',   subtitle: 'Deep charcoal terrazzo flecked with gold & coral chips', surfaceAudio: 'stone' },
+  { id: 'crimson-herringbone', name: 'Burgundy Herringbone',     subtitle: 'Architectural chevron mahogany & burgundy parquet', surfaceAudio: 'wood' },
+  { id: 'amber-herringbone',   name: 'Amber Oak Herringbone',    subtitle: 'Warm golden oak chevron parquet board', surfaceAudio: 'wood' },
+  { id: 'teal-epoxy',          name: 'Walnut & Turquoise Epoxy', subtitle: 'Rich dark walnut crossed by glossy turquoise resin', surfaceAudio: 'wood' },
+  { id: 'amethyst-hex',        name: 'Amethyst Hex Mosaic',      subtitle: 'Deep plum honeycomb ceramic tile cutting slab', surfaceAudio: 'stone' },
+  { id: 'obsidian-marble',     name: 'Obsidian Cloud Stone',     subtitle: 'Polished dark onyx stone with warm mineral depth', surfaceAudio: 'stone' },
+  { id: 'emerald-marble',      name: 'Emerald Cloud Jade',       subtitle: 'Deep jewel jade stone with subtle mineral clouds', surfaceAudio: 'stone' },
+  { id: 'cobalt-marble',       name: 'Royal Cobalt Stone',       subtitle: 'Deep sapphire mineral slab with soft highlights', surfaceAudio: 'stone' },
+  { id: 'white-marble',        name: 'White Carrara Stone',      subtitle: 'Luxury pale stone with soft mineral clouds', surfaceAudio: 'stone' },
+  { id: 'brushed-steel',       name: 'Brushed Stainless Steel',  subtitle: 'Industrial Michelin-kitchen chef surface', surfaceAudio: 'metal' },
+  { id: 'ice-block',           name: 'Arctic Ice Block ❄️',      subtitle: 'Translucent gleaming crystalline ice slab', surfaceAudio: 'ice' },
+  { id: 'pink-terrazzo',       name: 'Pastel Terrazzo Stone',    subtitle: 'Modern pale stone speckled with colorful chips', surfaceAudio: 'stone' },
+  { id: 'neon-grid',           name: 'Cyberpunk Neon Base',      subtitle: 'Matte black board with glowing cyan edge', surfaceAudio: 'glass' },
 ];
 
 // --- DECOUPLED STUDIO BACKGROUNDS & LIGHTING ---
@@ -181,31 +191,238 @@ function makeSubwayTileTexture(tileColor, groutColor, variation = 14) {
 function makeMarbleTexture(bgA, bgB, veinColor, veinColor2) {
   const c = makeCanvas(512, 512);
   const ctx = c.getContext('2d');
-  const grad = ctx.createLinearGradient(0, 0, 512, 512);
-  grad.addColorStop(0, bgA);
-  grad.addColorStop(0.5, bgB);
-  grad.addColorStop(1, bgA);
+  const grad = ctx.createRadialGradient(190, 170, 30, 260, 260, 380);
+  grad.addColorStop(0, bgB);
+  grad.addColorStop(0.55, bgA);
+  grad.addColorStop(1, bgB);
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, 512, 512);
 
-  for (let v = 0; v < 12; v++) {
+  // Soft cloudy mineral blooms (replaces repetitive parallel squiggly lines)
+  const seed = hashPromptSeed(`${bgA}|${bgB}`);
+  for (let i = 0; i < 22; i++) {
+    const h = (i * 97 + seed * 17) >>> 0;
+    const cx = (h * 41) % 512;
+    const cy = ((h >> 3) * 67 + i * 53) % 512;
+    const rad = 55 + (h % 95);
+    const rg = ctx.createRadialGradient(cx, cy, 2, cx, cy, rad);
+    rg.addColorStop(0, i % 3 === 0 ? veinColor2 : 'rgba(255,255,255,0.06)');
+    rg.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = rg;
     ctx.beginPath();
-    let x = (v * 67) % 512;
-    let y = 0;
+    ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  // At most 2 delicate, naturally angled mineral fractures (subtle, zero parallel worms)
+  for (let f = 0; f < 2; f++) {
+    ctx.save();
+    ctx.globalAlpha = 0.24;
+    ctx.beginPath();
+    let x = ((seed + f * 179) % 320) + 40;
+    let y = f === 0 ? 0 : 512;
     ctx.moveTo(x, y);
-    for (let step = 0; step <= 48; step++) {
-      y = (step / 48) * 512;
-      x += Math.sin(step * 0.35 + v * 2.1) * 14 + Math.cos(step * 0.8 + v) * 5;
+    for (let s = 1; s <= 18; s++) {
+      const t = s / 18;
+      x += Math.cos(t * 4.2 + seed + f * 2.3) * 26 + 14;
+      y = f === 0 ? t * 512 : (1 - t) * 512;
       ctx.lineTo(x, y);
     }
-    ctx.strokeStyle = v % 3 === 0 ? veinColor : veinColor2;
-    ctx.lineWidth = v % 3 === 0 ? 2.4 : 1.1;
+    ctx.strokeStyle = f === 0 ? veinColor : veinColor2;
+    ctx.lineWidth = f === 0 ? 1.5 : 0.9;
     ctx.stroke();
+    ctx.restore();
   }
 
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.anisotropy = 8;
+  return tex;
+}
+
+function makeEndGrainBlockTexture(hexA = '#5c3822', hexB = '#3b2113', hexC = '#73482d') {
+  const S = 512;
+  const c = makeCanvas(S, S);
+  const ctx = c.getContext('2d');
+  const cols = 8;
+  const rows = 6;
+  const cw = S / cols;
+  const ch = S / rows;
+  const palette = [hexA, hexB, hexC];
+  ctx.fillStyle = '#1e1008';
+  ctx.fillRect(0, 0, S, S);
+  for (let r = 0; r < rows; r++) {
+    for (let col = 0; col < cols; col++) {
+      const idx = (r * 3 + col * 5 + (r % 2)) % palette.length;
+      const base = new THREE.Color(palette[idx]);
+      const jit = ((Math.sin(r * 7.1 + col * 13.7) * 0.5) * 0.045);
+      base.offsetHSL(0, 0, jit);
+      const x = col * cw + 1.5;
+      const y = r * ch + 1.5;
+      const w = cw - 3;
+      const h = ch - 3;
+      ctx.fillStyle = '#' + base.getHexString();
+      ctx.fillRect(x, y, w, h);
+      // Concentric growth-ring arcs inside each end-grain block
+      ctx.strokeStyle = 'rgba(18, 9, 4, 0.16)';
+      ctx.lineWidth = 1.1;
+      for (let ring = 1; ring <= 4; ring++) {
+        ctx.beginPath();
+        ctx.arc(x + w * (0.2 + ((col + r) % 3) * 0.3), y + h * 0.5, ring * 9, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+    }
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 8;
+  return tex;
+}
+
+function makeMatteSlateTexture(baseHex = '#104637', fleckHex = '#d4af37') {
+  const S = 512;
+  const c = makeCanvas(S, S);
+  const ctx = c.getContext('2d');
+  const bc = new THREE.Color(baseHex);
+  const darker = '#' + bc.clone().multiplyScalar(0.76).getHexString();
+  const lighter = '#' + bc.clone().offsetHSL(0, -0.03, 0.05).getHexString();
+  const g = ctx.createLinearGradient(0, 0, S, S);
+  g.addColorStop(0, darker);
+  g.addColorStop(0.5, baseHex);
+  g.addColorStop(1, lighter);
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, S, S);
+
+  const seed = hashPromptSeed(baseHex + fleckHex);
+  // Subtle organic slate layering blotches (no lines!)
+  for (let i = 0; i < 48; i++) {
+    const h = (i * 113 + seed * 19) >>> 0;
+    const rx = (h * 29) % S;
+    const ry = ((h >> 4) * 43 + i * 19) % S;
+    const rad = 18 + (h % 45);
+    ctx.fillStyle = i % 2 === 0 ? 'rgba(255,255,255,0.035)' : 'rgba(0,0,0,0.07)';
+    ctx.beginPath();
+    ctx.ellipse(rx, ry, rad * 1.4, rad * 0.7, (h % 31) * 0.1, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  // Fine mineral grain & subtle metallic flecks
+  for (let i = 0; i < 240; i++) {
+    const h = (i * 89 + seed * 41) >>> 0;
+    const fx = (h * 37) % S;
+    const fy = ((h >> 3) * 71 + i * 29) % S;
+    ctx.fillStyle = i % 9 === 0 ? fleckHex : (i % 2 === 0 ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.10)');
+    ctx.globalAlpha = i % 9 === 0 ? 0.32 : 0.65;
+    ctx.fillRect(fx, fy, i % 9 === 0 ? 2.5 : 1.5, i % 9 === 0 ? 2.5 : 1.5);
+  }
+  ctx.globalAlpha = 1;
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 8;
+  return tex;
+}
+
+function makeHerringboneTexture(hexA = '#6d2134', hexB = '#541827', groutHex = '#3a101b') {
+  const S = 512;
+  const c = makeCanvas(S, S);
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = groutHex;
+  ctx.fillRect(0, 0, S, S);
+  const pw = 64;
+  const ph = 22;
+  ctx.save();
+  ctx.translate(S * 0.5, S * 0.5);
+  ctx.rotate(-Math.PI * 0.25);
+  for (let row = -16; row <= 16; row++) {
+    for (let col = -12; col <= 12; col++) {
+      const horiz = (row + col) % 2 === 0;
+      const x = col * pw;
+      const y = row * ph;
+      const base = new THREE.Color((row + col) % 3 === 0 ? hexB : hexA);
+      base.offsetHSL(0, 0, (Math.sin(row * 5.2 + col * 8.1) * 0.5) * 0.04);
+      ctx.fillStyle = '#' + base.getHexString();
+      if (horiz) {
+        ctx.fillRect(x + 1.5, y + 1.5, pw - 3, ph - 3);
+      } else {
+        ctx.fillRect(x + 1.5, y + 1.5, ph - 3, pw - 3);
+      }
+    }
+  }
+  ctx.restore();
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.anisotropy = 8;
+  return tex;
+}
+
+function makeHexTileBoardTexture(baseHex = '#3b1c4a', groutHex = '#cbb6de') {
+  const S = 512;
+  const c = makeCanvas(S, S);
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = groutHex;
+  ctx.fillRect(0, 0, S, S);
+  const r = 34;
+  const dx = r * 1.5;
+  const dy = r * Math.sqrt(3);
+  const bc = new THREE.Color(baseHex);
+  for (let row = -1; row < S / dy + 2; row++) {
+    for (let col = -1; col < S / dx + 2; col++) {
+      const cx = col * dx;
+      const cy = row * dy + (col % 2 === 0 ? 0 : dy * 0.5);
+      const tileCol = bc.clone().offsetHSL(0, 0, (Math.sin(row * 9.1 + col * 6.3) * 0.5) * 0.06);
+      ctx.fillStyle = '#' + tileCol.getHexString();
+      ctx.beginPath();
+      for (let k = 0; k < 6; k++) {
+        const a = (k * Math.PI) / 3;
+        const px = cx + Math.cos(a) * (r - 2.6);
+        const py = cy + Math.sin(a) * (r - 2.6);
+        if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.fill();
+    }
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 8;
+  return tex;
+}
+
+function makeConcreteCounterTexture(baseHex = '#2a3036', repeatX = 4, repeatY = 3) {
+  const S = 512;
+  const c = makeCanvas(S, S);
+  const ctx = c.getContext('2d');
+  const bc = new THREE.Color(baseHex);
+  ctx.fillStyle = baseHex;
+  ctx.fillRect(0, 0, S, S);
+  const seed = hashPromptSeed(baseHex);
+  for (let i = 0; i < 65; i++) {
+    const h = (i * 101 + seed * 13) >>> 0;
+    const x = (h * 31) % S;
+    const y = ((h >> 3) * 53 + i * 37) % S;
+    const rad = 24 + (h % 65);
+    const rg = ctx.createRadialGradient(x, y, 2, x, y, rad);
+    rg.addColorStop(0, i % 2 === 0 ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.08)');
+    rg.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = rg;
+    ctx.beginPath();
+    ctx.arc(x, y, rad, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  const lightDot = '#' + bc.clone().offsetHSL(0, -0.05, 0.14).getHexString();
+  const darkDot = '#' + bc.clone().multiplyScalar(0.68).getHexString();
+  for (let i = 0; i < 380; i++) {
+    const h = (i * 79 + seed * 29) >>> 0;
+    ctx.fillStyle = i % 2 === 0 ? lightDot : darkDot;
+    ctx.globalAlpha = 0.28;
+    ctx.fillRect((h * 19) % S, ((h >> 2) * 47 + i * 23) % S, 2, 2);
+  }
+  ctx.globalAlpha = 1;
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(repeatX, repeatY);
   tex.anisotropy = 8;
   return tex;
 }
@@ -561,13 +778,23 @@ export class EnvironmentManager {
     this.textures = {
       honeyWood: makeWoodTexture('#c89c67', '#7b4f26', true),
       rusticWood: makeWoodTexture('#4c2c17', '#211006', true),
+      darkWalnutEndgrain: makeEndGrainBlockTexture('#5a3620', '#381e10', '#70452b'),
+      honeyBamboo: makeBambooTexture('#caa05c'),
       darkTiles: makeSubwayTileTexture('#1b302a', '#0c1613', 14),
       lightTiles: makeSubwayTileTexture('#e8edf2', '#cfd7df', 8),
-      obsidian: makeMarbleTexture('#0d1017', '#1a1e29', 'rgba(240,196,90,0.72)', 'rgba(198,154,68,0.32)'),
-      emeraldMarble: makeMarbleTexture('#064e3b', '#042f2e', 'rgba(245,208,102,0.68)', 'rgba(52,211,153,0.28)'),
-      cobaltMarble: makeMarbleTexture('#172554', '#0f172a', 'rgba(186,230,253,0.62)', 'rgba(56,189,248,0.28)'),
-      crimsonSlate: makeMarbleTexture('#4c0519', '#2b0613', 'rgba(253,164,175,0.62)', 'rgba(244,114,182,0.24)'),
-      whiteMarble: makeMarbleTexture('#f4f5f7', '#e8ebef', 'rgba(120,130,145,0.42)', 'rgba(160,170,185,0.22)'),
+      emeraldSlate: makeMatteSlateTexture('#0c4a38', '#e5c158'),
+      crimsonSlate: makeMatteSlateTexture('#540c1f', '#fda4af'),
+      cobaltChecker: makeCheckerboardTexture('#e8eef5', '#1d3b8b', 8),
+      terracottaChecker: makeCheckerboardTexture('#f7eee7', '#b84b32', 8),
+      obsidianTerrazzo: makeCustomTerrazzoTexture('#181b22', '#e0a943', 17),
+      crimsonHerringbone: makeHerringboneTexture('#6d1d30', '#501322', '#330b15'),
+      amberHerringbone: makeHerringboneTexture('#c88b4b', '#a86f34', '#7a4b1f'),
+      tealEpoxy: makeEpoxyRiverTexture('#422514', '#14b8a6', 42),
+      amethystHex: makeHexTileBoardTexture('#3d1c59', '#d8b4fe'),
+      obsidian: makeMarbleTexture('#0d1017', '#1a1e29', 'rgba(240,196,90,0.65)', 'rgba(198,154,68,0.28)'),
+      emeraldMarble: makeMarbleTexture('#064e3b', '#042f2e', 'rgba(245,208,102,0.55)', 'rgba(52,211,153,0.22)'),
+      cobaltMarble: makeMarbleTexture('#172554', '#0f172a', 'rgba(186,230,253,0.52)', 'rgba(56,189,248,0.22)'),
+      whiteMarble: makeMarbleTexture('#f4f5f7', '#e8ebef', 'rgba(120,130,145,0.38)', 'rgba(160,170,185,0.18)'),
       steel: makeBrushedMetalTexture(),
       bananaLeaf: makeBananaLeafTexture(),
       ice: makeIceTexture(),
@@ -669,8 +896,9 @@ export class EnvironmentManager {
   }
 
   /**
-   * Ensures vibrant visual separation between the 3D hero object and the cutting board:
-   * NEVER allow a light/pastel/pale object to sit on a light/pale cutting board (or black-on-black).
+   * Ensures vibrant visual separation between the 3D hero object and the cutting board,
+   * rotating across genuinely distinct board materials, textures, and colors so consecutive
+   * videos NEVER repeat the same cutting board style!
    */
   enforceObjectContrast(objDef) {
     const stats = objDef?.surfaceColorStats;
@@ -686,22 +914,36 @@ export class EnvironmentManager {
     const lowSep = lumaDiff < 0.24 || colorDist < 0.32;
     if (!sameLight && !sameDark && !lowSep) return;
 
+    const seed = hashPromptSeed(String(objDef?.slug || objDef?.englishName || objDef?.id || 'hero'));
+
     if (objLuma >= 0.28) {
-      // Bright, cream, yellow, green, or white hero -> deep jewel-toned contrasting cutting board!
-      // Pick hue that opposes the hero's dominant channel so the object POPS vividly:
-      if (r >= g && r >= b) {
-        // Warm/yellow/orange/red/cream hero -> rich emerald or royal cobalt
-        this.applySurface(g > 0.50 ? 'cobalt-marble' : 'emerald-marble');
-      } else if (g > r && g >= b) {
-        // Green hero -> rich crimson slate or royal cobalt
-        this.applySurface('crimson-slate');
-      } else {
-        // Cool blue/purple/white hero -> deep obsidian-gold or warm dark walnut
-        this.applySurface('obsidian-marble');
-      }
+      // Bright/warm/light hero -> rotate across rich, contrasting dark materials (end-grain wood, matte slate, checker, terrazzo, herringbone, epoxy, hex)!
+      const darkOptions = [
+        { id: 'dark-walnut-endgrain', rgb: [0.35, 0.21, 0.13] },
+        { id: 'emerald-slate', rgb: [0.05, 0.29, 0.22] },
+        { id: 'cobalt-checker', rgb: [0.16, 0.26, 0.55] },
+        { id: 'obsidian-terrazzo', rgb: [0.10, 0.11, 0.14] },
+        { id: 'crimson-herringbone', rgb: [0.40, 0.11, 0.18] },
+        { id: 'teal-epoxy', rgb: [0.20, 0.32, 0.30] },
+        { id: 'amethyst-hex', rgb: [0.24, 0.11, 0.35] },
+      ];
+      // Filter to high hue/color contrast from the object, rotated deterministically by hero hash
+      const valid = darkOptions.filter((opt) => Math.hypot(r - opt.rgb[0], g - opt.rgb[1], b - opt.rgb[2]) >= 0.34);
+      const pool = valid.length > 0 ? valid : darkOptions;
+      this.applySurface(pool[seed % pool.length].id);
     } else {
-      // Very dark / charcoal / black hero -> crisp bright contrasting board!
-      this.applySurface('honey-wood');
+      // Dark/charcoal hero -> rotate across bright textured materials!
+      const brightOptions = [
+        { id: 'honey-wood', rgb: [0.78, 0.61, 0.40] },
+        { id: 'terracotta-checker', rgb: [0.80, 0.48, 0.38] },
+        { id: 'pink-terrazzo', rgb: [0.94, 0.89, 0.90] },
+        { id: 'honey-bamboo', rgb: [0.79, 0.63, 0.36] },
+        { id: 'amber-herringbone', rgb: [0.75, 0.52, 0.28] },
+        { id: 'white-marble', rgb: [0.93, 0.94, 0.96] },
+      ];
+      const valid = brightOptions.filter((opt) => Math.hypot(r - opt.rgb[0], g - opt.rgb[1], b - opt.rgb[2]) >= 0.36);
+      const pool = valid.length > 0 ? valid : brightOptions;
+      this.applySurface(pool[seed % pool.length].id);
     }
   }
 
@@ -802,7 +1044,42 @@ export class EnvironmentManager {
         this.leafMesh.visible = true;
         this._setBoardMetrics('#2d5a27');
         this.surfaceAudio = 'leaf';
-      } else if (norm.includes('marmor') || norm.includes('pedra') || norm.includes('marble') || norm.includes('stone') || norm.includes('slate') || norm.includes('granit') || norm.includes('lava') || norm.includes('volcan') || norm.includes('quartz') || norm.includes('jade') || norm.includes('onyx')) {
+      } else if (norm.includes('herringbone') || norm.includes('chevron') || norm.includes('parquet')) {
+        const cB = '#' + new THREE.Color(colHex).multiplyScalar(0.76).getHexString();
+        const grout = '#' + new THREE.Color(colHex).multiplyScalar(0.45).getHexString();
+        this.boardMat.map = makeHerringboneTexture(colHex, cB, grout);
+        this.boardMat.color.set('#ffffff');
+        this.boardMat.roughness = 0.42;
+        this.boardMat.metalness = 0.04;
+        this._setBoardMetrics(colHex);
+        this.surfaceAudio = 'wood';
+      } else if (norm.includes('end-grain') || norm.includes('endgrain') || norm.includes('butcher')) {
+        const cA = new THREE.Color(colHex);
+        const cB = '#' + cA.clone().multiplyScalar(0.64).getHexString();
+        const cC = '#' + cA.clone().offsetHSL(0.02, 0.04, 0.08).getHexString();
+        this.boardMat.map = makeEndGrainBlockTexture(colHex, cB, cC);
+        this.boardMat.color.set('#ffffff');
+        this.boardMat.roughness = 0.46;
+        this.boardMat.metalness = 0.04;
+        this._setBoardMetrics(colHex);
+        this.surfaceAudio = 'wood';
+      } else if (norm.includes('hex') || norm.includes('honeycomb') || norm.includes('mosaic')) {
+        const grout = norm.includes('dark') || norm.includes('pret') || norm.includes('navy') ? '#94a3b8' : '#e5e7eb';
+        this.boardMat.map = makeHexTileBoardTexture(colHex, grout);
+        this.boardMat.color.set('#ffffff');
+        this.boardMat.roughness = 0.24;
+        this.boardMat.metalness = 0.08;
+        this._setBoardMetrics(colHex);
+        this.surfaceAudio = 'stone';
+      } else if (norm.includes('slate') || norm.includes('ardosia') || norm.includes('concrete') || norm.includes('travertine') || norm.includes('terracotta')) {
+        const fleck = norm.includes('ouro') || norm.includes('gold') ? '#e5c158' : '#e2e8f0';
+        this.boardMat.map = makeMatteSlateTexture(colHex, fleck);
+        this.boardMat.color.set('#ffffff');
+        this.boardMat.roughness = 0.50;
+        this.boardMat.metalness = 0.06;
+        this._setBoardMetrics(colHex);
+        this.surfaceAudio = 'stone';
+      } else if (norm.includes('marmor') || norm.includes('pedra') || norm.includes('marble') || norm.includes('stone') || norm.includes('granit') || norm.includes('lava') || norm.includes('volcan') || norm.includes('quartz') || norm.includes('jade') || norm.includes('onyx')) {
         const isDark = norm.includes('pret') || norm.includes('black') || norm.includes('escuro') || norm.includes('dark') || norm.includes('obsidian') || norm.includes('lava') || norm.includes('volcan') || norm.includes('slate') || norm.includes('rox') || norm.includes('purple') || norm.includes('navy') || norm.includes('emerald') || norm.includes('esmerald');
         const vein = norm.includes('ouro') || norm.includes('dourad') || norm.includes('gold')
           ? 'rgba(235,192,92,0.72)'
@@ -858,6 +1135,22 @@ export class EnvironmentManager {
       this.rimMat.color.set('#2c1709');
       this._setBoardMetrics('#4c2c17');
       this.surfaceAudio = 'wood';
+    } else if (surfaceId === 'dark-walnut-endgrain') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.darkWalnutEndgrain;
+      this.boardMat.roughness = 0.46;
+      this.boardMat.metalness = 0.04;
+      this.rimMat.color.set('#2a150b');
+      this._setBoardMetrics('#4d2b18');
+      this.surfaceAudio = 'wood';
+    } else if (surfaceId === 'honey-bamboo') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.honeyBamboo;
+      this.boardMat.roughness = 0.44;
+      this.boardMat.metalness = 0.04;
+      this.rimMat.color.set('#7c5a2b');
+      this._setBoardMetrics('#caa05c');
+      this.surfaceAudio = 'wood';
     } else if (surfaceId === 'tempered-glass') {
       this.boardMat.color.set('#134e4a');
       this.boardMat.roughness = 0.10;
@@ -876,37 +1169,101 @@ export class EnvironmentManager {
       this.leafMesh.visible = true;
       this._setBoardMetrics('#2d5a27');
       this.surfaceAudio = 'leaf';
+    } else if (surfaceId === 'emerald-slate') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.emeraldSlate;
+      this.boardMat.roughness = 0.48;
+      this.boardMat.metalness = 0.08;
+      this.rimMat.color.set('#d4a334');
+      this._setBoardMetrics('#0c4a38');
+      this.surfaceAudio = 'stone';
+    } else if (surfaceId === 'cobalt-checker') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.cobaltChecker;
+      this.boardMat.roughness = 0.22;
+      this.boardMat.metalness = 0.06;
+      this.rimMat.color.set('#1e3a8a');
+      this._setBoardMetrics('#2a4b9e');
+      this.surfaceAudio = 'stone';
+    } else if (surfaceId === 'terracotta-checker') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.terracottaChecker;
+      this.boardMat.roughness = 0.26;
+      this.boardMat.metalness = 0.04;
+      this.rimMat.color.set('#9a3b26');
+      this._setBoardMetrics('#c46850');
+      this.surfaceAudio = 'stone';
+    } else if (surfaceId === 'obsidian-terrazzo') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.obsidianTerrazzo;
+      this.boardMat.roughness = 0.30;
+      this.boardMat.metalness = 0.12;
+      this.rimMat.color.set('#c99a3c');
+      this._setBoardMetrics('#181b22');
+      this.surfaceAudio = 'stone';
+    } else if (surfaceId === 'crimson-herringbone') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.crimsonHerringbone;
+      this.boardMat.roughness = 0.42;
+      this.boardMat.metalness = 0.04;
+      this.rimMat.color.set('#440f1d');
+      this._setBoardMetrics('#63192b');
+      this.surfaceAudio = 'wood';
+    } else if (surfaceId === 'amber-herringbone') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.amberHerringbone;
+      this.boardMat.roughness = 0.44;
+      this.boardMat.metalness = 0.04;
+      this.rimMat.color.set('#7a4b1f');
+      this._setBoardMetrics('#b97e3f');
+      this.surfaceAudio = 'wood';
+    } else if (surfaceId === 'teal-epoxy') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.tealEpoxy;
+      this.boardMat.roughness = 0.24;
+      this.boardMat.metalness = 0.10;
+      this.rimMat.color.set('#2c170b');
+      this._setBoardMetrics('#2d5a53');
+      this.surfaceAudio = 'wood';
+    } else if (surfaceId === 'amethyst-hex') {
+      this.boardMat.color.set('#ffffff');
+      this.boardMat.map = this.textures.amethystHex;
+      this.boardMat.roughness = 0.24;
+      this.boardMat.metalness = 0.08;
+      this.rimMat.color.set('#5b21b6');
+      this._setBoardMetrics('#3d1c59');
+      this.surfaceAudio = 'stone';
     } else if (surfaceId === 'obsidian-marble') {
       this.boardMat.color.set('#ffffff');
       this.boardMat.map = this.textures.obsidian;
-      this.boardMat.roughness = 0.16;
-      this.boardMat.metalness = 0.26;
+      this.boardMat.roughness = 0.18;
+      this.boardMat.metalness = 0.24;
       this.rimMat.color.set('#c99a3c');
       this._setBoardMetrics('#12151e');
       this.surfaceAudio = 'stone';
     } else if (surfaceId === 'emerald-marble') {
       this.boardMat.color.set('#ffffff');
       this.boardMat.map = this.textures.emeraldMarble;
-      this.boardMat.roughness = 0.16;
-      this.boardMat.metalness = 0.22;
+      this.boardMat.roughness = 0.20;
+      this.boardMat.metalness = 0.18;
       this.rimMat.color.set('#d4a334');
       this._setBoardMetrics('#064e3b');
       this.surfaceAudio = 'stone';
     } else if (surfaceId === 'cobalt-marble') {
       this.boardMat.color.set('#ffffff');
       this.boardMat.map = this.textures.cobaltMarble;
-      this.boardMat.roughness = 0.16;
-      this.boardMat.metalness = 0.24;
+      this.boardMat.roughness = 0.20;
+      this.boardMat.metalness = 0.20;
       this.rimMat.color.set('#38bdf8');
       this._setBoardMetrics('#172554');
       this.surfaceAudio = 'stone';
     } else if (surfaceId === 'crimson-slate') {
       this.boardMat.color.set('#ffffff');
       this.boardMat.map = this.textures.crimsonSlate;
-      this.boardMat.roughness = 0.18;
-      this.boardMat.metalness = 0.20;
+      this.boardMat.roughness = 0.44;
+      this.boardMat.metalness = 0.10;
       this.rimMat.color.set('#fb7185');
-      this._setBoardMetrics('#4c0519');
+      this._setBoardMetrics('#540c1f');
       this.surfaceAudio = 'stone';
     } else if (surfaceId === 'white-marble') {
       this.boardMat.color.set('#ffffff');
@@ -998,9 +1355,23 @@ export class EnvironmentManager {
       const cHsl = { h: 0, s: 0, l: 0 };
       counterCol.getHSL(cHsl);
       if (!isLight && cHsl.l < 0.13) counterCol.setHSL(cHsl.h, Math.min(cHsl.s, 0.30), 0.13);
-      this.counterMat.color.copy(counterCol);
-      this.counterMat.roughness = 0.46;
-      this.counterMat.metalness = 0.14;
+      const counterHex = '#' + counterCol.getHexString();
+      this.counterMat.color.set('#ffffff');
+      if (norm.includes('wood') || norm.includes('madeir') || norm.includes('sauna') || norm.includes('japandi')) {
+        const grainHex = '#' + counterCol.clone().multiplyScalar(0.55).getHexString();
+        const woodTex = makeWoodTexture(counterHex, grainHex, true);
+        woodTex.repeat.set(3, 2);
+        this.counterMat.map = woodTex;
+      } else if (norm.includes('steel') || norm.includes('metal') || norm.includes('industrial') || norm.includes('copper')) {
+        this.counterMat.color.copy(counterCol);
+        const steelTex = makeBrushedMetalTexture();
+        steelTex.repeat.set(3, 2);
+        this.counterMat.map = steelTex;
+      } else {
+        this.counterMat.map = makeConcreteCounterTexture(counterHex, 4, 3);
+      }
+      this.counterMat.roughness = 0.44;
+      this.counterMat.metalness = 0.12;
 
       const wallCol = baseCol.clone().multiplyScalar(isLight ? 0.98 : 0.74);
       const wHsl = { h: 0, s: 0, l: 0 };
@@ -1019,7 +1390,7 @@ export class EnvironmentManager {
         this.wallMat.color.copy(wallCol);
         this.wallMat.map = this.textures.steel;
       } else {
-        this.wallMat.color.copy(wallCol);
+        this.wallMat.map = makeConcreteCounterTexture(wallHex, 3, 2);
       }
       this.wallMat.roughness = 0.34;
       this.wallMat.metalness = 0.08;
@@ -1055,9 +1426,10 @@ export class EnvironmentManager {
     if (id === 'classic-viral') {
       this.scene.background = new THREE.Color('#182b26');
       this.scene.environmentIntensity = 0.66;
-      this.counterMat.color.set('#222a2d');
+      this.counterMat.color.set('#ffffff');
+      this.counterMat.map = makeConcreteCounterTexture('#222a2d', 4, 3);
       this.counterMat.roughness = 0.50;
-      this.counterMat.metalness = 0.12;
+      this.counterMat.metalness = 0.10;
       this.wallMat.color.set('#ffffff');
       this.wallMat.map = this.textures.darkTiles;
       this.wallMat.roughness = 0.24;
@@ -1069,7 +1441,8 @@ export class EnvironmentManager {
     } else if (id === 'glass-lab') {
       this.scene.background = new THREE.Color('#e4ebf2');
       this.scene.environmentIntensity = 0.78;
-      this.counterMat.color.set('#f2f5f9');
+      this.counterMat.color.set('#ffffff');
+      this.counterMat.map = makeConcreteCounterTexture('#edf2f7', 4, 3);
       this.counterMat.roughness = 0.34;
       this.counterMat.metalness = 0.04;
       this.wallMat.color.set('#f8fafc');
@@ -1083,12 +1456,13 @@ export class EnvironmentManager {
     } else if (id === 'tropical-leaf') {
       this.scene.background = new THREE.Color('#342416');
       this.scene.environmentIntensity = 0.68;
-      this.counterMat.color.set('#4a311e');
+      this.counterMat.color.set('#b88964');
       this.counterMat.map = this.textures.rusticWood;
-      this.counterMat.roughness = 0.72;
+      this.counterMat.roughness = 0.68;
       this.counterMat.metalness = 0.02;
-      this.wallMat.color.set('#413122');
-      this.wallMat.roughness = 0.80;
+      this.wallMat.color.set('#ffffff');
+      this.wallMat.map = makeFlutedWallTexture('#4a3624');
+      this.wallMat.roughness = 0.62;
       this.wallMat.metalness = 0.02;
       hemi.color.set('#fff0d1'); hemi.groundColor.set('#553b22'); hemi.intensity = 1.25;
       key.color.set('#ffd99e'); key.intensity = 3.45;
@@ -1097,12 +1471,14 @@ export class EnvironmentManager {
     } else if (id === 'luxury-obsidian') {
       this.scene.background = new THREE.Color('#14161e');
       this.scene.environmentIntensity = 0.68;
-      this.counterMat.color.set('#1c1f29');
-      this.counterMat.roughness = 0.38;
-      this.counterMat.metalness = 0.22;
-      this.wallMat.color.set('#222531');
-      this.wallMat.roughness = 0.68;
-      this.wallMat.metalness = 0.12;
+      this.counterMat.color.set('#ffffff');
+      this.counterMat.map = makeCustomTerrazzoTexture('#1a1d26', '#d4a334', 77);
+      this.counterMat.roughness = 0.34;
+      this.counterMat.metalness = 0.16;
+      this.wallMat.color.set('#ffffff');
+      this.wallMat.map = makeHexMosaicWallTexture('#262b38');
+      this.wallMat.roughness = 0.48;
+      this.wallMat.metalness = 0.14;
       hemi.color.set('#eef2ff'); hemi.groundColor.set('#4a3d2a'); hemi.intensity = 1.12;
       key.color.set('#fff5e0'); key.intensity = 3.55;
       fill.color.set('#b8c7eb'); fill.intensity = 1.22;
@@ -1110,13 +1486,16 @@ export class EnvironmentManager {
     } else if (id === 'pro-kitchen') {
       this.scene.background = new THREE.Color('#1f2630');
       this.scene.environmentIntensity = 0.72;
-      this.counterMat.color.set('#323b47');
-      this.counterMat.roughness = 0.36;
-      this.counterMat.metalness = 0.56;
-      this.wallMat.color.set('#36414f');
-      this.wallMat.map = this.textures.steel;
-      this.wallMat.roughness = 0.42;
-      this.wallMat.metalness = 0.48;
+      this.counterMat.color.set('#6d7a8a');
+      const steelCounter = makeBrushedMetalTexture();
+      steelCounter.repeat.set(3, 2);
+      this.counterMat.map = steelCounter;
+      this.counterMat.roughness = 0.34;
+      this.counterMat.metalness = 0.62;
+      this.wallMat.color.set('#ffffff');
+      this.wallMat.map = makeSubwayTileTexture('#404c5c', '#252c36', 12);
+      this.wallMat.roughness = 0.32;
+      this.wallMat.metalness = 0.18;
       hemi.color.set('#f0f7ff'); hemi.groundColor.set('#3d4957'); hemi.intensity = 1.24;
       key.color.set('#ffffff'); key.intensity = 3.25;
       fill.color.set('#bedcf7'); fill.intensity = 1.28;
@@ -1124,12 +1503,14 @@ export class EnvironmentManager {
     } else if (id === 'frozen-block') {
       this.scene.background = new THREE.Color('#16324a');
       this.scene.environmentIntensity = 0.74;
-      this.counterMat.color.set('#1e405e');
-      this.counterMat.roughness = 0.25;
-      this.counterMat.metalness = 0.16;
-      this.wallMat.color.set('#21486b');
-      this.wallMat.roughness = 0.38;
-      this.wallMat.metalness = 0.10;
+      this.counterMat.color.set('#a8dcf5');
+      this.counterMat.map = this.textures.ice;
+      this.counterMat.roughness = 0.22;
+      this.counterMat.metalness = 0.14;
+      this.wallMat.color.set('#ffffff');
+      this.wallMat.map = makeHexMosaicWallTexture('#1d4b6e');
+      this.wallMat.roughness = 0.34;
+      this.wallMat.metalness = 0.12;
       hemi.color.set('#d9f3ff'); hemi.groundColor.set('#285275'); hemi.intensity = 1.30;
       key.color.set('#eefaff'); key.intensity = 3.20;
       fill.color.set('#99d6ff'); fill.intensity = 1.35;
@@ -1137,12 +1518,17 @@ export class EnvironmentManager {
     } else if (id === 'cyberpunk-neon') {
       this.scene.background = new THREE.Color('#130f26');
       this.scene.environmentIntensity = 0.65;
-      this.counterMat.color.set('#1e1738');
-      this.counterMat.roughness = 0.28;
-      this.counterMat.metalness = 0.38;
-      this.wallMat.color.set('#261d45');
-      this.wallMat.roughness = 0.44;
-      this.wallMat.metalness = 0.22;
+      this.counterMat.color.set('#ffffff');
+      const cyberCounter = makeNeonGridTexture('rgba(168,85,247,0.30)', 'rgba(56,189,248,0.62)');
+      cyberCounter.wrapS = cyberCounter.wrapT = THREE.RepeatWrapping;
+      cyberCounter.repeat.set(3, 2);
+      this.counterMat.map = cyberCounter;
+      this.counterMat.roughness = 0.26;
+      this.counterMat.metalness = 0.34;
+      this.wallMat.color.set('#ffffff');
+      this.wallMat.map = makeFlutedWallTexture('#2b2050');
+      this.wallMat.roughness = 0.40;
+      this.wallMat.metalness = 0.20;
       hemi.color.set('#d5f9ff'); hemi.groundColor.set('#58218a'); hemi.intensity = 1.15;
       key.color.set('#faf8ff'); key.intensity = 3.15;
       fill.color.set('#7dd3fc'); fill.intensity = 1.65;
@@ -1150,12 +1536,16 @@ export class EnvironmentManager {
     } else if (id === 'sunset-terracotta') {
       this.scene.background = new THREE.Color('#4f2b21');
       this.scene.environmentIntensity = 0.72;
-      this.counterMat.color.set('#754032');
-      this.counterMat.roughness = 0.54;
+      this.counterMat.color.set('#ffffff');
+      this.counterMat.map = makeConcreteCounterTexture('#7c4536', 4, 3);
+      this.counterMat.roughness = 0.50;
       this.counterMat.metalness = 0.04;
-      this.wallMat.color.set('#914e3b');
-      this.wallMat.roughness = 0.68;
-      this.wallMat.metalness = 0.02;
+      this.wallMat.color.set('#ffffff');
+      const wallHerring = makeHerringboneTexture('#914e3b', '#7b3e2e', '#622e21');
+      wallHerring.repeat.set(3, 2);
+      this.wallMat.map = wallHerring;
+      this.wallMat.roughness = 0.56;
+      this.wallMat.metalness = 0.04;
       hemi.color.set('#fff3e0'); hemi.groundColor.set('#6b331c'); hemi.intensity = 1.28;
       key.color.set('#ffdda6'); key.intensity = 3.35;
       fill.color.set('#fecdd3'); fill.intensity = 1.18;

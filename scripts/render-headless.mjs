@@ -372,7 +372,7 @@ export async function renderHeadlessVideo({
       handle: HANDLE,
       cutterId: cutterPrompt ? 'custom' : cutterId,
       cutterPrompt: cutterPrompt || '',
-      surfaceId: surfacePrompt ? 'custom' : (surfaceId || 'default'),
+      surfaceId: summary.surfaceId || (surfacePrompt ? 'custom' : (surfaceId || 'default')),
       surfacePrompt: surfacePrompt || '',
       envId: envPrompt ? 'custom' : summary.envId,
       envPrompt: envPrompt || '',
@@ -464,9 +464,9 @@ export async function capturePreFlightFrames({
       }
     );
 
-    // Frame 1..4: test all 4 cardinal horizontal angles (0, 90, 180, 270 deg) so Vision QA picks the TRUE FRONT!
+    // Frame 1..4: test all 4 camera-aimed 3/4 angles so the true face looks squarely toward the viewer!
     const angleJpegs = [];
-    const yawAngles = [0, Math.PI * 0.5, Math.PI, Math.PI * 1.5];
+    const yawAngles = [0.50, 0.50 + Math.PI * 0.5, 0.50 + Math.PI, 0.50 + Math.PI * 1.5];
     for (let ai = 0; ai < yawAngles.length; ai++) {
       if (ai > 0) {
         await page.evaluate(
