@@ -8428,6 +8428,75 @@
           "url": "https://www.youtube.com/shorts/AlhB-9wgLk4"
         }
       }
+    },
+    {
+      "id": "slice-1796639565214",
+      "createdAt": "2026-12-07T10:32:45.214Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:kayak-8d-cgfdvevn",
+      "interiorStyle": "matcha-cream",
+      "solidRatio": 0.1467,
+      "slug": "3d-poly-kayak-8d-cgfdvevn",
+      "name": "Kayak",
+      "englishName": "Kayak",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Kayak [hf:poly:kayak-8d-cgfdvevn | interior=matcha-cream] | blade=Emerald green plasma lightsaber | board=Maple wood and amethyst purple epoxy resin river board | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 3787740,
+      "durationSec": 14.317,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-kayak-8d-cgfdvevn-emerald-botanical-ceramic-fluted-2026-12-07T10-12-52.mp4",
+      "caption": "10 → 1,000 cuts on a Kayak = 3.8M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-07T10:34:27.196Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871676611684267",
+        "mediaId": "18110576753641739",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871676611684267",
+        "cdnUrl": null,
+        "firstCommentId": "18652341616041996",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18098668976168695",
+          "creationId": "17871676725684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1825260301874685",
+          "postId": "122111586993557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1825260301874685/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1921026002595192",
+          "postId": "1830632038058721"
+        },
+        "caption": "10 → 1,000 cuts on a Kayak = 3.8M micro-cubes 🤯🔊\n\nSend this to someone who needs 13 seconds of instant stress relief 😌↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "9Tz96EzP_78",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/9Tz96EzP_78"
+        }
+      }
     }
   ]
 }
