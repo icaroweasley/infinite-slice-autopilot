@@ -128,32 +128,83 @@ function cleanTitle(raw) {
 
 export function inferInteriorForConcept(text) {
   const txt = String(text || '').toLowerCase();
-  if (/clock|watch|compass|timer|projector|chronograph|metronome/.test(txt)) return { interiorStyle: 'clockwork', soundProfile: 'metal' };
-  if (/space|apollo|nasa|rover|shuttle|rocket|astronaut|ufo|alien|planet|satellite|star|cosmic|moon/.test(txt)) return { interiorStyle: 'galaxy-nebula', soundProfile: 'tech' };
-  if (/dragon|volcano|lava|fire|flame|lighter|meteor|asteroid|demon|magma/.test(txt)) return { interiorStyle: 'magma-core', soundProfile: 'crystal' };
-  if (/camera|radio|tv|television|phone|electronic|computer|laptop|cassette|speaker|console|game|gamepad|meter|drill|headset|headphone|toaster|microwave|robot|android|arcade|claw|blender|keyboard|mouse/.test(txt)) {
+  // 1. Real Eggs (white albumen + golden yolk strictly in center!)
+  if (/\begg\b|eggshell|easter.?egg/.test(txt)) return { interiorStyle: 'egg-yolk', soundProfile: 'shell' };
+
+  // 2. Mechanical / Robotics / Electronics (robots, gadgets, clocks, vehicles)
+  if (/clock|watch|compass|timer|projector|chronograph|metronome/.test(txt)) {
+    return { interiorStyle: 'clockwork', soundProfile: 'metal' };
+  }
+  if (/space|apollo|nasa|rover|shuttle|rocket|astronaut|ufo|planet|satellite|cosmic|moon/.test(txt)) {
+    return { interiorStyle: 'mech-steel', soundProfile: 'metal' };
+  }
+  if (/camera|radio|tv|television|phone|electronic|computer|laptop|cassette|speaker|console|gamepad|meter|drill|headset|headphone|toaster|microwave|robot|droid|robocat|android|arcade|claw|blender|keyboard|mouse/.test(txt)) {
     return { interiorStyle: 'tech-pcb', soundProfile: 'tech' };
   }
-  if (/gold|brass|chest|crown|goblet|trophy|coin|lamp|lantern|king|royal|pharaoh|treasure|register|lion|horse/.test(txt)) {
+
+  // 3. Specific Real Foods (sausage/bun, burger, salmon, fruits, vegetables)
+  if (/hot.?dog|sausage|frankfurter|bratwurst/.test(txt)) return { interiorStyle: 'hotdog-sausage', soundProfile: 'culinary' };
+  if (/burger|hamburger|cheeseburger|sandwich/.test(txt)) return { interiorStyle: 'burger-layers', soundProfile: 'culinary' };
+  if (/watermelon/.test(txt)) return { interiorStyle: 'watermelon', soundProfile: 'juicy' };
+  if (/apple|peach|plum|pear|quince/.test(txt)) return { interiorStyle: 'apple-flesh', soundProfile: 'juicy' };
+  if (/avocado/.test(txt)) return { interiorStyle: 'avocado-pit', soundProfile: 'culinary' };
+  if (/tomato|strawberry|cherry|raspberry|berry|pepper/.test(txt)) return { interiorStyle: 'tomato-berry', soundProfile: 'juicy' };
+  if (/salmon|tuna|trout|sushi|sashimi/.test(txt)) return { interiorStyle: 'salmon-fillet', soundProfile: 'culinary' };
+  if (/lemon/.test(txt)) return { interiorStyle: 'citrus-lemon', soundProfile: 'juicy' };
+  if (/lime/.test(txt)) return { interiorStyle: 'citrus-lime', soundProfile: 'juicy' };
+  if (/banana/.test(txt)) return { interiorStyle: 'banana', soundProfile: 'culinary' };
+  if (/onion/.test(txt)) return { interiorStyle: 'onion-rings', soundProfile: 'juicy' };
+  if (/lychee/.test(txt)) return { interiorStyle: 'lychee-core', soundProfile: 'juicy' };
+  if (/carrot|pumpkin|sweet.?potato|squash|yam/.test(txt)) return { interiorStyle: 'sweet-potato', soundProfile: 'juicy' };
+  if (/ginger|potato/.test(txt)) return { interiorStyle: 'ginger-root', soundProfile: 'juicy' };
+
+  // 4. Actual Desserts & Pastries (ONLY sweets get cake/pastry interiors!)
+  if (/croissant|bagel|bread|pretzel|waffle|muffin|pastry|pie|bun/.test(txt)) {
+    return { interiorStyle: 'croissant-pastry', soundProfile: 'culinary' };
+  }
+  if (/chocolate|coffee|cookie|brownie|ice.?cream|cupcake/.test(txt)) {
+    return { interiorStyle: 'cake-chocolate', soundProfile: 'culinary' };
+  }
+  if (/cake|donut|doughnut|tiramisu|dessert|frosting/.test(txt)) {
+    return { interiorStyle: 'cake-rainbow', soundProfile: 'culinary' };
+  }
+  if (/matcha|green.?tea/.test(txt)) {
+    return { interiorStyle: 'matcha-cream', soundProfile: 'culinary' };
+  }
+
+  // 5. Animals, Fish, Dinosaurs, Toys, Characters -> Real Anatomical Cross-Section (flesh + ivory bones!)
+  if (/fox|cat|dog|wolf|bear|lion|tiger|elephant|horse|cow|pig|duck|chicken|penguin|frog|turtle|shark|whale|fish|dolphin|octopus|crab|dino|triceratops|dragon|rabbit|bunny|owl|bird|monkey|spider|deer|koala|panda|toucan|animal|creature|alien|mario|luigi|yoshi|sonic|goku|shrek|pikachu|spongebob|plush|toy|figure|figurine|gnome|skeleton|skull/.test(txt)) {
+    return { interiorStyle: 'anatomy-bones', soundProfile: 'bone' };
+  }
+
+  // 6. Timber, Guitars, Musical Instruments & Woodwork -> Real Wood Grain
+  if (/guitar|violin|cello|ukulele|piano|drum|wood|chair|table|stool|crate|barrel|bench|boat|canoe|bat|axe|hammer|cello|violin/.test(txt)) {
+    return { interiorStyle: 'wood-grain', soundProfile: 'wood' };
+  }
+
+  // 7. Ceramic, Porcelain, Cups, Teapots, Bowls -> Porcelain wall + Tea/Liquid or Ceramic core
+  if (/cup|mug|tea|teapot|vase|pot|bowl|plate|pitcher|jug|ceramic|porcelain|bottle|jar/.test(txt)) {
+    return { interiorStyle: 'ceramic-liquid', soundProfile: 'ceramic' };
+  }
+
+  // 8. Precious Treasure, Gold & Jewelry
+  if (/gold|brass|chest|crown|goblet|trophy|coin|lamp|lantern|king|royal|pharaoh|treasure|register/.test(txt)) {
     return { interiorStyle: 'treasure-gold', soundProfile: 'metal' };
   }
-  if (/lemon/.test(txt)) return { interiorStyle: 'citrus-lemon', soundProfile: 'culinary' };
-  if (/lime/.test(txt)) return { interiorStyle: 'citrus-lime', soundProfile: 'culinary' };
-  if (/banana/.test(txt)) return { interiorStyle: 'banana', soundProfile: 'culinary' };
-  if (/pear/.test(txt)) return { interiorStyle: 'pear-flesh', soundProfile: 'culinary' };
-  if (/onion/.test(txt)) return { interiorStyle: 'onion-rings', soundProfile: 'culinary' };
-  if (/lychee/.test(txt)) return { interiorStyle: 'lychee-core', soundProfile: 'culinary' };
-  if (/croissant|bagel|bread|pretzel|waffle|muffin|pastry|pie|bun/.test(txt)) return { interiorStyle: 'croissant-pastry', soundProfile: 'culinary' };
-  if (/matcha|cactus|frog|turtle|yoshi|alien|dinosaur|tea|jade|bamboo/.test(txt)) return { interiorStyle: 'matcha-cream', soundProfile: 'culinary' };
-  if (/chocolate|coffee|espresso|mug|cup|cookie|brownie|ice cream|cupcake/.test(txt)) return { interiorStyle: 'cake-chocolate', soundProfile: 'culinary' };
-  if (/baseball|softball/.test(txt)) return { interiorStyle: 'baseball-core', soundProfile: 'culinary' };
-  if (/glass|crystal|vase|bottle|bulb|shell|statue|bust|marble|skull|gem|diamond|fossil|amber|shark|whale|fish|dolphin|octopus|crab|jellyfish|helmet|mask/.test(txt)) {
-    return { interiorStyle: 'amethyst-crystal', soundProfile: 'crystal' };
+
+  // 9. Vehicles, Heavy Metals, Armor & Tools -> Machined Steel + Copper Core
+  if (/car|truck|bus|train|plane|helicopter|bike|motorcycle|engine|anvil|sword|shield|helmet|armor|wrench|tool|cannon|bell|key|golf|baseball|softball/.test(txt)) {
+    if (/baseball|softball/.test(txt)) return { interiorStyle: 'baseball-core', soundProfile: 'wood' };
+    return { interiorStyle: 'mech-steel', soundProfile: 'metal' };
   }
-  // Rotate between joyful viral "IS IT CAKE?!" rainbow sponge & royal Damascus marble
-  const hash = txt.split('').reduce((a, c) => a + c.charCodeAt(0), 0);
-  const styles = ['cake-rainbow', 'marble-damascus', 'amethyst-crystal', 'matcha-cream'];
-  return { interiorStyle: styles[hash % styles.length], soundProfile: 'culinary' };
+
+  // 10. Crystals, Gems, Volcanic Stones
+  if (/crystal|gem|diamond|amethyst|obsidian|volcano|lava|magma/.test(txt)) {
+    return { interiorStyle: /lava|magma|volcano/.test(txt) ? 'magma-core' : 'amethyst-crystal', soundProfile: 'crystal' };
+  }
+
+  // Natural Mineral / Stone default (realistic solid stone strata, NEVER random cake!)
+  return { interiorStyle: 'stone-mineral', soundProfile: 'stone' };
 }
 
 function pickHfGlbPath(record) {

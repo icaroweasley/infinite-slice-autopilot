@@ -30,7 +30,13 @@ export class AsmrAudioEngine {
       this.compressor.attack.value = 0.002;
       this.compressor.release.value = 0.06;
 
-      this.masterGain.connect(this.compressor);
+      this.warmthFilter = this.ctx.createBiquadFilter();
+      this.warmthFilter.type = 'lowpass';
+      this.warmthFilter.frequency.value = 4600;
+      this.warmthFilter.Q.value = 0.65;
+
+      this.masterGain.connect(this.warmthFilter);
+      this.warmthFilter.connect(this.compressor);
       this.compressor.connect(this.ctx.destination);
 
       this.recordDest = this.ctx.createMediaStreamDestination();
@@ -68,16 +74,24 @@ export class AsmrAudioEngine {
     if (now - this.lastCutTime < minInterval) return;
     this.lastCutTime = now;
 
-    const jitter = (0.94 + Math.random() * 0.12) * (speedFactor > 16 ? 1.14 : speedFactor > 7 ? 1.06 : 1.0);
-    const gainScale = speedFactor > 18 ? 0.38 : speedFactor > 8 ? 0.50 : speedFactor > 3 ? 0.70 : 0.96;
+    const jitter = (0.96 + Math.random() * 0.08) * (speedFactor > 14 ? 1.03 : speedFactor > 6 ? 1.02 : 1.0);
+    const gainScale = speedFactor > 18 ? 0.34 : speedFactor > 8 ? 0.46 : speedFactor > 3 ? 0.68 : 0.94;
+    const speedSoft = speedFactor > 14 ? 0.30 : speedFactor > 6 ? 0.56 : 1.0;
 
-    // 1. Crisp fibrous blade-through-object slice (dual bandpasses: juicy body + crisp skin shear)
-    const sliceDur = speedFactor > 10 ? 0.022 : (axis === 'y' ? 0.075 : 0.048);
+    // 1. Material-true blade-through-object slice (warmed, never shrill)
+    const sliceDur = speedFactor > 10 ? 0.022 : (axis === 'y' ? 0.080 : 0.050);
     const midSrc = this.ctx.createBufferSource();
     midSrc.buffer = this.noiseBuffer;
     const midFilter = this.ctx.createBiquadFilter();
     midFilter.type = 'bandpass';
-    const midFreq = soundProfile === 'crystal' ? 2600 : soundProfile === 'metal' ? 2900 : soundProfile === 'tech' ? 2100 : (axis === 'y' ? 1650 : 1350);
+    const midFreq =
+      soundProfile === 'juicy' ? (axis === 'y' ? 1280 : 980) :
+      soundProfile === 'wood' ? (axis === 'y' ? 760 : 620) :
+      soundProfile === 'bone' ? 780 :
+      soundProfile === 'shell' || soundProfile === 'ceramic' ? 1380 :
+      soundProfile === 'crystal' || soundProfile === 'stone' ? 1450 :
+      soundProfile === 'metal' || soundProfile === 'tech' ? 1280 :
+      (axis === 'y' ? 1120 : 880);
     midFilter.frequency.setValueAtTime(midFreq * jitter, now);
     midFilter.Q.value = 1.2;
     const midGain = this.ctx.createGain();
@@ -88,34 +102,34 @@ export class AsmrAudioEngine {
     midGain.connect(this.masterGain);
     midSrc.start(now, Math.random() * 0.9, sliceDur + 0.01);
 
-    // 2. Dry close-mic wooden/stone cutting board "THOCK" (damped broadband knock + razor click, ZERO sine sweep!)
+    // 2. Warm close-mic cutting board "THOCK" (damped broadband knock + soft micro-tap)
     if (axis !== 'y') {
       const clickSrc = this.ctx.createBufferSource();
       clickSrc.buffer = this.noiseBuffer;
       const clickFilt = this.ctx.createBiquadFilter();
       clickFilt.type = 'bandpass';
-      const clickFreq = surfaceAudio === 'glass' || surfaceAudio === 'ice' ? 5400 : surfaceAudio === 'stone' ? 4400 : 3200;
+      const clickFreq = surfaceAudio === 'glass' || surfaceAudio === 'ice' ? 2650 : surfaceAudio === 'stone' ? 2400 : 1950;
       clickFilt.frequency.setValueAtTime(clickFreq * jitter, now);
-      clickFilt.Q.value = 1.4;
+      clickFilt.Q.value = 1.2;
       const clickGain = this.ctx.createGain();
-      clickGain.gain.setValueAtTime(0.34 * gainScale, now);
-      clickGain.gain.exponentialRampToValueAtTime(0.001, now + 0.012);
+      clickGain.gain.setValueAtTime(0.22 * gainScale * speedSoft, now);
+      clickGain.gain.exponentialRampToValueAtTime(0.001, now + 0.014);
       clickSrc.connect(clickFilt);
       clickFilt.connect(clickGain);
       clickGain.connect(this.masterGain);
       clickSrc.start(now, Math.random() * 0.9, 0.02);
 
-      // Dry damped hardwood body impulse (ultra-short 24ms knock)
+      // Dry damped hardwood body impulse (ultra-short warm 28ms knock)
       const bodySrc = this.ctx.createBufferSource();
       bodySrc.buffer = this.noiseBuffer;
       const bodyFilt = this.ctx.createBiquadFilter();
       bodyFilt.type = 'bandpass';
-      const bodyFreq = surfaceAudio === 'stone' ? 520 : surfaceAudio === 'glass' || surfaceAudio === 'ice' ? 920 : surfaceAudio === 'metal' ? 760 : 285;
+      const bodyFreq = surfaceAudio === 'stone' ? 410 : surfaceAudio === 'glass' || surfaceAudio === 'ice' ? 680 : surfaceAudio === 'metal' ? 560 : 210;
       bodyFilt.frequency.setValueAtTime(bodyFreq * jitter, now);
-      bodyFilt.Q.value = 2.6;
+      bodyFilt.Q.value = 2.4;
       const bodyGain = this.ctx.createGain();
-      bodyGain.gain.setValueAtTime(0.62 * gainScale, now);
-      bodyGain.gain.exponentialRampToValueAtTime(0.001, now + 0.028);
+      bodyGain.gain.setValueAtTime(0.60 * gainScale, now);
+      bodyGain.gain.exponentialRampToValueAtTime(0.001, now + 0.030);
       bodySrc.connect(bodyFilt);
       bodyFilt.connect(bodyGain);
       bodyGain.connect(this.masterGain);
@@ -160,7 +174,7 @@ export class AsmrAudioEngine {
       const g = this.ctx.createGain();
 
       filter.type = 'bandpass';
-      filter.frequency.setValueAtTime(tier === 3 ? 3400 : 2100, now);
+      filter.frequency.setValueAtTime(tier === 3 ? 1350 : 1080, now);
       filter.Q.value = 0.85;
 
       const dur = tier === 3 ? 0.24 : 0.15;

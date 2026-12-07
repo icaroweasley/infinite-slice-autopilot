@@ -260,6 +260,8 @@ export class InfiniteSliceEngine {
     } else {
       this.setObject(objectId, false);
     }
+    this.env.enforceObjectContrast?.(this.objDef);
+    this.currentSurfaceId = this.env.currentSurfaceId;
 
     this.simTime = 0;
     this.sequenceCompleted = false;

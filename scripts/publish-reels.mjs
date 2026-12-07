@@ -71,7 +71,7 @@ export function buildEnglishCaption(manifest, config) {
   const hooks = [
     `Did you guess what's inside ${aAn ? 'this ' : ''}${objName} before 1,000 cuts? 👀🔪`,
     `Rate this 1,000-cut ${objName} crunch from 1 to 10! 👇🎧`,
-    `Is ${aAn ? 'this ' : ''}${objName} real or CAKE? Watch till ${maxCuts} cuts 🍰✨`,
+    `Wait until you see the inside of ${aAn ? 'this ' : ''}${objName} at ${maxCuts} cuts 🤯🔪`,
     `10 → ${maxCuts} cuts on ${aAnPhrase} = ${compactCubes} micro-cubes 🤯🔊`,
   ];
   const hook = hooks[hash % hooks.length];

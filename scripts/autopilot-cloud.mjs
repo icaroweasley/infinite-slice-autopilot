@@ -35,10 +35,23 @@ function loadDotEnv() {
 }
 
 const VALID_INTERIOR_STYLES = [
-  'cake-rainbow',
-  'cake-chocolate',
-  'cake-carrot',
-  'croissant-pastry',
+  'egg-yolk',
+  'anatomy-bones',
+  'wood-grain',
+  'hotdog-sausage',
+  'burger-layers',
+  'salmon-fillet',
+  'watermelon',
+  'apple-flesh',
+  'avocado-pit',
+  'tomato-berry',
+  'ceramic-liquid',
+  'mech-steel',
+  'stone-mineral',
+  'tech-pcb',
+  'clockwork',
+  'treasure-gold',
+  'baseball-core',
   'citrus-lemon',
   'citrus-lime',
   'banana',
@@ -47,10 +60,10 @@ const VALID_INTERIOR_STYLES = [
   'lychee-core',
   'sweet-potato',
   'ginger-root',
-  'tech-pcb',
-  'clockwork',
-  'treasure-gold',
-  'baseball-core',
+  'croissant-pastry',
+  'cake-chocolate',
+  'cake-carrot',
+  'cake-rainbow',
   'amethyst-crystal',
   'marble-damascus',
   'galaxy-nebula',
@@ -251,11 +264,11 @@ RULES:
   {
     "assetId": "exact assetId from the fresh list above",
     "englishName": "Punchy 2-4 word viral English title (e.g. Yellow Rubber Duck, Pirate Treasure Chest)",
-    "interiorStyle": "one of the valid interior styles above that creates the most jaw-dropping reveal inside this object",
-    "cutterPrompt": "1 vivid English phrase for a brand-new blade (e.g. Solid 24k gold Chinese cleaver, Cyan ice plasma lightsaber, Rose pink crystal katana sword, Copper-forged serrated precision saw, 1000C glowing red-hot chef knife)",
-    "surfacePrompt": "1 vivid English phrase for a bright contrasting cutting board (e.g. Walnut wood and turquoise epoxy resin river board, Coral peach ceramic checkerboard tile cutting board, Sage green pastel Venetian terrazzo stone slab, Rose pink marble slab with gold veins)",
-    "envPrompt": "1 vivid English phrase for a bright colorful studio backdrop (e.g. Pastel blush pink Parisian patisserie tile kitchen, Amalfi lemon yellow sunny Mediterranean studio, Mint sage Nordic daylight ceramic tile studio, Dusty lavender architectural minimalist studio)",
-    "viralHook": "1 punchy scroll-stopping English Reels opening line <= 90 chars mentioning the object (e.g. Wait until you see what's inside this Yellow Rubber Duck at 1,000 cuts 🤯)"
+    "interiorStyle": "MUST match real-world internal anatomy/material! Egg -> egg-yolk (white + yellow center), Animals/Creatures/Toys/Characters -> anatomy-bones (flesh + ivory bones), Guitar/Wood -> wood-grain, Cup/Vase -> ceramic-liquid, Robot/Electronics -> tech-pcb/clockwork, Car/Metal -> mech-steel, Fruits/Food -> their true food style! NEVER put cake inside non-desserts!",
+    "cutterPrompt": "1 vivid English phrase for a brand-new blade (e.g. Mirror-polished Japanese chef knife, Sapphire crystal katana, Copper-forged precision cleaver, Titanium santoku blade)",
+    "surfacePrompt": "1 vivid English phrase for a RICH HIGH-CONTRAST cutting board that strongly contrasts the object color! Never put a light/white/cream/yellow object on a pale/white/cream board — pair light objects with Deep Emerald Jade Marble, Royal Navy Cobalt Stone, Deep Obsidian Gold Stone, or Dark Espresso Walnut; pair dark objects with Vivid Turquoise Epoxy, Sunny Honey Oak, or Coral Terracotta!",
+    "envPrompt": "1 vivid English phrase for a rich, colorful studio backdrop with crisp contrast against both board and object",
+    "viralHook": "1 punchy scroll-stopping English Reels opening line <= 90 chars mentioning the object (e.g. Look inside this 1,000-cut Fox anatomy 🤯)"
   }`;
 
   const { model, data } = await callGeminiJson([{ text: prompt }], apiKey, models);
@@ -390,13 +403,17 @@ async function main() {
   // Build ordered shortlist of up to 12 verified-fresh candidates for Pre-Flight QA Gate (never crash after only 4 tries!)
   const candidateQueue = [];
   if (aiDirection?.asset) {
+    const rawStyle = VALID_INTERIOR_STYLES.includes(aiDirection.interiorStyle)
+      ? aiDirection.interiorStyle
+      : aiDirection.asset.interiorStyle;
+    const isAiCake = /^(cake-|croissant-|matcha-)/.test(rawStyle || '');
+    const assetIsDessert = /^(cake-|croissant-|matcha-)/.test(aiDirection.asset.interiorStyle || '');
+    const finalInterior = (isAiCake && !assetIsDessert) ? aiDirection.asset.interiorStyle : rawStyle;
     candidateQueue.push({
       asset: {
         ...aiDirection.asset,
         englishName: aiDirection.englishName || aiDirection.asset.englishName,
-        interiorStyle: VALID_INTERIOR_STYLES.includes(aiDirection.interiorStyle)
-          ? aiDirection.interiorStyle
-          : aiDirection.asset.interiorStyle,
+        interiorStyle: finalInterior,
       },
       cutterPrompt: aiDirection.cutterPrompt || pickLeastRecentlyUsed(CLOUD_EN_CUTTERS, recentCutters),
       surfacePrompt: aiDirection.surfacePrompt || pickLeastRecentlyUsed(CLOUD_EN_SURFACES, recentSurfaces),
@@ -526,14 +543,20 @@ async function main() {
     const nameUpper = cleanObjName.toUpperCase();
     const objHash = [...cleanObjName].reduce((a, c) => a + c.charCodeAt(0), 0);
 
-    // Unspoiled curiosity & debate hooks (make viewers stop, watch till 1,000 cuts, AND comment!)
-    const hookOptions = [
-      `CAN U GUESS WHAT'S INSIDE|${isNamedChar ? '' : 'THIS '}${nameUpper}? 👇`,
-      `IS ${isNamedChar ? '' : 'THIS '}${nameUpper}|REAL OR CAKE? COMMENT 👇`,
-      `WAIT FOR 1,000 CUTS ON|${isNamedChar ? '' : 'THIS '}${nameUpper} 🤯🔪`,
-      `RATE THIS ${nameUpper}|SLICE 1–10 IN COMMENTS 👇`,
-      `WHAT SHOULD WE SLICE NEXT?|DROP IT BELOW 👇`,
-    ];
+    // Unspoiled curiosity & debate hooks matched to realistic anatomy (ONLY use "REAL OR CAKE" for actual desserts!)
+    const isDessertStyle = /^(cake-|croissant-|matcha-)/.test(String(approved.asset.interiorStyle || ''));
+    const hookOptions = isDessertStyle
+      ? [
+          `IS ${isNamedChar ? '' : 'THIS '}${nameUpper}|REAL OR CAKE? COMMENT 👇`,
+          `WAIT FOR 1,000 CUTS ON|${isNamedChar ? '' : 'THIS '}${nameUpper} 🤯🔪`,
+          `RATE THIS ${nameUpper}|SLICE 1–10 IN COMMENTS 👇`,
+        ]
+      : [
+          `WAIT UNTIL YOU SEE INSIDE|${isNamedChar ? '' : 'THIS '}${nameUpper}! 👀👇`,
+          `WAIT FOR 1,000 CUTS ON|${isNamedChar ? '' : 'THIS '}${nameUpper} 🤯🔪`,
+          `RATE THIS ${nameUpper}|SLICE 1–10 IN COMMENTS 👇`,
+          `WHAT'S REALLY INSIDE|${isNamedChar ? '' : 'THIS '}${nameUpper}? 👇`,
+        ];
     const hookText = hookOptions[objHash % hookOptions.length];
 
     // On-screen final comment challenge (pops cleanly above the cubes during last ~1.8s)

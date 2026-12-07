@@ -76,65 +76,68 @@ function makeNoiseBurst(durSec, rand) {
 }
 
 /**
- * Generates an authentic, dry, close-mic acoustic wood/stone/glass cutting-board knock ("THOCK / TOK")
- * using damped multi-modal resonant body impulses + razor-edge transient click — ZERO electronic sine sweeps!
+ * Generates an authentic, warm, close-mic acoustic cutting-board knock ("THOCK")
+ * tuned for zero ear-fatigue on phone speakers & headphones.
  */
-function synthAcousticBoardChop(surface, jitter, rand, amp) {
-  const durSec = 0.036;
+function synthAcousticBoardChop(surface, speedFactor, jitter, rand, amp) {
+  const durSec = 0.040;
   const len = Math.floor(durSec * SAMPLE_RATE);
   const out = new Float32Array(len);
 
-  // Modal body resonances of a real physical cutting surface (short ultra-dry acoustic decay!)
+  // Modal body resonances of a real physical cutting surface (warm natural acoustic decay)
   let modes;
-  let clickFreq = 3200;
-  let clickGain = 0.42;
+  let clickFreq = 1950;
+  let clickGain = 0.24;
   if (surface === 'stone') {
     modes = [
-      { f: 340, a: 0.45, d: 110 },
-      { f: 890, a: 0.34, d: 145 },
-      { f: 2150, a: 0.22, d: 190 },
+      { f: 260, a: 0.46, d: 105 },
+      { f: 640, a: 0.30, d: 145 },
+      { f: 1420, a: 0.16, d: 195 },
     ];
-    clickFreq = 4600;
-    clickGain = 0.52;
+    clickFreq = 2400;
+    clickGain = 0.26;
   } else if (surface === 'glass' || surface === 'ice') {
     modes = [
-      { f: 680, a: 0.28, d: 95 },
-      { f: 1620, a: 0.24, d: 120 },
-      { f: 3480, a: 0.16, d: 155 },
+      { f: 480, a: 0.30, d: 95 },
+      { f: 1120, a: 0.20, d: 130 },
+      { f: 2250, a: 0.12, d: 175 },
     ];
-    clickFreq = 5800;
-    clickGain = 0.46;
+    clickFreq = 2650;
+    clickGain = 0.22;
   } else if (surface === 'metal') {
     modes = [
-      { f: 520, a: 0.32, d: 95 },
-      { f: 1380, a: 0.26, d: 110 },
-      { f: 2920, a: 0.18, d: 135 },
+      { f: 390, a: 0.34, d: 95 },
+      { f: 960, a: 0.22, d: 120 },
+      { f: 1980, a: 0.12, d: 155 },
     ];
-    clickFreq = 5200;
-    clickGain = 0.50;
+    clickFreq = 2500;
+    clickGain = 0.24;
   } else if (surface === 'leaf') {
     modes = [
-      { f: 165, a: 0.52, d: 130 },
-      { f: 390, a: 0.30, d: 160 },
-      { f: 840, a: 0.14, d: 210 },
+      { f: 155, a: 0.54, d: 125 },
+      { f: 340, a: 0.28, d: 160 },
+      { f: 720, a: 0.12, d: 215 },
     ];
-    clickFreq = 2600;
-    clickGain = 0.30;
+    clickFreq = 1650;
+    clickGain = 0.18;
   } else {
-    // Classic viral close-mic solid oak butcher block ("crisp woody THOCK!")
+    // Classic warm close-mic solid oak butcher block ("velvety woody THOCK!")
     modes = [
-      { f: 195, a: 0.58, d: 125 },
-      { f: 465, a: 0.38, d: 155 },
-      { f: 1080, a: 0.22, d: 210 },
+      { f: 175, a: 0.60, d: 120 },
+      { f: 410, a: 0.36, d: 155 },
+      { f: 880, a: 0.18, d: 210 },
     ];
-    clickFreq = 3400;
-    clickGain = 0.46;
+    clickFreq = 1950;
+    clickGain = 0.24;
   }
 
-  // 1. Resonant damped wood/stone modes excited by sharp micro-impulse (0.8ms attack)
+  // Smoothly tame upper transient clicks during supersonic 100-1000 cut streams so ears stay relaxed!
+  const speedSoftener = speedFactor > 14 ? 0.25 : speedFactor > 6 ? 0.52 : 1.0;
+
+  // 1. Resonant damped wood/stone modes excited by smooth micro-impulse (1.4ms rounded attack)
   for (let i = 0; i < len; i++) {
     const t = i / SAMPLE_RATE;
-    const attack = i < 14 ? i / 14 : 1.0;
+    const attack = i < 24 ? i / 24 : 1.0;
     let sum = 0;
     for (let m = 0; m < modes.length; m++) {
       const mo = modes[m];
@@ -143,22 +146,22 @@ function synthAcousticBoardChop(surface, jitter, rand, amp) {
     out[i] = sum * attack;
   }
 
-  // 2. Ultra-crisp 3ms razor-edge contact click (bandpassed noise transient — makes it sound 100% real!)
-  const clickRaw = makeNoiseBurst(0.012, rand);
-  const clickFilt = filterBurst(clickRaw, 'bandpass', clickFreq * jitter, 1.5);
+  // 2. Softened organic blade contact micro-tap (warm bandpassed transient, zero shrill >3.5kHz spike)
+  const clickRaw = makeNoiseBurst(0.014, rand);
+  const clickFilt = filterBurst(clickRaw, 'bandpass', clickFreq * jitter, 1.2);
   for (let i = 0; i < clickFilt.length && i < len; i++) {
     const t = i / SAMPLE_RATE;
-    out[i] += clickFilt[i] * clickGain * Math.exp(-360 * t);
+    out[i] += clickFilt[i] * (clickGain * speedSoftener) * Math.exp(-320 * t);
   }
 
-  // 3. Dry low-mid wooden thump body noise + percussive sub-bass chop kick (78->46 Hz drop)
-  const thumpRaw = makeNoiseBurst(0.024, rand);
-  const thumpFilt = filterBurst(thumpRaw, 'lowpass', 480 * jitter, 0.9);
+  // 3. Warm low-mid wooden thump body noise + rounded percussive sub-bass chop (76->44 Hz drop)
+  const thumpRaw = makeNoiseBurst(0.026, rand);
+  const thumpFilt = filterBurst(thumpRaw, 'lowpass', 420 * jitter, 0.8);
   for (let i = 0; i < thumpFilt.length && i < len; i++) {
     const t = i / SAMPLE_RATE;
-    const subFreq = (82 - 34 * Math.min(1, t / 0.024)) * Math.min(1.08, Math.max(0.92, jitter));
-    const subKick = Math.sin(2 * Math.PI * subFreq * t) * 0.40 * Math.exp(-95 * t);
-    out[i] += thumpFilt[i] * 0.50 * Math.exp(-140 * t) + subKick;
+    const subFreq = (76 - 32 * Math.min(1, t / 0.026)) * Math.min(1.06, Math.max(0.94, jitter));
+    const subKick = Math.sin(2 * Math.PI * subFreq * t) * 0.42 * Math.exp(-90 * t);
+    out[i] += thumpFilt[i] * 0.46 * Math.exp(-135 * t) + subKick;
   }
 
   for (let i = 0; i < len; i++) out[i] *= amp;
@@ -166,41 +169,86 @@ function synthAcousticBoardChop(surface, jitter, rand, amp) {
 }
 
 /**
- * Generates an authentic close-mic fibrous knife-through-object slice ("shhhk / krrch")
- * that swells cleanly RIGHT into the board strike.
+ * Generates warm, material-true close-mic foley for slicing through each physical material
+ * (egg shell/yolk, juicy fruit, wood/guitar, flesh+bone, ceramic, brushed metal, crystal)
+ * with smooth rounded upper frequencies so 1,000-cut speeds stay silky and pleasant!
  */
 function synthFibrousSlice(profile, axis, speedFactor, jitter, rand, amp) {
   const isFast = speedFactor > 10;
-  const durSec = isFast ? 0.018 : (axis === 'y' ? 0.078 : 0.048);
+  const durSec = isFast ? 0.020 : (axis === 'y' ? 0.082 : 0.052);
   const raw = makeNoiseBurst(durSec, rand);
 
-  // Dual-band organic slice: juicy body shear + crisp skin/fiber tear
-  let midFreq = axis === 'y' ? 1650 : 1350;
-  let hiFreq = 4800;
-  let midQ = 1.1;
-  let hiGain = 0.55;
+  // Material-specific acoustic resonance & texture tuning (strictly ear-safe frequencies!)
+  let midFreq = axis === 'y' ? 1120 : 880;
+  let hiFreq = 2250;
+  let midQ = 1.05;
+  let hiGain = 0.28;
+  let extraToneFreq = 0;
+  let extraToneGain = 0;
 
-  if (profile === 'crystal') {
-    midFreq = 2600; hiFreq = 6800; midQ = 1.6; hiGain = 0.85;
-  } else if (profile === 'tech' || profile === 'plastic') {
-    midFreq = 2100; hiFreq = 5600; midQ = 1.5; hiGain = 0.72;
-  } else if (profile === 'metal') {
-    midFreq = 2900; hiFreq = 7200; midQ = 2.2; hiGain = 0.78;
+  if (profile === 'juicy') {
+    // Crisp watery fruit / vegetable slice (watermelon, apple, citrus)
+    midFreq = axis === 'y' ? 1280 : 980;
+    hiFreq = 2550;
+    midQ = 0.95;
+    hiGain = 0.34;
+  } else if (profile === 'wood') {
+    // Warm cedar/mahogany woodgrain carve (guitars, wooden crafts)
+    midFreq = axis === 'y' ? 760 : 620;
+    hiFreq = 1650;
+    midQ = 1.35;
+    hiGain = 0.24;
+    extraToneFreq = 390;
+    extraToneGain = 0.22;
+  } else if (profile === 'bone') {
+    // Clean flesh glide + subtle crisp hollow bone cross-cut knock
+    midFreq = 780;
+    hiFreq = 1950;
+    midQ = 1.25;
+    hiGain = 0.26;
+    extraToneFreq = 540;
+    extraToneGain = isFast ? 0.06 : 0.20;
+  } else if (profile === 'shell' || profile === 'ceramic') {
+    // Soft delicate eggshell / porcelain light tap-crunch (gentle, never shrill!)
+    midFreq = 1380;
+    hiFreq = 2450;
+    midQ = 1.45;
+    hiGain = 0.26;
+    extraToneFreq = 1480;
+    extraToneGain = isFast ? 0.04 : 0.14;
+  } else if (profile === 'crystal' || profile === 'stone') {
+    // Smooth mineral / kinetic-sand crunch
+    midFreq = 1450;
+    hiFreq = 2600;
+    midQ = 1.3;
+    hiGain = 0.28;
+  } else if (profile === 'tech' || profile === 'metal' || profile === 'plastic') {
+    // Precision damped titanium / chassis slice (zero tinny buzz)
+    midFreq = 1280;
+    hiFreq = 2500;
+    midQ = 1.4;
+    hiGain = 0.26;
+    extraToneFreq = 460;
+    extraToneGain = 0.14;
   }
 
+  // Smooth high frequencies automatically when speed climbs so 1,000 cuts feels velvety, not screechy!
+  const fastSoft = isFast ? 0.42 : speedFactor > 5 ? 0.68 : 1.0;
   const mid = filterBurst(raw, 'bandpass', midFreq * jitter, midQ);
-  const hi = filterBurst(raw, 'highpass', hiFreq * jitter, 0.9);
+  const hi = filterBurst(raw, 'bandpass', hiFreq * jitter, 1.1);
   const out = new Float32Array(raw.length);
 
   for (let i = 0; i < raw.length; i++) {
     const u = i / raw.length;
-    // Crisp organic slice swell into the cut impact, then rapid clean damping
-    const env = u < 0.28
-      ? Math.pow(u / 0.28, 0.7)
-      : Math.exp(-5.4 * ((u - 0.28) / 0.72));
-    // Subtle micro-crunch grain texture (like slicing crisp watermelon, carrot, cucumber, or fruit skin!)
-    const crunch = 0.78 + 0.22 * Math.sin(u * 42.0 * jitter);
-    out[i] = (mid[i] * 0.82 + hi[i] * hiGain) * env * crunch * amp;
+    const t = i / SAMPLE_RATE;
+    const env = u < 0.26
+      ? Math.pow(u / 0.26, 0.75)
+      : Math.exp(-5.0 * ((u - 0.26) / 0.74));
+    const crunch = 0.84 + 0.16 * Math.sin(u * 28.0 * jitter);
+    const bodyRes = extraToneFreq > 0
+      ? Math.sin(2 * Math.PI * extraToneFreq * jitter * t) * Math.exp(-125 * t) * extraToneGain
+      : 0;
+    out[i] = ((mid[i] * 0.86 + hi[i] * hiGain * fastSoft) * env * crunch + bodyRes) * amp;
   }
   return out;
 }
@@ -271,76 +319,81 @@ export function synthesizeAsmrWav({ durationSec, audioEvents, outputPath, seed =
 
     if (ev.kind === 'cut') {
       const sf = ev.speedFactor || 1;
-      const minGap = sf > 18 ? 0.0085 : sf > 8 ? 0.013 : sf > 3 ? 0.018 : 0.012;
+      const minGap = sf > 18 ? 0.011 : sf > 8 ? 0.016 : sf > 3 ? 0.020 : 0.014;
       if (tSec - lastCutSec < minGap) continue;
       lastCutSec = tSec;
 
-      const jitter = 0.94 + rand() * 0.12;
-      const speedPitch = sf > 16 ? 1.14 : sf > 7 ? 1.06 : 1.0;
-      const gainScale = sf > 18 ? 0.48 : sf > 8 ? 0.62 : sf > 3 ? 0.80 : 1.0;
+      const jitter = 0.96 + rand() * 0.08;
+      // Keep fast rounds warm rather than pitching upward into harsh tinny frequencies!
+      const speedPitch = sf > 14 ? 1.03 : sf > 6 ? 1.02 : 1.0;
+      const gainScale = sf > 18 ? 0.40 : sf > 8 ? 0.54 : sf > 3 ? 0.74 : 0.96;
       const pan = (rand() - 0.5) * 0.14;
       const profile = ev.soundProfile || 'culinary';
       const surface = ev.surfaceAudio || 'wood';
 
-      // 1. Crisp juicy blade-through-object fibrous slice (starts slightly before impact for ultra-real foley!)
-      const sliceBuf = synthFibrousSlice(profile, ev.axis, sf, jitter * speedPitch, rand, 0.58 * gainScale);
+      // 1. Material-true blade-through-object slice (warmed smoothly above 3kHz)
+      const sliceBuf = synthFibrousSlice(profile, ev.axis, sf, jitter * speedPitch, rand, 0.54 * gainScale);
       const preRoll = ev.axis === 'y' ? 0 : Math.floor((sf > 10 ? 0.006 : 0.018) * SAMPLE_RATE);
       mixMono(left, right, sampleIdx - preRoll, sliceBuf, 1.0, pan);
 
-      // 2. Dry close-mic hardwood/stone cutting-board "THOCK" + punchy kick right on impact (vertical X & Z cuts!)
+      // 2. Warm close-mic cutting-board "THOCK" + soft sub kick right on impact
       if (ev.axis !== 'y') {
-        const chopBuf = synthAcousticBoardChop(surface, jitter * speedPitch, rand, 0.74 * gainScale);
+        const chopBuf = synthAcousticBoardChop(surface, sf, jitter * speedPitch, rand, 0.70 * gainScale);
         mixMono(left, right, sampleIdx, chopBuf, 1.0, pan * 0.45);
       }
     } else if (ev.kind === 'cascade') {
-      if (tSec - lastCascadeSec < 0.055) continue;
+      if (tSec - lastCascadeSec < 0.060) continue;
       lastCascadeSec = tSec;
 
       const tier = ev.tier || 1;
       const profile = ev.soundProfile || 'culinary';
-      const intensity = Math.min(1.2, ev.intensity || 0.8);
+      const intensity = Math.min(1.15, ev.intensity || 0.8);
 
       if (tier === 1) {
-        // Organic muffled piece tumbles hitting the board ("tok-plop-tok", ZERO sine beeps!)
-        const taps = Math.min(6, Math.max(2, Math.round(intensity * 3.5)));
+        // Soft natural piece tumbles settling on the board (warm wood/ceramic/bone taps)
+        const taps = Math.min(5, Math.max(2, Math.round(intensity * 3.2)));
         for (let k = 0; k < taps; k++) {
-          const offset = Math.floor((0.055 + k * 0.036 + rand() * 0.024) * SAMPLE_RATE);
-          const tapDur = 0.026;
+          const offset = Math.floor((0.055 + k * 0.040 + rand() * 0.024) * SAMPLE_RATE);
+          const tapDur = 0.028;
           const raw = makeNoiseBurst(tapDur, rand);
           const fBase =
-            profile === 'crystal' ? 2200 + rand() * 900 :
-            profile === 'metal' ? 1400 + rand() * 600 :
-            profile === 'tech' || profile === 'plastic' ? 950 + rand() * 380 :
-            360 + rand() * 190;
-          const filt = filterBurst(raw, 'bandpass', fBase, 2.0);
+            profile === 'crystal' || profile === 'shell' || profile === 'ceramic' ? 1350 + rand() * 520 :
+            profile === 'metal' || profile === 'tech' ? 980 + rand() * 420 :
+            profile === 'bone' ? 760 + rand() * 340 :
+            340 + rand() * 170;
+          const filt = filterBurst(raw, 'bandpass', fBase, 1.8);
           for (let i = 0; i < filt.length; i++) {
             const u = i / filt.length;
-            filt[i] *= Math.exp(-8.5 * u) * (i < 12 ? i / 12 : 1.0);
+            filt[i] *= Math.exp(-8.0 * u) * (i < 16 ? i / 16 : 1.0);
           }
-          mixMono(left, right, sampleIdx + offset, filt, 0.34 * intensity, (rand() - 0.5) * 0.55);
+          mixMono(left, right, sampleIdx + offset, filt, 0.30 * intensity, (rand() - 0.5) * 0.50);
         }
       } else {
-        // Silky kinetic-sand / micro-cube crisp granular shower ("shhhhhh-crisp!")
-        const dur = tier === 3 ? 0.26 : 0.16;
+        // Velvety kinetic-sand / gentle rain shower for 100 & 1,000 cuts (ZERO harsh high-freq screech!)
+        const dur = tier === 3 ? 0.30 : 0.18;
         const raw = makeNoiseBurst(dur, rand);
-        const body = filterBurst(raw, 'bandpass', tier === 3 ? 3400 : 2100, 0.85);
-        const sparkle = filterBurst(raw, 'highpass', 5400, 0.9);
+        const warmBodyFreq =
+          profile === 'crystal' || profile === 'ceramic' || profile === 'shell' ? 1550 :
+          profile === 'wood' || profile === 'bone' ? 980 :
+          1220;
+        const body = filterBurst(raw, 'bandpass', warmBodyFreq, 0.85);
+        const air = filterBurst(raw, 'bandpass', 2450, 0.9);
         const out = new Float32Array(raw.length);
         for (let i = 0; i < raw.length; i++) {
           const t = i / raw.length;
-          const env = t < 0.10 ? t / 0.10 : Math.exp(-4.4 * ((t - 0.10) / 0.90));
-          out[i] = (body[i] * 0.72 + sparkle[i] * 0.38) * env;
+          const env = t < 0.12 ? t / 0.12 : Math.exp(-4.2 * ((t - 0.12) / 0.88));
+          out[i] = (body[i] * 0.82 + air[i] * 0.28) * env;
         }
-        const gain = (tier === 3 ? 0.34 : 0.24) * intensity;
-        mixMono(left, right, sampleIdx + Math.floor(0.012 * SAMPLE_RATE), out, gain, (rand() - 0.5) * 0.38);
+        const gain = (tier === 3 ? 0.30 : 0.22) * intensity;
+        mixMono(left, right, sampleIdx + Math.floor(0.012 * SAMPLE_RATE), out, gain, (rand() - 0.5) * 0.35);
         if (tier === 3) {
-          // Dramatic low-end dust-collapse thud on final 1,000-cut explosion
-          const dropLen = Math.floor(0.18 * SAMPLE_RATE);
+          // Warm velvet sub-bass settle thump on final 1,000-cut collapse
+          const dropLen = Math.floor(0.20 * SAMPLE_RATE);
           const drop = new Float32Array(dropLen);
           for (let i = 0; i < dropLen; i++) {
             const t = i / SAMPLE_RATE;
-            const f = 92 * Math.exp(-7.5 * t);
-            drop[i] = Math.sin(2 * Math.PI * f * t) * Math.exp(-13 * t) * 0.46;
+            const f = 80 * Math.exp(-7.0 * t);
+            drop[i] = Math.sin(2 * Math.PI * f * t) * Math.exp(-12 * t) * 0.44;
           }
           mixMono(left, right, sampleIdx, drop, intensity, 0);
         }
@@ -353,7 +406,11 @@ export function synthesizeAsmrWav({ durationSec, audioEvents, outputPath, seed =
     }
   }
 
-  // Write 16-bit Stereo PCM WAV with smooth studio soft-clipper
+  // Master Studio Warmth Low-Pass (rolls off fatiguing >4.6kHz frequencies cleanly for comfortable viewing!)
+  const warmLeft = filterBurst(left, 'lowpass', 4600, 0.65);
+  const warmRight = filterBurst(right, 'lowpass', 4600, 0.65);
+
+  // Write 16-bit Stereo PCM WAV with smooth analog soft-clipper
   const dataBytes = totalSamples * 4;
   const wav = Buffer.alloc(44 + dataBytes);
   wav.write('RIFF', 0);
@@ -372,8 +429,8 @@ export function synthesizeAsmrWav({ durationSec, audioEvents, outputPath, seed =
 
   let ptr = 44;
   for (let i = 0; i < totalSamples; i++) {
-    const sL = Math.tanh(left[i] * 1.45) * 0.94;
-    const sR = Math.tanh(right[i] * 1.45) * 0.94;
+    const sL = Math.tanh(warmLeft[i] * 1.85) * 0.93;
+    const sR = Math.tanh(warmRight[i] * 1.85) * 0.93;
     wav.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(sL * 32767))), ptr);
     wav.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(sR * 32767))), ptr + 2);
     ptr += 4;

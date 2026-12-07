@@ -381,6 +381,246 @@ export function evaluateInteriorStyle(style, nx, ny, nz, depth, skinRgb = [0.85,
   }
 
   switch (style) {
+    case 'egg-yolk': {
+      // Authentic hard/soft-boiled or whole egg: pure creamy-white albumen around a rich golden centered yolk!
+      const ry = (ny - 0.44) * 1.12;
+      const rCore = Math.hypot(nx * 1.42, ry * 1.42, nz * 1.42);
+      if (rCore < 0.29) {
+        const yolkRim = smoothstep(0.18, 0.25, rCore);
+        const shade = n2 * 0.05;
+        return {
+          r: clamp(lerp(0.99, 0.96, yolkRim) + shade, 0, 1),
+          g: clamp(lerp(0.76, 0.58, yolkRim) + shade, 0, 1),
+          b: clamp(lerp(0.08, 0.04, yolkRim), 0, 1),
+          roughness: lerp(0.24, 0.36, yolkRim),
+          metalness: 0.0,
+          emissive: 0.04,
+        };
+      }
+      const whiteGrad = smoothstep(0.25, 0.45, rCore);
+      return {
+        r: clamp(lerp(0.98, 0.95, whiteGrad) + n2 * 0.02, 0, 1),
+        g: clamp(lerp(0.97, 0.93, whiteGrad) + n2 * 0.02, 0, 1),
+        b: clamp(lerp(0.93, 0.88, whiteGrad) + n2 * 0.02, 0, 1),
+        roughness: 0.16,
+        metalness: 0.0,
+        emissive: 0.0,
+      };
+    }
+
+    case 'anatomy-bones': {
+      // Stylized toy/creature anatomy: rich crimson/terracotta muscle tissue with crisp bold ivory spine & rib bones!
+      const spineDist = Math.hypot(nx * 1.95, nz * 1.95);
+      const ribWave = Math.abs(Math.sin(ny * 20.0));
+      const ribDist = Math.abs(Math.hypot(nx * 1.45, nz * 1.45) - 0.21);
+      const isSpine = spineDist < 0.15 && ny > 0.08 && ny < 0.90;
+      const isRib = !isSpine && ribDist < 0.056 && ribWave > 0.38 && depth > 0.20 && ny > 0.18 && ny < 0.82;
+      if (isSpine || isRib) {
+        const marrow = isSpine && spineDist < 0.062;
+        if (marrow) {
+          return { r: 0.86, g: 0.52, b: 0.42, roughness: 0.42, metalness: 0.0, emissive: 0.0 };
+        }
+        return {
+          r: clamp(0.95 + n2 * 0.04, 0, 1),
+          g: clamp(0.92 + n2 * 0.04, 0, 1),
+          b: clamp(0.84 + n2 * 0.04, 0, 1),
+          roughness: 0.34,
+          metalness: 0.02,
+          emissive: 0.02,
+        };
+      }
+      const fascia = smoothstep(0.65, 0.95, Math.abs(Math.sin(nx * 20 + n1 * 4.5) * Math.cos(ny * 16)));
+      return {
+        r: clamp(lerp(0.76, 0.92, fascia * 0.5) + n2 * 0.06, 0, 1),
+        g: clamp(lerp(0.18, 0.56, fascia * 0.5) + n2 * 0.04, 0, 1),
+        b: clamp(lerp(0.20, 0.54, fascia * 0.5) + n2 * 0.04, 0, 1),
+        roughness: 0.38,
+        metalness: 0.0,
+        emissive: 0.0,
+      };
+    }
+
+    case 'wood-grain': {
+      // Natural timber / guitar / furniture wood interior: concentric growth rings & warm honey-to-walnut fibers!
+      const ringR = Math.hypot(nx * 1.8, nz * 1.8) * 14.0 + n1 * 2.4 + Math.sin(ny * 8.0) * 0.4;
+      const ring = 0.5 + 0.5 * Math.sin(ringR * 3.14159);
+      const fiber = n2 * 0.12;
+      return {
+        r: clamp(lerp(0.46, 0.78, ring) + fiber, 0, 1),
+        g: clamp(lerp(0.24, 0.48, ring) + fiber * 0.7, 0, 1),
+        b: clamp(lerp(0.10, 0.22, ring) + fiber * 0.4, 0, 1),
+        roughness: lerp(0.62, 0.44, ring),
+        metalness: 0.0,
+        emissive: 0.0,
+      };
+    }
+
+    case 'hotdog-sausage': {
+      // Authentic hot dog cross-section: smoky pink-red sausage center inside warm golden toasted bun!
+      const rCenter = Math.hypot(nx * 1.5, (ny - 0.56) * 1.5);
+      const isMustard = ny > 0.72 && Math.abs(Math.sin(nx * 26 + nz * 18)) > 0.6;
+      if (isMustard) {
+        return { r: 0.96, g: 0.80, b: 0.12, roughness: 0.28, metalness: 0.0, emissive: 0.0 };
+      }
+      if (rCenter < 0.26 || (depth > 0.32 && ny > 0.38)) {
+        const fleck = n2 > 0.55 ? 0.08 : 0.0;
+        return {
+          r: clamp(0.86 + fleck, 0, 1),
+          g: clamp(0.30 + fleck * 0.5, 0, 1),
+          b: clamp(0.28 + fleck * 0.4, 0, 1),
+          roughness: 0.32,
+          metalness: 0.0,
+          emissive: 0.0,
+        };
+      }
+      // Soft cream-golden bread crumb
+      return {
+        r: clamp(0.96 + n2 * 0.04, 0, 1),
+        g: clamp(0.87 + n2 * 0.05, 0, 1),
+        b: clamp(0.66 + n2 * 0.06, 0, 1),
+        roughness: 0.78,
+        metalness: 0.0,
+        emissive: 0.0,
+      };
+    }
+
+    case 'burger-layers': {
+      // Distinct stacked burger anatomy: sesame bun top/bottom, melted cheddar, seared beef, crisp lettuce & tomato!
+      if (ny > 0.70 || ny < 0.22) {
+        return { r: clamp(0.95 + n2 * 0.04, 0, 1), g: clamp(0.83 + n2 * 0.05, 0, 1), b: clamp(0.56 + n2 * 0.06, 0, 1), roughness: 0.74, metalness: 0.0, emissive: 0.0 };
+      }
+      if (ny > 0.58) return { r: 0.98, g: 0.74, b: 0.12, roughness: 0.25, metalness: 0.0, emissive: 0.02 }; // cheddar
+      if (ny > 0.44) return { r: 0.22, g: 0.74, b: 0.24, roughness: 0.45, metalness: 0.0, emissive: 0.0 };  // lettuce
+      if (ny > 0.35) return { r: 0.90, g: 0.16, b: 0.14, roughness: 0.20, metalness: 0.0, emissive: 0.02 }; // tomato
+      return { r: clamp(0.38 + n2 * 0.08, 0, 1), g: clamp(0.18 + n2 * 0.05, 0, 1), b: clamp(0.11 + n2 * 0.04, 0, 1), roughness: 0.64, metalness: 0.0, emissive: 0.0 }; // beef
+    }
+
+    case 'salmon-fillet': {
+      const fatLine = smoothstep(0.74, 0.94, Math.abs(Math.sin((nx * 24 + Math.abs(ny - 0.5) * 14) + n1 * 2.5)));
+      return {
+        r: clamp(lerp(0.96, 0.99, fatLine), 0, 1),
+        g: clamp(lerp(0.42, 0.94, fatLine), 0, 1),
+        b: clamp(lerp(0.28, 0.90, fatLine), 0, 1),
+        roughness: lerp(0.18, 0.12, fatLine),
+        metalness: 0.0,
+        emissive: 0.02,
+      };
+    }
+
+    case 'watermelon': {
+      if (depth < 0.17) {
+        return { r: 0.88, g: 0.96, b: 0.80, roughness: 0.55, metalness: 0.0, emissive: 0.0 }; // pale rind pith
+      }
+      const seedGrid = hash3(Math.floor((nx + 0.5) * 18), Math.floor(ny * 18), Math.floor((nz + 0.5) * 18));
+      if (depth > 0.28 && seedGrid > 0.92) {
+        return { r: 0.14, g: 0.08, b: 0.06, roughness: 0.22, metalness: 0.05, emissive: 0.0 };
+      }
+      return {
+        r: clamp(0.92 + n2 * 0.06, 0, 1),
+        g: clamp(0.14 + n2 * 0.05, 0, 1),
+        b: clamp(0.22 + n2 * 0.05, 0, 1),
+        roughness: 0.20,
+        metalness: 0.0,
+        emissive: 0.03,
+      };
+    }
+
+    case 'apple-flesh': {
+      const rCore = Math.hypot(nx * 1.65, (ny - 0.48) * 1.55);
+      const isSeed = rCore < 0.13 && Math.abs(nz) < 0.14 && Math.abs(Math.sin(Math.atan2(ny - 0.48, nx) * 2.5)) > 0.82;
+      if (isSeed) return { r: 0.22, g: 0.11, b: 0.06, roughness: 0.20, metalness: 0.04, emissive: 0.0 };
+      const rimCore = smoothstep(0.16, 0.11, Math.abs(rCore - 0.16));
+      return {
+        r: clamp(lerp(0.98, 0.90, rimCore * 0.3) + n2 * 0.03, 0, 1),
+        g: clamp(lerp(0.96, 0.87, rimCore * 0.3) + n2 * 0.03, 0, 1),
+        b: clamp(lerp(0.84, 0.68, rimCore * 0.3) + n2 * 0.03, 0, 1),
+        roughness: 0.24,
+        metalness: 0.0,
+        emissive: 0.0,
+      };
+    }
+
+    case 'avocado-pit': {
+      const rPit = Math.hypot(nx * 1.55, (ny - 0.44) * 1.55, nz * 1.55);
+      if (rPit < 0.28) {
+        const ring = 0.5 + 0.5 * Math.sin(rPit * 28.0 + n1 * 2.0);
+        return { r: lerp(0.46, 0.32, ring), g: lerp(0.24, 0.14, ring), b: lerp(0.11, 0.06, ring), roughness: 0.32, metalness: 0.0, emissive: 0.0 };
+      }
+      const skinTint = smoothstep(0.22, 0.08, depth);
+      return {
+        r: clamp(lerp(0.86, 0.48, skinTint) + n2 * 0.04, 0, 1),
+        g: clamp(lerp(0.92, 0.72, skinTint) + n2 * 0.04, 0, 1),
+        b: clamp(lerp(0.36, 0.20, skinTint), 0, 1),
+        roughness: 0.32,
+        metalness: 0.0,
+        emissive: 0.0,
+      };
+    }
+
+    case 'tomato-berry': {
+      const rCore = Math.hypot(nx * 1.5, (ny - 0.5) * 1.5);
+      const star = rCore < 0.22 && Math.abs(Math.sin(Math.atan2(ny - 0.5, nx) * 2.5)) > 0.72;
+      if (star) return { r: 0.96, g: 0.82, b: 0.74, roughness: 0.35, metalness: 0.0, emissive: 0.0 };
+      const isSeed = rCore > 0.18 && depth > 0.26 && n2 > 0.72;
+      if (isSeed) return { r: 0.96, g: 0.84, b: 0.32, roughness: 0.24, metalness: 0.0, emissive: 0.0 };
+      return {
+        r: clamp(0.88 + n2 * 0.08, 0, 1),
+        g: clamp(0.10 + n2 * 0.04, 0, 1),
+        b: clamp(0.14 + n2 * 0.04, 0, 1),
+        roughness: 0.18,
+        metalness: 0.0,
+        emissive: 0.02,
+      };
+    }
+
+    case 'ceramic-liquid': {
+      // Mugs, cups, teapots, vases: crisp glossy porcelain/stoneware outer wall + rich warm tea/espresso liquid fill!
+      if (depth < 0.18) {
+        return { r: 0.95, g: 0.94, b: 0.92, roughness: 0.18, metalness: 0.04, emissive: 0.0 };
+      }
+      if (ny > 0.38) {
+        // Rich translucent warm tea / coffee liquid interior
+        const shimmer = n2 * 0.06;
+        return {
+          r: clamp(0.68 + shimmer, 0, 1),
+          g: clamp(0.28 + shimmer * 0.5, 0, 1),
+          b: clamp(0.08 + shimmer * 0.3, 0, 1),
+          roughness: 0.08,
+          metalness: 0.04,
+          emissive: 0.04,
+        };
+      }
+      return { r: 0.82, g: 0.80, b: 0.76, roughness: 0.52, metalness: 0.02, emissive: 0.0 };
+    }
+
+    case 'mech-steel': {
+      // Cars, tools, armor, machinery: brushed steel chassis + machined brass/copper core shafts & dark oil channels!
+      const isShaft = Math.hypot(nx * 1.8, (ny - 0.5) * 1.8) < 0.20 || Math.hypot(nx * 1.8, nz * 1.8) < 0.18;
+      if (isShaft) {
+        return { r: 0.86, g: 0.56, b: 0.20, roughness: 0.22, metalness: 0.92, emissive: 0.02 }; // brass/copper core
+      }
+      const grid = Math.abs(Math.sin(nx * 26)) > 0.86 || Math.abs(Math.sin(ny * 22)) > 0.88;
+      if (grid) {
+        return { r: 0.16, g: 0.19, b: 0.24, roughness: 0.35, metalness: 0.72, emissive: 0.0 };
+      }
+      const brush = n2 * 0.08;
+      return { r: clamp(0.56 + brush, 0, 1), g: clamp(0.60 + brush, 0, 1), b: clamp(0.66 + brush, 0, 1), roughness: 0.26, metalness: 0.86, emissive: 0.0 };
+    }
+
+    case 'stone-mineral': {
+      // Sculptures, pottery, stones: realistic veined natural limestone / marble / mineral strata
+      const strata = smoothstep(0.35, 0.75, 0.5 + 0.5 * Math.sin(ny * 14.0 + nx * 8.0 + n1 * 4.5));
+      const vein = smoothstep(0.84, 0.96, Math.abs(Math.sin(nx * 24 - ny * 18 + n1 * 6.0)));
+      return {
+        r: clamp(lerp(lerp(0.62, 0.84, strata), 0.36, vein * 0.65) + n2 * 0.04, 0, 1),
+        g: clamp(lerp(lerp(0.60, 0.82, strata), 0.35, vein * 0.65) + n2 * 0.04, 0, 1),
+        b: clamp(lerp(lerp(0.58, 0.78, strata), 0.34, vein * 0.65) + n2 * 0.04, 0, 1),
+        roughness: lerp(0.56, 0.28, vein),
+        metalness: 0.05,
+        emissive: 0.0,
+      };
+    }
+
     case 'citrus-lemon':
     case 'citrus-lime': {
       const isLime = style === 'citrus-lime';
@@ -1146,6 +1386,10 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
   const finalAvgSkinRgb = avgSkinCount > 0
     ? [avgSkinR / avgSkinCount, avgSkinG / avgSkinCount, avgSkinB / avgSkinCount]
     : avgSkinRgb;
+  const skinLuma =
+    0.2126 * finalAvgSkinRgb[0] +
+    0.7152 * finalAvgSkinRgb[1] +
+    0.0722 * finalAvgSkinRgb[2];
 
   const mergedGeo = new THREE.BufferGeometry();
   mergedGeo.setAttribute('position', new THREE.BufferAttribute(outPos, 3));
@@ -1179,7 +1423,7 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
 
   // Voxelize 100% SOLID interior!
   const voxel = voxelizeMeshSolid(outPos, bounds, 96, 72, 80);
-  const interiorStyle = meta.interiorStyle || 'cake-rainbow';
+  const interiorStyle = meta.interiorStyle || 'wood-grain';
   const soundProfile = meta.soundProfile || 'culinary';
 
   // Optional custom AI interior evaluator (safe sandboxed pure function if provided)
@@ -1210,9 +1454,13 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
     gridRes: { x: 96, y: 72, z: 80 },
     solidRatio: voxel.solidRatio,
     vertexCount: totalVerts,
+    surfaceColorStats: {
+      rgb: finalAvgSkinRgb,
+      luma: Number(skinLuma.toFixed(4)),
+    },
     physics: {
-      restitution: soundProfile === 'crystal' || soundProfile === 'metal' || soundProfile === 'tech' ? 0.28 : 0.16,
-      friction: soundProfile === 'crystal' || soundProfile === 'metal' ? 0.38 : 0.62,
+      restitution: soundProfile === 'crystal' || soundProfile === 'metal' || soundProfile === 'tech' || soundProfile === 'ceramic' || soundProfile === 'shell' ? 0.28 : 0.16,
+      friction: soundProfile === 'crystal' || soundProfile === 'metal' || soundProfile === 'ceramic' ? 0.38 : 0.62,
       cohesion: soundProfile === 'crystal' || soundProfile === 'metal' ? 0.50 : 0.72,
       density: soundProfile === 'metal' ? 4.5 : 1.3,
       soundProfile,
