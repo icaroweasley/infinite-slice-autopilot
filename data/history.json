@@ -8290,6 +8290,75 @@
           "url": "https://www.youtube.com/shorts/mrOfEFQ59DU"
         }
       }
+    },
+    {
+      "id": "slice-1796617514270",
+      "createdAt": "2026-12-07T04:25:14.270Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:mk-golf-low-poly-2u4e9d0aept",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.6043,
+      "slug": "3d-poly-mk-golf-low-poly-2u4e9d0aept",
+      "name": "MK Golf",
+      "englishName": "MK Golf",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Rose pink marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "MK Golf [hf:poly:mk-golf-low-poly-2u4e9d0aept | interior=amethyst-crystal] | blade=Copper-forged serrated precision saw | board=Rose pink marble slab with gold veins | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 21089026,
+      "durationSec": 14.283,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-mk-golf-low-poly-2u4e9d0-warm-fluted-wood-japanese-minima-2026-12-07T03-54-51.mp4",
+      "caption": "Wait until you see what's inside this MK Golf at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-07T04:26:40.889Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871623700684267",
+        "mediaId": "17997485898093358",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871623700684267",
+        "cdnUrl": null,
+        "firstCommentId": "17872978269658262",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17971999872210206",
+          "creationId": "17871623751684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1191880446528630",
+          "postId": "122111477997557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1191880446528630/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1138279632328202",
+          "postId": "1741672400864660"
+        },
+        "caption": "Wait until you see what's inside this MK Golf at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "npKv-V3JYwg",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/npKv-V3JYwg"
+        }
+      }
     }
   ]
 }
