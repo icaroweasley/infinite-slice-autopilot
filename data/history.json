@@ -8359,6 +8359,75 @@
           "url": "https://www.youtube.com/shorts/npKv-V3JYwg"
         }
       }
+    },
+    {
+      "id": "slice-1796619044898",
+      "createdAt": "2026-12-07T04:50:44.898Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:a-plate-of-potions-11frtdtnbrc",
+      "interiorStyle": "cake-rainbow",
+      "solidRatio": 0.1156,
+      "slug": "3d-poly-a-plate-of-potions-11frtdtnbrc",
+      "name": "A Plate Of Potions",
+      "englishName": "A Plate Of Potions",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and coral sunset epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "A Plate Of Potions [hf:poly:a-plate-of-potions-11frtdtnbrc | interior=cake-rainbow] | blade=Neon purple plasma lightsaber | board=Walnut wood and coral sunset epoxy resin river board | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 4935884,
+      "durationSec": 14.3,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-a-plate-of-potions-11frt-warm-terracotta-sunset-plaster-a-2026-12-07T04-28-40.mp4",
+      "caption": "Wait until you see what's inside this A Plate Of Potions at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-07T04:52:09.632Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871627234684267",
+        "mediaId": "18083503055406537",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871627234684267",
+        "cdnUrl": null,
+        "firstCommentId": "18125097034981075",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18125248769471750",
+          "creationId": "17871627333684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1439240289281232",
+          "postId": "122111486307557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1439240289281232/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1564828028893470",
+          "postId": "1210246328340129"
+        },
+        "caption": "Wait until you see what's inside this A Plate Of Potions at 1,000 cuts 😳🔪\n\nDrop 1 object below — top comment gets sliced tomorrow 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "AlhB-9wgLk4",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/AlhB-9wgLk4"
+        }
+      }
     }
   ]
 }
