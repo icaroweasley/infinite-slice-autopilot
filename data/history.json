@@ -9339,6 +9339,75 @@
           "url": "https://www.youtube.com/shorts/VjGFV9jpeL8"
         }
       }
+    },
+    {
+      "id": "slice-1796751222260",
+      "createdAt": "2026-12-08T17:33:42.260Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/fries",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.3263,
+      "slug": "3d-kenney-food-kit-fries",
+      "name": "Fries",
+      "englishName": "Fries",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Fries [hf:kenney:food-kit/fries | interior=stone-mineral] | blade=1000C glowing red-hot chef knife | board=Deep emerald matte mineral slate slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 12694123,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-fries-amalfi-lemon-yellow-sunny-medite-2026-12-08T17-17-07.mp4",
+      "caption": "Rate this 1,000-cut Fries crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-08T17:35:18.109Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871972405684267",
+        "mediaId": "18144048019785481",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871972405684267",
+        "cdnUrl": null,
+        "firstCommentId": "18094623533235371",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17887018953533586",
+          "creationId": "17871972435684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2567741103703072",
+          "postId": "122112282483557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2567741103703072/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1466836118341102",
+          "postId": "1205017358702195"
+        },
+        "caption": "Rate this 1,000-cut Fries crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "x7niGai3Hhg",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/x7niGai3Hhg"
+        }
+      }
     }
   ]
 }
