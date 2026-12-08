@@ -8704,6 +8704,75 @@
           "url": "https://www.youtube.com/shorts/kAhcT9KMZog"
         }
       }
+    },
+    {
+      "id": "slice-1796704621415",
+      "createdAt": "2026-12-08T04:37:01.415Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "direct-glb",
+      "modelAssetId": "os3a:pm-towers/Colony_Egg_Art",
+      "interiorStyle": "egg-yolk",
+      "solidRatio": 0.5636,
+      "slug": "3d-os3a-colony-egg-art",
+      "name": "Colony Egg Art",
+      "englishName": "Colony Egg Art",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "conceptSummary": "Colony Egg Art [direct-glb:os3a:pm-towers/Colony_Egg_Art | interior=egg-yolk] | blade=Cyan ice plasma lightsaber | board=White Carrara travertine stone slab with mineral clouds | studio=Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 11495179,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-os3a-colony-egg-art-turquoise-coastal-spa-hex-mosaic-2026-12-08T04-17-48.mp4",
+      "caption": "Wait until you see the inside of this Colony Egg Art at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-08T04:38:32.364Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871845601684267",
+        "mediaId": "18113925380249290",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871845601684267",
+        "cdnUrl": null,
+        "firstCommentId": "17959497159032930",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17994735633086692",
+          "creationId": "17871845619684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1860844318395678",
+          "postId": "122111979465557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1860844318395678/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1577359031118171",
+          "postId": "1947171002912648"
+        },
+        "caption": "Wait until you see the inside of this Colony Egg Art at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "L_sbhsEgwCk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/L_sbhsEgwCk"
+        }
+      }
     }
   ]
 }
