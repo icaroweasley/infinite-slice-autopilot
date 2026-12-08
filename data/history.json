@@ -8635,6 +8635,75 @@
           "url": "https://www.youtube.com/shorts/st_LZcp5lME"
         }
       }
+    },
+    {
+      "id": "slice-1796703181415",
+      "createdAt": "2026-12-08T04:13:01.415Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:work-cappuccino-4uyuuqgx-xq",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0622,
+      "slug": "3d-poly-work-cappuccino-4uyuuqgx-xq",
+      "name": "Work Cappuccino",
+      "englishName": "Work Cappuccino",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut and cherry end-grain butcher block board",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Work Cappuccino [hf:poly:work-cappuccino-4uyuuqgx-xq | interior=stone-mineral] | blade=Brushed titanium santoku knife with coral handle | board=Walnut and cherry end-grain butcher block board | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 3066448,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-work-cappuccino-4uyuuqgx-deep-midnight-navy-luxury-hex-mo-2026-12-08T03-50-58.mp4",
+      "caption": "Did you guess what's inside this Work Cappuccino before 1,000 cuts? 👀🔪\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-08T04:14:48.612Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871842589684267",
+        "mediaId": "17919832599544913",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871842589684267",
+        "cdnUrl": null,
+        "firstCommentId": "18655754482008861",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18031424081870667",
+          "creationId": "17871842628684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2570686890107111",
+          "postId": "122111972355557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2570686890107111/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1192247276556270",
+          "postId": "1206108888648667"
+        },
+        "caption": "Did you guess what's inside this Work Cappuccino before 1,000 cuts? 👀🔪\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "kAhcT9KMZog",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/kAhcT9KMZog"
+        }
+      }
     }
   ]
 }
