@@ -8773,6 +8773,503 @@
           "url": "https://www.youtube.com/shorts/L_sbhsEgwCk"
         }
       }
+    },
+    {
+      "id": "slice-1796714283265",
+      "createdAt": "2026-12-08T07:18:03.265Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:hi-fi-stereo-3n5cuydn30g",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.3063,
+      "slug": "3d-poly-hi-fi-stereo-3n5cuydn30g",
+      "name": "Hi Fi Stereo",
+      "englishName": "Hi Fi Stereo",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald jade stone slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 10545555,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.264Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283269",
+      "createdAt": "2026-12-08T07:18:03.269Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:garlic-0obkpr0buea",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2894,
+      "slug": "3d-poly-garlic-0obkpr0buea",
+      "name": "Garlic",
+      "englishName": "Garlic",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Rose pink marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 11925589,
+      "durationSec": 57.35,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.268Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283273",
+      "createdAt": "2026-12-08T07:18:03.273Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:ramen-1px8-9woh-a",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2177,
+      "slug": "3d-poly-ramen-1px8-9woh-a",
+      "name": "Ramen",
+      "englishName": "Ramen",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and coral sunset epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6631899,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.272Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283276",
+      "createdAt": "2026-12-08T07:18:03.276Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:popcorn-cart-1t9untmohmj",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.1515,
+      "slug": "3d-poly-popcorn-cart-1t9untmohmj",
+      "name": "Popcorn Cart",
+      "englishName": "Popcorn Cart",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "Warm honey oak wood butcher block",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6370182,
+      "durationSec": 57.366667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.275Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283278",
+      "createdAt": "2026-12-08T07:18:03.278Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:toast-9exqr9v7lnh",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.173,
+      "slug": "3d-poly-toast-9exqr9v7lnh",
+      "name": "Toast",
+      "englishName": "Toast",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6193190,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.277Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283281",
+      "createdAt": "2026-12-08T07:18:03.281Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/barrel",
+      "interiorStyle": "wood-hollow",
+      "solidRatio": 0.3872,
+      "slug": "3d-kenney-food-kit-barrel",
+      "name": "Barrel",
+      "englishName": "Barrel",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 8665945,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.280Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283284",
+      "createdAt": "2026-12-08T07:18:03.284Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:coaster-kit/stall-food",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.3296,
+      "slug": "3d-kenney-coaster-kit-stall-food",
+      "name": "Stall Food",
+      "englishName": "Stall Food",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and turquoise epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 13793960,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.283Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283287",
+      "createdAt": "2026-12-08T07:18:03.287Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:ring-pop-3ni4bfpmnwj",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2259,
+      "slug": "3d-poly-ring-pop-3ni4bfpmnwj",
+      "name": "Ring Pop",
+      "englishName": "Ring Pop",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted lavender glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 9665164,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.285Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283289",
+      "createdAt": "2026-12-08T07:18:03.289Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:robocat-d78wyewcmtc",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.122,
+      "slug": "3d-poly-robocat-d78wyewcmtc",
+      "name": "Robocat",
+      "englishName": "Robocat",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep navy indigo marble slab with silver veins",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 5186160,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.288Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283292",
+      "createdAt": "2026-12-08T07:18:03.292Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:schlepper-ecqa1uorf00",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1685,
+      "slug": "3d-poly-schlepper-ecqa1uorf00",
+      "name": "Schlepper",
+      "englishName": "Schlepper",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6567896,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.291Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796714283294",
+      "createdAt": "2026-12-08T07:18:03.294Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep8",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:salt-and-pepper-shaker-d7n1dx-y1r1",
+      "interiorStyle": "tomato-berry",
+      "solidRatio": 0.5035,
+      "slug": "3d-poly-salt-and-pepper-shaker-d7n1dx-y1",
+      "name": "Salt And Pepper Shaker",
+      "englishName": "Salt And Pepper Shaker",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural green Japanese bamboo cutting board",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 19146686,
+      "durationSec": 58.633333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-08T07:18:03.293Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "longform-ep8-1796714283297",
+      "createdAt": "2026-12-08T07:18:03.297Z",
+      "publishedAt": "2026-12-08T07:18:03.297Z",
+      "status": "published",
+      "format": "youtube-longform",
+      "episodeNumber": 8,
+      "englishName": "Slicing Hi Fi Stereo, Garlic & 9 More! 10 Min 60 FPS ASMR #8",
+      "objectCount": 11,
+      "durationSec": 635,
+      "durationFormatted": "10:35",
+      "totalCubes": 104692226,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "qr_NqYhjx4c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=qr_NqYhjx4c",
+          "thumbnailSet": true
+        }
+      }
     }
   ]
 }
