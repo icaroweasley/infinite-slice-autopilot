@@ -9408,6 +9408,75 @@
           "url": "https://www.youtube.com/shorts/x7niGai3Hhg"
         }
       }
+    },
+    {
+      "id": "slice-1796769888150",
+      "createdAt": "2026-12-08T22:44:48.150Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/salad",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.494,
+      "slug": "3d-kenney-food-kit-salad",
+      "name": "Salad",
+      "englishName": "Salad",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Charcoal matte slate stone with rose-gold flecks",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Salad [hf:kenney:food-kit/salad | interior=stone-mineral] | blade=Emerald green plasma lightsaber | board=Charcoal matte slate stone with rose-gold flecks | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 16395418,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-salad-warm-terracotta-sunset-plaster-a-2026-12-08T22-11-45.mp4",
+      "caption": "Rate this 1,000-cut Salad crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-08T22:46:23.884Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872017951684267",
+        "mediaId": "18137296060843484",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872017951684267",
+        "cdnUrl": null,
+        "firstCommentId": "17912445348333247",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18177289774460081",
+          "creationId": "17872018104684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "997638526664503",
+          "postId": "122112382257557835",
+          "permalinkUrl": "https://www.facebook.com/reel/997638526664503/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "30111757155116961",
+          "postId": "2261458771415555"
+        },
+        "caption": "Rate this 1,000-cut Salad crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "tC87U8pH7ng",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/tC87U8pH7ng"
+        }
+      }
     }
   ]
 }
