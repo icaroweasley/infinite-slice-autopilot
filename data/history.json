@@ -9270,6 +9270,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796726494661",
+      "createdAt": "2026-12-08T10:41:34.661Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/pan",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2644,
+      "slug": "3d-kenney-food-kit-pan",
+      "name": "Pan",
+      "englishName": "Pan",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Honey oak amber herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "Pan [hf:kenney:food-kit/pan | interior=stone-mineral] | blade=Mirror-polished Japanese chef knife with dark walnut handle | board=Honey oak amber herringbone parquet cutting board | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 6368925,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-pan-pastel-blush-pink-parisian-patis-2026-12-08T10-19-01.mp4",
+      "caption": "10 → 1,000 cuts on a Pan = 6.4M micro-cubes 🤯🔊\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-08T10:43:22.488Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17871890550684267",
+        "mediaId": "17902500342395235",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17871890550684267",
+        "cdnUrl": null,
+        "firstCommentId": "18450368956183361",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17890266570503453",
+          "creationId": "17871890658684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2259552117936667",
+          "postId": "122112097299557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2259552117936667/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1486088990279093",
+          "postId": "1469032201431891"
+        },
+        "caption": "10 → 1,000 cuts on a Pan = 6.4M micro-cubes 🤯🔊\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "VjGFV9jpeL8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/VjGFV9jpeL8"
+        }
+      }
     }
   ]
 }
