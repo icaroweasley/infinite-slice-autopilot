@@ -10267,6 +10267,75 @@
           "url": "https://www.youtube.com/shorts/FZ9FH_JwR0U"
         }
       }
+    },
+    {
+      "id": "slice-1796834718751",
+      "createdAt": "2026-12-09T16:45:18.751Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/eggplant",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.4282,
+      "slug": "3d-kenney-food-kit-eggplant",
+      "name": "Eggplant",
+      "englishName": "Eggplant",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Terracotta and warm cream ceramic checkerboard board",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "Eggplant [hf:kenney:food-kit/eggplant | interior=stone-mineral] | blade=Mint frosted crystal butcher cleaver | board=Terracotta and warm cream ceramic checkerboard board | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 14322502,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-eggplant-pastel-blush-pink-parisian-patis-2026-12-09T16-18-19.mp4",
+      "caption": "Wait until you see the inside of this Eggplant at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-09T16:46:54.128Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872188618684267",
+        "mediaId": "18136336462688279",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872188618684267",
+        "cdnUrl": null,
+        "firstCommentId": "18132849398493608",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18139384681709390",
+          "creationId": "17872188750684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "29504929232495365",
+          "postId": "122112790071557835",
+          "permalinkUrl": "https://www.facebook.com/reel/29504929232495365/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1539797158012837",
+          "postId": "1858581972044575"
+        },
+        "caption": "Wait until you see the inside of this Eggplant at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "NK4uLWsjkoY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/NK4uLWsjkoY"
+        }
+      }
     }
   ]
 }
