@@ -10129,6 +10129,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796812974095",
+      "createdAt": "2026-12-09T10:42:54.095Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/pie",
+      "interiorStyle": "croissant-pastry",
+      "solidRatio": 0.4907,
+      "slug": "3d-kenney-food-kit-pie",
+      "name": "Pie",
+      "englishName": "Pie",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Royal cobalt ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Pie [hf:kenney:food-kit/pie | interior=croissant-pastry] | blade=Chrome steel pastry scraper blade | board=Royal cobalt ceramic checkerboard tile cutting board | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 8967551,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-pie-warm-terracotta-sunset-plaster-a-2026-12-09T10-15-14.mp4",
+      "caption": "Wait until you see the inside of this Pie at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-09T10:44:28.246Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872108011684267",
+        "mediaId": "18121194707586230",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872108011684267",
+        "cdnUrl": null,
+        "firstCommentId": "17900628327615540",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18208017043342934",
+          "creationId": "17872108104684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4501223910188284",
+          "postId": "122112603735557835",
+          "permalinkUrl": "https://www.facebook.com/reel/4501223910188284/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1082261868162093",
+          "postId": "29392521813701989"
+        },
+        "caption": "Wait until you see the inside of this Pie at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "YzwsuFL6IKs",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/YzwsuFL6IKs"
+        }
+      }
     }
   ]
 }
