@@ -10198,6 +10198,75 @@
           "url": "https://www.youtube.com/shorts/YzwsuFL6IKs"
         }
       }
+    },
+    {
+      "id": "slice-1796831683762",
+      "createdAt": "2026-12-09T15:54:43.762Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/pan-stew",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2737,
+      "slug": "3d-kenney-food-kit-pan-stew",
+      "name": "Pan Stew",
+      "englishName": "Pan Stew",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Pan Stew [hf:kenney:food-kit/pan-stew | interior=stone-mineral] | blade=Neon purple plasma lightsaber | board=Black obsidian terrazzo stone slab with gold chips | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 6593106,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-pan-stew-warm-fluted-wood-japanese-minima-2026-12-09T15-36-34.mp4",
+      "caption": "Wait until you see the inside of this Pan Stew at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-09T15:56:04.761Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872177983684267",
+        "mediaId": "18141660001642946",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872177983684267",
+        "cdnUrl": null,
+        "firstCommentId": "18107401028342361",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17879848137587356",
+          "creationId": "17872178019684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2996467824032613",
+          "postId": "122112768495557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2996467824032613/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1172690591771996",
+          "postId": "4804305766467600"
+        },
+        "caption": "Wait until you see the inside of this Pan Stew at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "FZ9FH_JwR0U",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/FZ9FH_JwR0U"
+        }
+      }
     }
   ]
 }
