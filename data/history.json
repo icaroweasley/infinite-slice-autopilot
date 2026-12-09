@@ -10336,6 +10336,75 @@
           "url": "https://www.youtube.com/shorts/NK4uLWsjkoY"
         }
       }
+    },
+    {
+      "id": "slice-1796855442697",
+      "createdAt": "2026-12-09T22:30:42.697Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "quat:animatedalien/Alien",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0907,
+      "slug": "3d-quat-animatedalien-alien",
+      "name": "Alien",
+      "englishName": "Alien",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural golden Japanese striped bamboo board",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Alien [hf:quat:animatedalien/Alien | interior=anatomy-bones] | blade=Translucent sapphire diamond crystal blade | board=Natural golden Japanese striped bamboo board | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 4403517,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-quat-animatedalien-alien-deep-midnight-navy-luxury-hex-mo-2026-12-09T22-10-59.mp4",
+      "caption": "Rate this 1,000-cut Alien crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-09T22:32:15.287Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872238097684267",
+        "mediaId": "18043544717902344",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872238097684267",
+        "cdnUrl": null,
+        "firstCommentId": "18038101118854718",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18043043504893788",
+          "creationId": "17872238139684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1629511628458625",
+          "postId": "122112904017557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1629511628458625/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1156034083817371",
+          "postId": "1205819042102252"
+        },
+        "caption": "Rate this 1,000-cut Alien crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "ylUlmSDee9s",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/ylUlmSDee9s"
+        }
+      }
     }
   ]
 }
