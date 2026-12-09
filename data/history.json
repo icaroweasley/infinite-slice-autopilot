@@ -9477,6 +9477,75 @@
           "url": "https://www.youtube.com/shorts/tC87U8pH7ng"
         }
       }
+    },
+    {
+      "id": "slice-1796790761506",
+      "createdAt": "2026-12-09T04:32:41.506Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/meat-ribs",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.4327,
+      "slug": "3d-kenney-food-kit-meat-ribs",
+      "name": "Meat Ribs",
+      "englishName": "Meat Ribs",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Meat Ribs [hf:kenney:food-kit/meat-ribs | interior=stone-mineral] | blade=Luxury metallic black credit card with gold chip | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 7035130,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-meat-ribs-deep-midnight-navy-luxury-hex-mo-2026-12-09T04-10-12.mp4",
+      "caption": "10 → 1,000 cuts on a Meat Ribs = 7.0M micro-cubes 🤯🔊\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-09T04:34:23.858Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872056210684267",
+        "mediaId": "17995770825116715",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872056210684267",
+        "cdnUrl": null,
+        "firstCommentId": "18218335255364510",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18135549313689660",
+          "creationId": "17872056270684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "30009671308721482",
+          "postId": "122112473325557835",
+          "permalinkUrl": "https://www.facebook.com/reel/30009671308721482/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1891594968509282",
+          "postId": "30035663769454508"
+        },
+        "caption": "10 → 1,000 cuts on a Meat Ribs = 7.0M micro-cubes 🤯🔊\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "zO_8IfVxJo4",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/zO_8IfVxJo4"
+        }
+      }
     }
   ]
 }
