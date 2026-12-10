@@ -11152,6 +11152,75 @@
           "url": "https://www.youtube.com/shorts/NfsTwuQWYwk"
         }
       }
+    },
+    {
+      "id": "slice-1796941518757",
+      "createdAt": "2026-12-10T22:25:18.757Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/styrofoam-dinner",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0954,
+      "slug": "3d-kenney-food-kit-styrofoam-dinner",
+      "name": "Styrofoam Dinner",
+      "englishName": "Styrofoam Dinner",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "Honey oak amber herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Styrofoam Dinner [hf:kenney:food-kit/styrofoam-dinner | interior=stone-mineral] | blade=Ruby red glowing plasma katana | board=Honey oak amber herringbone parquet cutting board | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 3747099,
+      "durationSec": 14.467,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-styrofoam-din-warm-fluted-wood-japanese-minima-2026-12-10T22-10-53.mp4",
+      "caption": "Did you guess what's inside this Styrofoam Dinner before 1,000 cuts? 👀🔪\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-10T22:27:17.478Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872475442684267",
+        "mediaId": "18165472498506817",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872475442684267",
+        "cdnUrl": null,
+        "firstCommentId": "17888582400652356",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18117858707362371",
+          "creationId": "17872475535684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1608465494648152",
+          "postId": "122113339743557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1608465494648152/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1678472930623817",
+          "postId": "1036961909452989"
+        },
+        "caption": "Did you guess what's inside this Styrofoam Dinner before 1,000 cuts? 👀🔪\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "mp3Ee_x2CuQ",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/mp3Ee_x2CuQ"
+        }
+      }
     }
   ]
 }
