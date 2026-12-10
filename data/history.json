@@ -10474,6 +10474,546 @@
           "url": "https://www.youtube.com/shorts/Hp7iCSmCwf0"
         }
       }
+    },
+    {
+      "id": "slice-1796890558939",
+      "createdAt": "2026-12-10T08:15:58.939Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/knife-block",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1644,
+      "slug": "3d-kenney-food-kit-knife-block",
+      "name": "Knife Block",
+      "englishName": "Knife Block",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Rose pink marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6709251,
+      "durationSec": 57.35,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.937Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558943",
+      "createdAt": "2026-12-10T08:15:58.943Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/turkey",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.3011,
+      "slug": "3d-kenney-food-kit-turkey",
+      "name": "Turkey",
+      "englishName": "Turkey",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald jade stone slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 9776890,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.942Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558947",
+      "createdAt": "2026-12-10T08:15:58.947Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:gum-drops-1fbcmln8ml5",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.3443,
+      "slug": "3d-poly-gum-drops-1fbcmln8ml5",
+      "name": "Gum Drops",
+      "englishName": "Gum Drops",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted lavender glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 10007061,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.946Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558950",
+      "createdAt": "2026-12-10T08:15:58.950Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/can-open",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.5499,
+      "slug": "3d-kenney-food-kit-can-open",
+      "name": "Can Open",
+      "englishName": "Can Open",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural green Japanese bamboo cutting board",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 20215231,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.949Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558953",
+      "createdAt": "2026-12-10T08:15:58.953Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/tajine-lid",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1973,
+      "slug": "3d-kenney-food-kit-tajine-lid",
+      "name": "Tajine Lid",
+      "englishName": "Tajine Lid",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 7399377,
+      "durationSec": 57.3,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.951Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558956",
+      "createdAt": "2026-12-10T08:15:58.956Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/frappe",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.4152,
+      "slug": "3d-kenney-food-kit-frappe",
+      "name": "Frappe",
+      "englishName": "Frappe",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Coral peach ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 14177841,
+      "durationSec": 57.3,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.954Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558959",
+      "createdAt": "2026-12-10T08:15:58.959Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/pot",
+      "interiorStyle": "ceramic-hollow",
+      "solidRatio": 0.2264,
+      "slug": "3d-kenney-food-kit-pot",
+      "name": "Pot",
+      "englishName": "Pot",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic Michelin slab",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 2423514,
+      "durationSec": 57.3,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.958Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558962",
+      "createdAt": "2026-12-10T08:15:58.962Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/mincemeat-pie",
+      "interiorStyle": "croissant-pastry",
+      "solidRatio": 0.6205,
+      "slug": "3d-kenney-food-kit-mincemeat-pie",
+      "name": "Mincemeat Pie",
+      "englishName": "Mincemeat Pie",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black volcanic stone with glowing orange magma veins",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 15655837,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.960Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558964",
+      "createdAt": "2026-12-10T08:15:58.964Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/peanut-butter",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.7191,
+      "slug": "3d-kenney-food-kit-peanut-butter",
+      "name": "Peanut Butter",
+      "englishName": "Peanut Butter",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut wood and turquoise epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 27016507,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.963Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558967",
+      "createdAt": "2026-12-10T08:15:58.967Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:blue-lollipop-cp-dxcoqsha",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1592,
+      "slug": "3d-poly-blue-lollipop-cp-dxcoqsha",
+      "name": "Blue Lollipop",
+      "englishName": "Blue Lollipop",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep navy indigo marble slab with silver veins",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4902748,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.966Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558970",
+      "createdAt": "2026-12-10T08:15:58.970Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:rabbit-dyebdjxhdwp",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.2393,
+      "slug": "3d-poly-rabbit-dyebdjxhdwp",
+      "name": "Rabbit",
+      "englishName": "Rabbit",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sky blue pastel ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 9237787,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.969Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1796890558973",
+      "createdAt": "2026-12-10T08:15:58.973Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep10",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/fish",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1466,
+      "slug": "3d-kenney-food-kit-fish",
+      "name": "Fish",
+      "englishName": "Fish",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 5257080,
+      "durationSec": 58.633333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-10T08:15:58.972Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "longform-ep10-1796890558976",
+      "createdAt": "2026-12-10T08:15:58.976Z",
+      "publishedAt": "2026-12-10T08:15:58.976Z",
+      "status": "published",
+      "format": "youtube-longform",
+      "episodeNumber": 10,
+      "englishName": "I Cut 12 Objects 12,000 Times (Oddly Satisfying 3D ASMR) #10",
+      "objectCount": 12,
+      "durationSec": 692.2,
+      "durationFormatted": "11:32",
+      "totalCubes": 132779124,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "bt17CvMstUE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=bt17CvMstUE",
+          "thumbnailSet": true
+        }
+      }
     }
   ]
 }
