@@ -11014,6 +11014,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1796898141471",
+      "createdAt": "2026-12-10T10:22:21.471Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:rocket-ship-42pqqeaxb-p",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.1708,
+      "slug": "3d-poly-rocket-ship-42pqqeaxb-p",
+      "name": "Rocket Ship",
+      "englishName": "Rocket Ship",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut and cherry end-grain butcher block board",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "conceptSummary": "Rocket Ship [hf:poly:rocket-ship-42pqqeaxb-p | interior=mech-steel] | blade=Brushed titanium santoku knife with coral handle | board=Walnut and cherry end-grain butcher block board | studio=Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 5683868,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-rocket-ship-42pqqeaxb-p-soft-sky-blue-scandinavian-tile--2026-12-10T10-10-05.mp4",
+      "caption": "Did you guess what's inside this Rocket Ship before 1,000 cuts? 👀🔪\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-10T10:23:47.431Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872329546684267",
+        "mediaId": "18018071963760604",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872329546684267",
+        "cdnUrl": null,
+        "firstCommentId": "18053237768818553",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18124832221958418",
+          "creationId": "17872329714684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1181859951161136",
+          "postId": "122113109391557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1181859951161136/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1135216715790523",
+          "postId": "2430955474326168"
+        },
+        "caption": "Did you guess what's inside this Rocket Ship before 1,000 cuts? 👀🔪\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "doxoSR_QjNY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/doxoSR_QjNY"
+        }
+      }
     }
   ]
 }
