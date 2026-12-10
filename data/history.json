@@ -11083,6 +11083,75 @@
           "url": "https://www.youtube.com/shorts/doxoSR_QjNY"
         }
       }
+    },
+    {
+      "id": "slice-1796920668733",
+      "createdAt": "2026-12-10T16:37:48.733Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/chinese",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1603,
+      "slug": "3d-kenney-food-kit-chinese",
+      "name": "Chinese",
+      "englishName": "Chinese",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Chinese [hf:kenney:food-kit/chinese | interior=stone-mineral] | blade=Emerald green plasma lightsaber | board=White Carrara travertine stone slab with mineral clouds | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 6895857,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-chinese-warm-terracotta-sunset-plaster-a-2026-12-10T16-09-38.mp4",
+      "caption": "10 → 1,000 cuts on a Chinese = 6.9M micro-cubes 🤯🔊\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-10T16:39:16.442Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872402950684267",
+        "mediaId": "18499816720128986",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872402950684267",
+        "cdnUrl": null,
+        "firstCommentId": "17992791152877614",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17965638092998702",
+          "creationId": "17872402983684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1895605791865526",
+          "postId": "122113236417557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1895605791865526/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1161872940003474",
+          "postId": "4569113346750921"
+        },
+        "caption": "10 → 1,000 cuts on a Chinese = 6.9M micro-cubes 🤯🔊\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "NfsTwuQWYwk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/NfsTwuQWYwk"
+        }
+      }
     }
   ]
 }
