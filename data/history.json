@@ -10405,6 +10405,75 @@
           "url": "https://www.youtube.com/shorts/ylUlmSDee9s"
         }
       }
+    },
+    {
+      "id": "slice-1796877254230",
+      "createdAt": "2026-12-10T04:34:14.230Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/whole-ham",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2386,
+      "slug": "3d-kenney-food-kit-whole-ham",
+      "name": "Whole Ham",
+      "englishName": "Whole Ham",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Burgundy mahogany herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "conceptSummary": "Whole Ham [hf:kenney:food-kit/whole-ham | interior=stone-mineral] | blade=Luxury metallic black credit card with gold chip | board=Burgundy mahogany herringbone parquet cutting board | studio=Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 10108460,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-whole-ham-mint-sage-nordic-daylight-cerami-2026-12-10T04-11-38.mp4",
+      "caption": "Rate this 1,000-cut Whole Ham crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-10T04:35:50.684Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872285578684267",
+        "mediaId": "18109979290995587",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872285578684267",
+        "cdnUrl": null,
+        "firstCommentId": "17870224845676691",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18042760736893793",
+          "creationId": "17872285707684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1468174334877679",
+          "postId": "122112994395557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1468174334877679/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1179909574455551",
+          "postId": "1189027486896210"
+        },
+        "caption": "Rate this 1,000-cut Whole Ham crunch from 1 to 10! 👇🎧\n\nComment YES if you guessed the inside color, NO if it fooled you! 👀👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Hp7iCSmCwf0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Hp7iCSmCwf0"
+        }
+      }
     }
   ]
 }
