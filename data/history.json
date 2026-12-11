@@ -11787,6 +11787,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797006353956",
+      "createdAt": "2026-12-11T16:25:53.956Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:piano-7u-93vxpoer",
+      "interiorStyle": "wood-hollow",
+      "solidRatio": 0.1112,
+      "slug": "3d-poly-piano-7u-93vxpoer",
+      "name": "Grand Piano",
+      "englishName": "Grand Piano",
+      "cutterId": "custom",
+      "cutterPrompt": "Iridescent rainbow titanium nakiri chef knife with brass bolster",
+      "surfaceId": "custom",
+      "surfacePrompt": "Cobalt blue and ivory white herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Vibrant sunset terracotta orange arched alcove studio with warm spotlighting",
+      "conceptSummary": "Grand Piano [hf:poly:piano-7u-93vxpoer | interior=wood-hollow] | blade=Iridescent rainbow titanium nakiri chef knife with brass bolster | board=Cobalt blue and ivory white herringbone parquet cutting board | studio=Vibrant sunset terracotta orange arched alcove studio with warm spotlighting",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 2936576,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-piano-7u-93vxpoer-vibrant-sunset-terracotta-orange-2026-12-11T16-09-53.mp4",
+      "caption": "Watch 1,000 cuts reveal the inside of this Grand Piano 🎹✨\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-11T16:27:36.858Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872652718684267",
+        "mediaId": "18139829053759979",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872652718684267",
+        "cdnUrl": null,
+        "firstCommentId": "18121164140020676",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18119508833155172",
+          "creationId": "17872653048684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1034884956342314",
+          "postId": "122113640511557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1034884956342314/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1123134494092310",
+          "postId": "1883485682669672"
+        },
+        "caption": "Watch 1,000 cuts reveal the inside of this Grand Piano 🎹✨\n\nComment ONE character or object to slice next — top comment wins! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "dNYQxxq4ZlY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/dNYQxxq4ZlY"
+        }
+      }
     }
   ]
 }
