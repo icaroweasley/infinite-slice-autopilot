@@ -11221,6 +11221,75 @@
           "url": "https://www.youtube.com/shorts/mp3Ee_x2CuQ"
         }
       }
+    },
+    {
+      "id": "slice-1796963512300",
+      "createdAt": "2026-12-11T04:31:52.300Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "kenney:food-kit/can",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.7502,
+      "slug": "3d-kenney-food-kit-can",
+      "name": "Can",
+      "englishName": "Can",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Can [hf:kenney:food-kit/can | interior=stone-mineral] | blade=Chrome steel pastry scraper blade | board=Deep emerald matte mineral slate slab | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 28592260,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-kenney-food-kit-can-emerald-botanical-ceramic-fluted-2026-12-11T04-12-45.mp4",
+      "caption": "Wait until you see the inside of this Can at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-11T04:33:49.391Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872521324684267",
+        "mediaId": "17965020231254158",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872521324684267",
+        "cdnUrl": null,
+        "firstCommentId": "18290726923290886",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18188561431423452",
+          "creationId": "17872521678684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1470310761983473",
+          "postId": "122113408983557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1470310761983473/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1049194861544914",
+          "postId": "2741110699673332"
+        },
+        "caption": "Wait until you see the inside of this Can at 1,000 cuts 🤯🔪\n\nWho should I slice next? Goku, Mario, Shrek, or something crazier? 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "w3X2MeYWDrM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/w3X2MeYWDrM"
+        }
+      }
     }
   ]
 }
