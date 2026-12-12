@@ -11856,6 +11856,75 @@
           "url": "https://www.youtube.com/shorts/dNYQxxq4ZlY"
         }
       }
+    },
+    {
+      "id": "slice-1797061792344",
+      "createdAt": "2026-12-12T07:49:52.344Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:guitar-amp-3fiwjhdj0zf",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.4279,
+      "slug": "3d-poly-guitar-amp-3fiwjhdj0zf",
+      "name": "Vintage Guitar Amp",
+      "englishName": "Vintage Guitar Amp",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing electric violet plasma cleaver with textured carbon fiber hilt",
+      "surfaceId": "custom",
+      "surfacePrompt": "End-grain dark walnut butcher block with brushed brass corner inlays",
+      "envId": "custom",
+      "envPrompt": "Electric cobalt blue arched acoustic studio with dramatic warm overhead spot",
+      "conceptSummary": "Vintage Guitar Amp [hf:poly:guitar-amp-3fiwjhdj0zf | interior=tech-pcb] | blade=Glowing electric violet plasma cleaver with textured carbon fiber hilt | board=End-grain dark walnut butcher block with brushed brass corner inlays | studio=Electric cobalt blue arched acoustic studio with dramatic warm overhead spot",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 17061000,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-guitar-amp-3fiwjhdj0zf-electric-cobalt-blue-arched-acou-2026-12-12T07-17-25.mp4",
+      "caption": "1,000 cuts through a vintage guitar amp reveals pure electronic chaos 🎸⚡\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-12T07:51:28.465Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17872808082684267",
+        "mediaId": "18119064386122829",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17872808082684267",
+        "cdnUrl": null,
+        "firstCommentId": "18118749551166518",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17958634194314635",
+          "creationId": "17872808268684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1674172187777114",
+          "postId": "122113844697557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1674172187777114/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1505170928246288",
+          "postId": "2363600087797074"
+        },
+        "caption": "1,000 cuts through a vintage guitar amp reveals pure electronic chaos 🎸⚡\n\nScale 1–10: how satisfying was that ending? Drop your score 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Iy7HB18k218",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Iy7HB18k218"
+        }
+      }
     }
   ]
 }
