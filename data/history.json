@@ -11925,6 +11925,503 @@
           "url": "https://www.youtube.com/shorts/Iy7HB18k218"
         }
       }
+    },
+    {
+      "id": "slice-1797070012757",
+      "createdAt": "2026-12-12T10:06:52.757Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:parrot-dfnjmlto0pd",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1064,
+      "slug": "3d-poly-parrot-dfnjmlto0pd",
+      "name": "Parrot",
+      "englishName": "Parrot",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Rose pink marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4923423,
+      "durationSec": 57.366667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.755Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012762",
+      "createdAt": "2026-12-12T10:06:52.762Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:thewavevr-home-cave-template-damq9eryd35",
+      "interiorStyle": "ceramic-liquid",
+      "solidRatio": 0.1287,
+      "slug": "3d-poly-thewavevr-home-cave-template-dam",
+      "name": "Wave VR Home Cave Template",
+      "englishName": "Wave VR Home Cave Template",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara marble slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 3398364,
+      "durationSec": 57.283333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.760Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012766",
+      "createdAt": "2026-12-12T10:06:52.766Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:maya2018-isu-9q9kg8tf-ne",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0988,
+      "slug": "3d-poly-maya2018-isu-9q9kg8tf-ne",
+      "name": "【Maya2018】ISU 擬真科學期中作業 海底世界",
+      "englishName": "【Maya2018】ISU 擬真科學期中作業 海底世界",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Warm honey oak wood butcher block",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 3657422,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.764Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012770",
+      "createdAt": "2026-12-12T10:06:52.770Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:stick-of-butter-as9o7yvlvng",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1209,
+      "slug": "3d-poly-stick-of-butter-as9o7yvlvng",
+      "name": "Stick Of Butter",
+      "englishName": "Stick Of Butter",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted lavender glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 3038457,
+      "durationSec": 57.366667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.768Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012773",
+      "createdAt": "2026-12-12T10:06:52.773Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:fish-aeylrummouk",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1694,
+      "slug": "3d-poly-fish-aeylrummouk",
+      "name": "Fish",
+      "englishName": "Fish",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic Michelin slab",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4099729,
+      "durationSec": 57.283333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.772Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012777",
+      "createdAt": "2026-12-12T10:06:52.777Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:raptor-heavy-planetary-crawler-7lanwmdsbuc",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.1878,
+      "slug": "3d-poly-raptor-heavy-planetary-crawler-7",
+      "name": "Raptor Heavy Planetary Crawler",
+      "englishName": "Raptor Heavy Planetary Crawler",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with glow edge",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 7381929,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.775Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012784",
+      "createdAt": "2026-12-12T10:06:52.784Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:shrimp-bjumb8isezx",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1698,
+      "slug": "3d-poly-shrimp-bjumb8isezx",
+      "name": "Shrimp",
+      "englishName": "Shrimp",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6468334,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.782Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012787",
+      "createdAt": "2026-12-12T10:06:52.787Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:bookcase-6p0f-u26ddh",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1637,
+      "slug": "3d-poly-bookcase-6p0f-u26ddh",
+      "name": "Bookcase",
+      "englishName": "Bookcase",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep navy indigo marble slab with silver veins",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6388588,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.786Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012791",
+      "createdAt": "2026-12-12T10:06:52.791Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:bazooka-2iabhrwqkct",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0744,
+      "slug": "3d-poly-bazooka-2iabhrwqkct",
+      "name": "Bazooka",
+      "englishName": "Bazooka",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Coral peach ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 1877267,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.789Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012794",
+      "createdAt": "2026-12-12T10:06:52.794Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "obja:crystal-36ba796c",
+      "interiorStyle": "amethyst-crystal",
+      "solidRatio": 0.1279,
+      "slug": "3d-obja-crystal-36ba796c",
+      "name": "Crystal",
+      "englishName": "Crystal",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald jade stone slab with gold veins",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4457035,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.792Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1797070012797",
+      "createdAt": "2026-12-12T10:06:52.797Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep12",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:lobster-tail-4vpo00rgmnk",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2207,
+      "slug": "3d-poly-lobster-tail-4vpo00rgmnk",
+      "name": "Lobster Tail",
+      "englishName": "Lobster Tail",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6572688,
+      "durationSec": 58.6,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-12T10:06:52.796Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "longform-ep12-1797070012801",
+      "createdAt": "2026-12-12T10:06:52.801Z",
+      "publishedAt": "2026-12-12T10:06:52.801Z",
+      "status": "published",
+      "format": "youtube-longform",
+      "episodeNumber": 12,
+      "englishName": "How Many Cuts to Turn 11 Objects Into Dust? (10 Min 60 FPS ASMR) #12",
+      "objectCount": 11,
+      "durationSec": 634.9,
+      "durationFormatted": "10:34",
+      "totalCubes": 52263236,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "PuTxHy0Wa6M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=PuTxHy0Wa6M",
+          "thumbnailSet": true
+        }
+      }
     }
   ]
 }
