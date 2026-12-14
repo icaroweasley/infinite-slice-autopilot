@@ -69,18 +69,18 @@ export function buildEnglishCaption(manifest, config) {
 
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   const hooks = [
-    `Did you guess what's inside ${aAn ? 'this ' : ''}${objName} before 1,000 cuts? 👀🔪`,
-    `Rate this 1,000-cut ${objName} crunch from 1 to 10! 👇🎧`,
-    `Wait until you see the inside of ${aAn ? 'this ' : ''}${objName} at ${maxCuts} cuts 🤯🔪`,
+    `Did you guess what's inside ${aAn ? 'this ' : ''}${objName} before 0:04? 👀🔪`,
+    `Wait… did it actually hit 1,000 cuts or 999 on ${aAn ? 'this ' : ''}${objName}? 🤯🎧`,
+    `LIKE if ${aAn ? 'this ' : ''}${objName} fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇`,
     `10 → ${maxCuts} cuts on ${aAnPhrase} = ${compactCubes} micro-cubes 🤯🔊`,
   ];
   const hook = hooks[hash % hooks.length];
 
   const ctas = [
-    `Comment ONE character or object to slice next — top comment wins! 👇`,
-    `Scale 1–10: how satisfying was that ending? Drop your score 👇`,
-    `Comment YES if you guessed the inside color, NO if it fooled you! 👀👇`,
-    `Who should I slice next? Goku, Mario, Shrek, or something crazier? 👇`,
+    `Repost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇`,
+    `Comment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️`,
+    `Comment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥`,
+    `Did you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇`,
   ];
   const cta = ctas[(hash + 1) % ctas.length];
 
@@ -119,9 +119,9 @@ export function buildInstagramFirstComment(manifest) {
   const objName = cleanObjectLabel(manifest.englishName || manifest.name || 'this');
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   const prompts = [
-    `Be honest 1–10: how satisfying was that ${objName} crunch? 👇 Also drop who or what I should slice next — top comment wins! 🔪`,
-    `Did you expect what was inside this ${objName}?! 👀 Comment YES or NO, and name the next character/object! 👇✨`,
-    `Reply with ONE thing you want sliced into 1,000 cubes tomorrow! Most liked reply gets rendered next 🎧👇`,
+    `Be honest: did it hit 1,000 cuts or 999?! 👀 Count closely & comment below — top comment picks tomorrow's 3D slice! 👇🔪`,
+    `Did you guess what was inside this ${objName} BEFORE 0:04?! 🤯 Comment YES or NO + repost if that crunch hit 🔁🔥`,
+    `Vote right now 👇 ❤️ LIKE = best 3D crunch this week | 💬 COMMENT = next object/character to slice! 🎧`,
   ];
   return prompts[hash % prompts.length];
 }

@@ -97,6 +97,7 @@ function parseHexColor(norm, fallback) {
   if (norm.includes('indigo') || norm.includes('navy') || norm.includes('marinh') || norm.includes('midnight')) return '#312e81';
   if (norm.includes('azul') || norm.includes('blue') || norm.includes('cobalt') || norm.includes('sapphir')) return '#2563eb';
   if (norm.includes('espress') || norm.includes('cafe') || norm.includes('coffee') || norm.includes('walnut') || norm.includes('nogueir')) return '#5c3a21';
+  if (norm.includes('wood') || norm.includes('madeir') || norm.includes('oak') || norm.includes('carvalh') || norm.includes('timber') || norm.includes('teak')) return '#8f5d34';
   if (norm.includes('branc') || norm.includes('white') || norm.includes('claro') || norm.includes('creme') || norm.includes('cream') || norm.includes('bege') || norm.includes('ivory') || norm.includes('scandinav')) return '#ebe7df';
   if (norm.includes('pret') || norm.includes('black') || norm.includes('escuro') || norm.includes('obsidian') || norm.includes('charcoal') || norm.includes('volcan')) return '#14171f';
   // Deterministic unique hue for any other custom description so no two prompts ever look identical!
@@ -891,8 +892,12 @@ export class EnvironmentManager {
 
   _setBoardMetrics(hex) {
     const c = new THREE.Color(hex);
-    this.boardBaseRgb = [c.r, c.g, c.b];
-    this.boardLuma = 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+    const srgb = { r: c.r, g: c.g, b: c.b };
+    if (typeof c.getRGB === 'function') {
+      c.getRGB(srgb, THREE.SRGBColorSpace);
+    }
+    this.boardBaseRgb = [srgb.r, srgb.g, srgb.b];
+    this.boardLuma = 0.2126 * srgb.r + 0.7152 * srgb.g + 0.0722 * srgb.b;
   }
 
   /**

@@ -366,8 +366,11 @@ async function main() {
     throw new Error('Cannot run with --publish: IG_ACCESS_TOKEN (or N8N_WEBHOOK_URL / YouTube credentials) is missing!');
   }
 
-  // 2. Fetch ALL guaranteed-fresh, NEVER-REPEATED real CC0 3D models (VIP 70+ + Dynamic Poly Haven 250+)
-  const freshPool = await getFresh3DModelCandidates(antiRepeat, { includeDynamic: true });
+  // 2. Fetch ALL guaranteed-fresh, NEVER-REPEATED real CC0 3D models across all mega sources so QA queue never runs dry!
+  let freshPool = await getFresh3DModelCandidates(antiRepeat, { includeDynamic: true, perSourceLimit: 80 });
+  if (freshPool.length < 40) {
+    freshPool = await getFresh3DModelCandidates(antiRepeat, { includeDynamic: true, scanAllSources: true, perSourceLimit: 80 });
+  }
   if (freshPool.length === 0) {
     throw new Error('Anti-repeat safety stop: 0 unused 3D models left in catalog!');
   }
@@ -402,7 +405,7 @@ async function main() {
     }
   }
 
-  // Build ordered shortlist of up to 12 verified-fresh candidates for Pre-Flight QA Gate (never crash after only 4 tries!)
+  // Build ordered shortlist of up to 28 verified-fresh candidates for Pre-Flight QA Gate (never stall on 12 low-sr items!)
   const candidateQueue = [];
   if (aiDirection?.asset) {
     const rawStyle = VALID_INTERIOR_STYLES.includes(aiDirection.interiorStyle)
@@ -425,7 +428,7 @@ async function main() {
     });
   }
   for (const asset of orderedPool) {
-    if (candidateQueue.length >= 12) break;
+    if (candidateQueue.length >= 28) break;
     if (candidateQueue.some((c) => c.asset.assetId === asset.assetId)) continue;
     candidateQueue.push({
       asset,
@@ -466,7 +469,9 @@ async function main() {
           height: 640,
         });
 
-        // Programmatic solidity & mesh quality gates
+        // Programmatic solidity & mesh quality gates:
+        // First 16 tries insist on ultra-chunky silhouettes (>=0.140 or >=0.10 with >=4500 verts);
+        // After 16 tries, allow clean stylized models down to sr >= 0.112 if Vision QA approves!
         if (qa.consoleErrors.length > 0) {
           throw new Error(`WebGL/Console errors during pre-flight: ${qa.consoleErrors.join('; ')}`);
         }
@@ -475,9 +480,9 @@ async function main() {
         if (vc < 300) {
           throw new Error(`Mesh too simple (${vc} verts < 300)`);
         }
-        // Reject ultra-thin/flat sheets (<0.10 always fail; 0.10-0.145 only allowed for dense sculpted figures/sharks with >=5000 verts!)
-        if (sr < 0.10 || (sr < 0.145 && vc < 5000)) {
-          throw new Error(`Solid voxel ratio too thin/spindly (${sr} with ${vc} verts — only chunky satisfying 3D shapes allowed!)`);
+        const strictMinSr = i < 16 ? 0.142 : 0.112;
+        if (sr < 0.095 || (sr < strictMinSr && vc < 4500)) {
+          throw new Error(`Solid voxel ratio too thin (${sr} < ${strictMinSr} with ${vc} verts)`);
         }
 
         // Optional Gemini Vision QA + 4-Angle Camera-Aimed Front Orientation Selector (always active in GitHub Actions!)
@@ -546,28 +551,28 @@ async function main() {
     const nameUpper = cleanObjName.toUpperCase();
     const objHash = [...cleanObjName].reduce((a, c) => a + c.charCodeAt(0), 0);
 
-    // Unspoiled curiosity & debate hooks matched to realistic anatomy (ONLY use "REAL OR CAKE" for actual desserts!)
+    // Active comment + like + repost triggers proven by account data ("999 vs 1,000 cuts" + before-0:04 bet + Like-vs-Comment split!)
     const isDessertStyle = /^(cake-|croissant-|matcha-)/.test(String(approved.asset.interiorStyle || ''));
     const hookOptions = isDessertStyle
       ? [
-          `IS ${isNamedChar ? '' : 'THIS '}${nameUpper}|REAL OR CAKE? COMMENT 👇`,
-          `WAIT FOR 1,000 CUTS ON|${isNamedChar ? '' : 'THIS '}${nameUpper} 🤯🔪`,
-          `RATE THIS ${nameUpper}|SLICE 1–10 IN COMMENTS 👇`,
+          `IS ${isNamedChar ? '' : 'THIS '}${nameUpper} CAKE? 🍰|LIKE = YES ❤️ | COMMENT = NO 💬`,
+          `WAIT... 999 OR 1,000 CUTS?! 👀|COUNT CLOSELY ON THIS ${nameUpper} 🔪`,
+          `GUESS THE INSIDE LAYER BEFORE 0:04!|COMMENT YOUR GUESS NOW 👇`,
         ]
       : [
-          `WAIT UNTIL YOU SEE INSIDE|${isNamedChar ? '' : 'THIS '}${nameUpper}! 👀👇`,
-          `WAIT FOR 1,000 CUTS ON|${isNamedChar ? '' : 'THIS '}${nameUpper} 🤯🔪`,
-          `RATE THIS ${nameUpper}|SLICE 1–10 IN COMMENTS 👇`,
-          `WHAT'S REALLY INSIDE|${isNamedChar ? '' : 'THIS '}${nameUpper}? 👇`,
+          `GUESS THE INSIDE BEFORE 0:04! 👀|COMMENT THE COLOR YOU SEE 👇`,
+          `WAIT... 999 OR 1,000 CUTS?! 👀|WATCH CLOSELY ON THIS ${nameUpper} 🔪`,
+          `LIKE IF IT LOOKED REAL ❤️|COMMENT IF IT FOOLED YOU 💬👇`,
+          `ONLY 1% SPOT WHAT'S INSIDE 🤯|${isNamedChar ? '' : 'THIS '}${nameUpper} AT 1,000 CUTS 👇`,
         ];
     const hookText = hookOptions[objHash % hookOptions.length];
 
-    // On-screen final comment challenge (pops cleanly above the cubes during last ~1.8s)
+    // On-screen final trigger built specifically for Comments + Reposts/Shares + Likes!
     const endHookOptions = [
-      `WHAT SHOULD WE SLICE NEXT? 👇|MOST LIKED COMMENT WINS 🔪`,
-      `RATE THAT 1,000-CUT CRUNCH!|COMMENT 1 TO 10 👇`,
-      `DID U GUESS WHAT WAS INSIDE? 👀|COMMENT YES OR NO 👇`,
-      `COMMENT A CHARACTER TO SLICE!|GOKU, SHREK, MARIO? 👇`,
+      `DID U GUESS RIGHT BEFORE 0:04? 👀|REPOST IF THAT CRUNCH HIT 🔁🔥`,
+      `COUNT AGAIN: 999 OR 1,000?! 🤯|COMMENT + SEND TO A FRIEND ↗️`,
+      `LIKE = 10/10 CRUNCH ❤️🔪|COMMENT WHAT TO SLICE NEXT 👇`,
+      `REPOST FOR PART 2!! 🔁✨|COMMENT YOUR NEXT OBJECT 👇`,
     ];
     const endHookText = endHookOptions[(objHash + 1) % endHookOptions.length];
 
@@ -580,10 +585,10 @@ async function main() {
     ];
     const pickedUser = commentHandles[objHash % commentHandles.length];
     const badgePrompts = [
-      `wait till 1,000 cuts on ${objArticleLower}${cleanObjName.toLowerCase()} 🤯`,
-      `please do ${objArticleLower}${cleanObjName.toLowerCase()}!! 🔥`,
-      `what's inside ${objArticleLower}${cleanObjName.toLowerCase()}?! 👀`,
-      `bet this crunch is 10/10 🎧🔪`,
+      `bro did u count 999 or 1,000 cuts?? 👀🔪`,
+      `reposting this crunch rn 🔁🎧🔥`,
+      `I guessed ${objArticleLower}${cleanObjName.toLowerCase()} inside 🤯👇`,
+      `like if this gave u instant chills ❤️`,
     ];
     const commentBadge = {
       user: pickedUser.user,

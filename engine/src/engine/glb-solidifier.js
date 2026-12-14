@@ -1617,7 +1617,28 @@ export async function loadSolidifiedModelObject(modelUrl, meta = {}) {
       normR += tmpNormCol.r; normG += tmpNormCol.g; normB += tmpNormCol.b; normN++;
     }
   }
-  const normAvgSkinRgb = normN > 0 ? [normR / normN, normG / normN, normB / normN] : finalAvgSkinRgb;
+  // Sample ONLY actual 3D exterior triangle UVs so dead dark UV padding never fakes a bright object as black!
+  let triR = 0, triG = 0, triB = 0, triN = 0;
+  const vertCountAll = outUv.length / 2;
+  const vertStep = Math.max(1, Math.floor(vertCountAll / 4000));
+  for (let v = 0; v < vertCountAll; v += vertStep) {
+    const u = clamp(outUv[v * 2], 0, 0.9999);
+    const vv = clamp(outUv[v * 2 + 1], 0, 0.9999);
+    const px = Math.min(ATLAS_SIZE - 1, Math.floor(u * ATLAS_SIZE));
+    const py = Math.min(ATLAS_SIZE - 1, Math.floor(vv * ATLAS_SIZE));
+    const off = (py * ATLAS_SIZE + px) * 4;
+    if (colorData[off + 3] >= 64) {
+      triR += colorData[off] / 255;
+      triG += colorData[off + 1] / 255;
+      triB += colorData[off + 2] / 255;
+      triN++;
+    }
+  }
+  const normAvgSkinRgb = triN >= 24
+    ? [triR / triN, triG / triN, triB / triN]
+    : normN > 0
+      ? [normR / normN, normG / normN, normB / normN]
+      : finalAvgSkinRgb;
   const normSkinLuma =
     0.2126 * normAvgSkinRgb[0] +
     0.7152 * normAvgSkinRgb[1] +

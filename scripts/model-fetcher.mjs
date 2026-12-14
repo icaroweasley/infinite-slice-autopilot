@@ -104,7 +104,7 @@ export const CURATED_3D_MODELS = [
 ];
 
 // Global anti-boring architectural/flat/box/vitamin/coral/obscure filters for dynamic 35,000+ catalog harvesting!
-const GLOBAL_SKIP_RE = /(wall|floor|ground|tile|road|street|path|fence|gate|door|window|roof|pillar|column|beam|stair|step|bridge|arch|tree|bush|grass|branch|shrub|vine|cliff|terrain|landscape|map\b|room|cubicle|curtain|rug|carpet|bed\b|mattress|sofa|couch|shelf|cabinet|desk|table|chair|bench|stool|frame|poster|wall art|print|sign|panel|banner|flag|wire|cable|pipe|pole|post|scaffold|trash|bag\b|carton|box\b|pack\b|kit\b|set\b|cartridge|ink\b|supplement|vitamin|pill|capsule|softgel|tocopherol|borage|jarrow|omega|calcium|magnesium|zinc|protein|biotin|collagen|melatonin|turmeric|extract|complex|formula|probiotic|glucosamine|chondroitin|lutein|coq10|mastic|htp|soy\b|herb|dietary|relief|care\b|lotion|shampoo|detergent|bleach|cleaner|wipes|diaper|towel|washcloth|paper|binder|folder|shredder|puzzle|calendar|card|dvd|cd\b|acropora|montipora|porites|pocillopora|stylophora|coral|reef|excavation|specimen|holotype|paratype|fragment|sherd|vertebra|femur|tibia|humerus|jaw|mandible|tooth|molar|phalanx|rib\b|pelvis|scapula|nebula|debris|part\b|stud|corner|edge|border|platform|pedestal|sky|cloud|water|pond|river|lake|saucer|organizer|rack|antislip|assortment|pencil_case|lunch_box|memo|menu|blocks|construction|sorting_board|download|stylized.*scene|bones.*demo|damaged.*hands|baba\s*yaga|concerto|scope.?small|bananas|dispenser|wren\b|sparrow|pigeon|finch|toilet|urinal|bidet|sink\b|bathtub|faucet|radiator|thermostat|hinge|screw|bolt\b|washer|gasket|scope\b|target\b|dartboard|mug\b|teacup|spoon|fork\b|ladle|spatula|colander|grater|peeler|funnel|broom|mop\b|dustpan|bucket|shower\b|brain\b|organ\b|champagne|beer\b|wine\b|liquor|bottle\b|bullet\b|ammo|escape.?suit|space.?suit|chamber|sammich|avengers_thor|triceratops_toy|android_figure_chrome|sword\b|katana|blade\b|spear\b|wand\b|bacon\b)/i;
+const GLOBAL_SKIP_RE = /(wall|floor|ground|tile|road|street|path|fence|gate|door|window|roof|pillar|column|beam|stair|step|bridge|arch|tree|bush|grass|branch|shrub|vine|cliff|terrain|landscape|map\b|room|cubicle|curtain|rug|carpet|bed\b|mattress|sofa|couch|shelf|cabinet|desk|table|chair|bench|stool|frame|poster|wall art|print|sign|panel|banner|flag|wire|cable|pipe|pole|post|scaffold|trash|bag\b|carton|box\b|pack\b|kit\b|set\b|cartridge|ink\b|supplement|vitamin|pill|capsule|softgel|tocopherol|borage|jarrow|omega|calcium|magnesium|zinc|protein|biotin|collagen|melatonin|turmeric|extract|complex|formula|probiotic|glucosamine|chondroitin|lutein|coq10|mastic|htp|soy\b|herb|dietary|relief|care\b|lotion|shampoo|detergent|bleach|cleaner|wipes|diaper|towel|washcloth|paper|binder|folder|shredder|puzzle|calendar|card|dvd|cd\b|acropora|montipora|porites|pocillopora|stylophora|coral|reef|excavation|specimen|holotype|paratype|fragment|sherd|vertebra|femur|tibia|humerus|jaw|mandible|tooth|molar|phalanx|rib\b|pelvis|scapula|nebula|debris|part\b|stud|corner|edge|border|platform|pedestal|sky|cloud|water|pond|river|lake|saucer|organizer|rack|antislip|assortment|pencil_case|lunch_box|memo|menu|blocks|construction|sorting_board|download|stylized.*scene|bones.*demo|damaged.*hands|baba\s*yaga|concerto|scope.?small|bananas|dispenser|wren\b|sparrow|pigeon|finch|toilet|urinal|bidet|sink\b|bathtub|faucet|radiator|thermostat|hinge|screw|bolt\b|washer|gasket|scope\b|target\b|dartboard|mug\b|teacup|spoon|fork\b|ladle|spatula|colander|grater|peeler|funnel|broom|mop\b|dustpan|bucket|shower\b|brain\b|organ\b|champagne|beer\b|wine\b|liquor|bottle\b|bullet\b|ammo|escape.?suit|space.?suit|chamber|sammich|avengers_thor|triceratops_toy|android_figure_chrome|sword\b|katana|blade\b|spear\b|wand\b|bacon\b|lid\b|frying.?pan|whisk\b|coaster|rolling.?pin|strainer|cutting.?board|speedrun|additional.?primitives|test001|message.?board|stippled.?cube|happy.?thanksgiving|lunch.?counter|cigarette)/i;
 
 const POLYHAVEN_SKIP_RE = new RegExp(GLOBAL_SKIP_RE.source + '|chandelier|aircon|stove|fridge|wheelchair|crutch|broom|ladder|hose|crate|barrel|pallet|plant|pot_0', 'i');
 
@@ -155,8 +155,17 @@ export function inferInteriorForConcept(text) {
   if (/banana/.test(txt)) return { interiorStyle: 'banana', soundProfile: 'culinary' };
   if (/onion/.test(txt)) return { interiorStyle: 'onion-rings', soundProfile: 'juicy' };
   if (/lychee/.test(txt)) return { interiorStyle: 'lychee-core', soundProfile: 'juicy' };
-  if (/carrot|pumpkin|sweet.?potato|squash|yam/.test(txt)) return { interiorStyle: 'sweet-potato', soundProfile: 'juicy' };
-  if (/ginger|potato/.test(txt)) return { interiorStyle: 'ginger-root', soundProfile: 'juicy' };
+  if (/carrot|pumpkin|sweet.?potato|squash|yam|corn|mango|papaya|orange|tangerine/.test(txt)) return { interiorStyle: 'sweet-potato', soundProfile: 'juicy' };
+  if (/ginger|potato|fries|french.?fries|tater/.test(txt)) return { interiorStyle: 'ginger-root', soundProfile: 'juicy' };
+  if (/radish|eggplant|pickle|cucumber|leek|salad|cabbage|lettuce|broccoli|vegetable|veggie/.test(txt)) {
+    return { interiorStyle: 'apple-flesh', soundProfile: 'juicy' };
+  }
+  if (/pizza|taco|burrito|stew|pasta|noodle|ramen|soup|curry|chili|lasagna|cheese|meal|dinner/.test(txt)) {
+    return { interiorStyle: 'burger-layers', soundProfile: 'culinary' };
+  }
+  if (/steak|ribs|ham\b|pork|beef|meat|roast|turkey|salami|sausage/.test(txt)) {
+    return { interiorStyle: 'anatomy-bones', soundProfile: 'culinary' };
+  }
 
   // 4. Actual Desserts & Pastries (ONLY sweets get cake/pastry interiors!)
   if (/croissant|bagel|bread|pretzel|waffle|muffin|pastry|pie|bun/.test(txt)) {
@@ -488,19 +497,20 @@ const DYNAMIC_MEGA_SOURCES = [
   },
 ];
 
-const VIRAL_FOOD_RE = /\b(cake|cupcake|donut|doughnut|cookie|brownie|ice.?cream|waffle|pancake|croissant|bagel|burger|cheeseburger|pizza|sushi|taco|ramen|noodle|cheese|steak|salmon|bacon|egg|apple|mango|peach|cherry|cherries|berry|strawberry|pineapple|melon|watermelon|banana|pear|orange|lemon|lime|avocado|pumpkin|bread|pie|muffin|pretzel|candy|chocolate|honey|popcorn|fries|hotdog|hot.?dog|sandwich|fruit|food|pastry|gelato|sorbet|pudding|macaron|tart|mushroom|grape|bento)\b/i;
-const VIRAL_ICON_RE = /\b(mario|yoshi|luigi|thor|hulk|android|dragon|dino|triceratops|shark|dinosaur|headset|robot|alien|skull|plush|nintendo|gameboy|gold|treasure|crown|gem|diamond|crystal|ruby|emerald|amethyst|rainbow|whale|fire.?truck|sports.?car|rocket|genie|coin|money|cash|duck|cat|dog|panda|bear|lion|frog|penguin|octopus|turtle|pokemon|pokeball|pikachu|unicorn|phoenix|sword|katana)\b/i;
-const MUTED_VINTAGE_RE = /vintage|antique|retro|camera|camcorder|cassette|microwave|television|crt|laptop|binoculars|gas.?mask|extinguisher|register|megaphone|lighter|compass|bust|statue|wooden|train|bunny.?racer|toaster|typewriter|gramophone|telephone|wrench|drill|hammer|tool|shoe|sneaker|boot|lampara|lámpara|lamp\b|rivet\b/i;
+const VIRAL_FOOD_RE = /\b(cake|cupcake|donut|doughnut|cookie|brownie|tiramisu|ice.?cream|waffle|pancake|croissant|bagel|burger|cheeseburger|pizza|sushi|taco|ramen|noodle|cheese|steak|salmon|egg|apple|mango|peach|cherry|cherries|berry|strawberry|pineapple|melon|watermelon|banana|pear|orange|lemon|lime|avocado|pumpkin|bread|pie|muffin|pretzel|candy|chocolate|honey|popcorn|hotdog|hot.?dog|sandwich|pastry|gelato|sorbet|pudding|macaron|tart|mushroom|grape|bento)\b/i;
+const VIRAL_ICON_RE = /\b(mario|yoshi|luigi|thor|hulk|android|dragon|dino|triceratops|macaw|toucan|shark|dinosaur|headset|robot|alien|skull|plush|nintendo|gameboy|gold|treasure|crown|gem|diamond|crystal|ruby|emerald|amethyst|rainbow|whale|fire.?truck|sports.?car|rocket|genie|coin|money|cash|duck|cat|dog|panda|bear|lion|frog|penguin|octopus|turtle|pokemon|pokeball|pikachu|unicorn|phoenix|caiman|crocodile)\b/i;
+const MUTED_VINTAGE_RE = /vintage|antique|retro|camera|camcorder|cassette|microwave|television|crt|laptop|binoculars|gas.?mask|extinguisher|register|megaphone|lighter|compass|bust|statue|wooden|train|bunny.?racer|toaster|typewriter|gramophone|telephone|wrench|drill|hammer|tool|shoe|sneaker|boot|lampara|lámpara|lamp\b|rivet\b|utensil|pan\b|whisk|ladle|pot\b|lid\b/i;
 
 function computeViralThumbStopScore(item) {
   const txt = `${item.englishName || ''} ${item.assetId || ''} ${item.slug || ''} ${item.glbPath || ''}`;
   let score = Number(item.priority || 7);
-  if (/\b(mario|yoshi|luigi|thor|dragon|triceratops|shark|headset|robot|alien|skull|plush|apple|watermelon|strawberry|burger|pizza|cake|donut|fries|cookie|banana|pineapple|ice.?cream|chocolate|croissant|grape|orange|lemon|pancake|hot.?dog)\b/i.test(txt)) {
+  if (item.source === 'hf' && /^gso:/i.test(item.assetId || '')) score += 3.5;
+  if (/\b(mario|yoshi|luigi|thor|dragon|triceratops|dino|macaw|toucan|whale|shark|headset|robot|alien|skull|plush|tiramisu|apple|watermelon|strawberry|burger|pizza|cake|donut|cookie|banana|pineapple|ice.?cream|chocolate|croissant|grape|orange|lemon|pancake|hot.?dog)\b/i.test(txt)) {
     score += 7;
   } else if (VIRAL_FOOD_RE.test(txt)) {
     score += 5;
   } else if (VIRAL_ICON_RE.test(txt)) {
-    score += 4;
+    score += 4.5;
   }
   if (MUTED_VINTAGE_RE.test(txt)) score -= 4;
   // Tiny jitter so same-tier heroes rotate fresh variety
