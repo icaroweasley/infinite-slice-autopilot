@@ -12996,6 +12996,75 @@
           "publicPostIds": []
         }
       }
+    },
+    {
+      "id": "slice-1797244596625",
+      "createdAt": "2026-12-14T10:36:36.625Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:black-caiman-5etiv4omd7z",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0755,
+      "slug": "3d-poly-black-caiman-5etiv4omd7z",
+      "name": "Black Caiman",
+      "englishName": "Black Caiman",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Charcoal matte slate stone with rose-gold flecks",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Black Caiman [hf:poly:black-caiman-5etiv4omd7z | interior=anatomy-bones] | blade=Mint frosted crystal butcher cleaver | board=Charcoal matte slate stone with rose-gold flecks | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 1987652,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-black-caiman-5etiv4omd7z-emerald-botanical-ceramic-fluted-2026-12-14T10-11-40.mp4",
+      "caption": "LIKE if this Black Caiman fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-14T10:38:13.080Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873377824684267",
+        "mediaId": "18039171836914932",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873377824684267",
+        "cdnUrl": null,
+        "firstCommentId": "18123239069325449",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17920187286509821",
+          "creationId": "17873377938684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2157702504847075",
+          "postId": "122114635167557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2157702504847075/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2082206235788253",
+          "postId": "1711342634069525"
+        },
+        "caption": "LIKE if this Black Caiman fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "UtqT6k8QnmE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/UtqT6k8QnmE"
+        }
+      }
     }
   ]
 }
