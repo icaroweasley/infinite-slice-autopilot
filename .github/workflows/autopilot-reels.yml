@@ -122,7 +122,7 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
-          TIKTOK_MODE: ${{ secrets.TIKTOK_MODE || 'inbox' }}
+          TIKTOK_MODE: ${{ secrets.TIKTOK_MODE || 'direct' }}
           TIKTOK_PRIVACY_LEVEL: ${{ secrets.TIKTOK_PRIVACY_LEVEL || 'PUBLIC_TO_EVERYONE' }}
         run: |
           FLAGS="--res 720x1280 --fps 60 --scale 0.35"

@@ -50,18 +50,18 @@ export function buildTikTokCaption(manifest = {}, config = {}) {
   const objName = manifest.englishName || manifest.name || 'Impossible 3D Object';
   const maxCuts = Math.max(...(manifest.rounds || [1000])).toLocaleString('en-US');
   const maxCubes = (manifest.maxCubes || 0).toLocaleString('en-US');
-  const handle = manifest.handle || config.brand?.handle || '@atomslice3d';
+  const handle = manifest.handle || config.brand?.handle || '@atomsliced3d';
 
   const hooks = [
-    `Slicing a ${objName} ${maxCuts} times 🤯🔪`,
-    `${objName} vs ${maxCuts} cuts 😳✨`,
-    `10 → ${maxCuts} cuts on a ${objName} 🔪`,
+    `GUESS THE INSIDE BEFORE 0:04 on this ${objName} 👀🔪`,
+    `Wait... 999 or ${maxCuts} cuts on a ${objName}?! 🤯`,
+    `LIKE if this ${objName} looked real ❤️ COMMENT if it fooled u 💬`,
   ];
   const hash = [...objName].reduce((a, c) => a + c.charCodeAt(0), 0);
   const hook = hooks[hash % hooks.length];
-  const cubesLine = maxCubes && maxCubes !== '0' ? `Final count: ${maxCubes} micro-cubes! ` : '';
-  const cta = `What should ${handle} slice next? 👇`;
-  const tags = `#satisfying #asmr #3dart #oddlysatisfying #slicing #infiniteslice #fyp`;
+  const cubesLine = maxCubes && maxCubes !== '0' ? `(${maxCubes} micro-cubes!) ` : '';
+  const cta = `Repost if that crunch hit 🔁 + comment what ${handle} slices next! 👇`;
+  const tags = `#oddlysatisfying #asmr #3dart #satisfying #3danimation #fyp`;
 
   return `${hook} ${cubesLine}${cta} ${tags}`.slice(0, 2200);
 }
@@ -219,7 +219,7 @@ export async function publishTikTokVideo({
 
   const cfg = loadConfig();
   const caption = (captionOverride || buildTikTokCaption(manifest, cfg)).slice(0, 2200);
-  const mode = (modeOverride || process.env.TIKTOK_MODE || 'inbox').toLowerCase();
+  let mode = (modeOverride || process.env.TIKTOK_MODE || 'direct').toLowerCase();
   const requestedPrivacy = (privacyOverride || process.env.TIKTOK_PRIVACY_LEVEL || 'PUBLIC_TO_EVERYONE').toUpperCase();
 
   if (dryRun) {
@@ -239,70 +239,87 @@ export async function publishTikTokVideo({
     `[tiktok] Starting ${mode.toUpperCase()} upload (${(fileBuf.length / (1024 * 1024)).toFixed(1)} MB, ${plan.totalChunkCount} chunk(s))...`
   );
 
-  let endpoint;
-  let initPayload;
   let effectivePrivacy = requestedPrivacy;
+  let fallbackFromDirect = false;
+  let directErrorCode = '';
+  let initJson = null;
 
   if (mode === 'direct') {
-    let creatorInfo = {};
     try {
-      creatorInfo = await queryCreatorInfo(accessToken);
+      const creatorInfo = await queryCreatorInfo(accessToken);
       const allowed = Array.isArray(creatorInfo.privacy_level_options) ? creatorInfo.privacy_level_options : [];
       if (allowed.length > 0 && !allowed.includes(effectivePrivacy)) {
-        const fallback = allowed.includes('SELF_ONLY') ? 'SELF_ONLY' : allowed[0];
-        console.warn(
-          `[tiktok] Requested privacy "${effectivePrivacy}" not allowed yet (allowed: ${allowed.join(', ')}). Falling back to "${fallback}".`
-        );
-        effectivePrivacy = fallback;
+        effectivePrivacy = allowed.includes('PUBLIC_TO_EVERYONE') ? 'PUBLIC_TO_EVERYONE' : allowed[0];
       }
     } catch (infoErr) {
       console.warn('[tiktok] creator_info check warning:', infoErr.message);
     }
 
-    endpoint = 'https://open.tiktokapis.com/v2/post/publish/video/init/';
-    initPayload = {
-      post_info: {
-        title: caption,
-        privacy_level: effectivePrivacy,
-        disable_duet: false,
-        disable_comment: false,
-        disable_stitch: false,
-        video_cover_timestamp_ms: 1500,
+    const directInitRes = await fetch('https://open.tiktokapis.com/v2/post/publish/video/init/', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': 'application/json; charset=UTF-8',
       },
-      source_info: {
-        source: 'FILE_UPLOAD',
-        video_size: fileBuf.length,
-        chunk_size: plan.chunkSize,
-        total_chunk_count: plan.totalChunkCount,
-      },
-    };
-  } else {
-    endpoint = 'https://open.tiktokapis.com/v2/post/publish/inbox/video/init/';
-    initPayload = {
-      source_info: {
-        source: 'FILE_UPLOAD',
-        video_size: fileBuf.length,
-        chunk_size: plan.chunkSize,
-        total_chunk_count: plan.totalChunkCount,
-      },
-    };
+      body: JSON.stringify({
+        post_info: {
+          title: caption,
+          privacy_level: effectivePrivacy,
+          disable_duet: false,
+          disable_comment: false,
+          disable_stitch: false,
+          video_cover_timestamp_ms: 1500,
+        },
+        source_info: {
+          source: 'FILE_UPLOAD',
+          video_size: fileBuf.length,
+          chunk_size: plan.chunkSize,
+          total_chunk_count: plan.totalChunkCount,
+        },
+      }),
+    });
+    initJson = await directInitRes.json();
+
+    const errCode = initJson?.error?.code || '';
+    const directFailed = !directInitRes.ok || (errCode && errCode !== 'ok') || !initJson?.data?.upload_url;
+    if (directFailed) {
+      const errMsg = JSON.stringify(initJson);
+      if (/unaudited|scope_not_authorized|privacy|direct/i.test(errMsg)) {
+        directErrorCode = errCode || `http_${directInitRes.status}`;
+        console.warn(`[tiktok] Direct post blocked by TikTok (${directErrorCode}: ${initJson?.error?.message || errMsg.slice(0, 180)}). Falling back to INBOX upload so the video is still delivered!`);
+        mode = 'inbox';
+        fallbackFromDirect = true;
+        initJson = null;
+      } else {
+        throw new Error(`TikTok direct init failed (${directInitRes.status}): ${errMsg}`);
+      }
+    }
   }
 
-  const initRes = await fetch(endpoint, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${accessToken}`,
-      'Content-Type': 'application/json; charset=UTF-8',
-    },
-    body: JSON.stringify(initPayload),
-  });
-  const initJson = await initRes.json();
-  if (!initRes.ok || (initJson.error && initJson.error.code && initJson.error.code !== 'ok') || !initJson.data?.upload_url) {
-    throw new Error(`TikTok ${mode} init failed (${initRes.status}): ${JSON.stringify(initJson)}`);
+  if (mode !== 'direct') {
+    const inboxRes = await fetch('https://open.tiktokapis.com/v2/post/publish/inbox/video/init/', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': 'application/json; charset=UTF-8',
+      },
+      body: JSON.stringify({
+        source_info: {
+          source: 'FILE_UPLOAD',
+          video_size: fileBuf.length,
+          chunk_size: plan.chunkSize,
+          total_chunk_count: plan.totalChunkCount,
+        },
+      }),
+    });
+    initJson = await inboxRes.json();
+    if (!inboxRes.ok || (initJson.error && initJson.error.code && initJson.error.code !== 'ok') || !initJson.data?.upload_url) {
+      throw new Error(`TikTok inbox init failed (${inboxRes.status}): ${JSON.stringify(initJson)}`);
+    }
   }
 
   const { publish_id: publishId, upload_url: uploadUrl } = initJson.data;
-  console.log(`[tiktok] Initialized publish_id=${publishId}`);
+  console.log(`[tiktok] Initialized ${mode.toUpperCase()} publish_id=${publishId}`);
 
   await uploadChunksToTikTok(uploadUrl, fileBuf, plan.chunks);
   const finalStatus = await pollPublishStatus(accessToken, publishId);
@@ -311,6 +328,8 @@ export async function publishTikTokVideo({
   return {
     provider: 'tiktok-api',
     mode,
+    fallbackFromDirect,
+    directErrorCode: directErrorCode || undefined,
     privacyLevel: mode === 'direct' ? effectivePrivacy : 'INBOX_DRAFT',
     publishId,
     status: finalStatus.status,
