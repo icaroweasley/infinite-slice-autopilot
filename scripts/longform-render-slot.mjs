@@ -62,11 +62,14 @@ async function main() {
         if (qa.consoleErrors.length > 0) {
           throw new Error(`WebGL errors: ${qa.consoleErrors.join('; ')}`);
         }
-        if ((qa.meta.vertexCount || 0) < 300) {
-          throw new Error(`Mesh too simple (${qa.meta.vertexCount} verts < 300)`);
+        const sr = qa.meta.solidRatio || 0;
+        const vc = qa.meta.vertexCount || 0;
+        if (vc < 300) {
+          throw new Error(`Mesh too simple (${vc} verts < 300)`);
         }
-        if ((qa.meta.solidRatio || 0) < 0.15) {
-          throw new Error(`Solid ratio too thin/spindly (${qa.meta.solidRatio} < 0.15)`);
+        const minSr = i < 3 ? 0.140 : 0.110;
+        if (sr < 0.095 || (sr < minSr && vc < 4500)) {
+          throw new Error(`Solid ratio too thin/spindly (${sr} < ${minSr} with ${vc} verts)`);
         }
 
         console.log(

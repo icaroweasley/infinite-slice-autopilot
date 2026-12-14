@@ -32,6 +32,30 @@ function cleanObjectLabel(raw) {
     .trim() || 'Mystery Object';
 }
 
+function sanitizeYouTubeTags(rawTags) {
+  const seen = new Set();
+  const out = [];
+  let totalChars = 0;
+  for (const raw of Array.isArray(rawTags) ? rawTags : []) {
+    const cleaned = String(raw || '')
+      .replace(/[^a-zA-Z0-9\s\-_]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 26)
+      .trim();
+    if (cleaned.length < 2) continue;
+    const key = cleaned.toLowerCase();
+    if (seen.has(key)) continue;
+    const cost = cleaned.includes(' ') ? cleaned.length + 3 : cleaned.length + 1;
+    if (totalChars + cost > 420) break;
+    seen.add(key);
+    out.push(cleaned);
+    totalChars += cost;
+    if (out.length >= 22) break;
+  }
+  return out;
+}
+
 function isNamedCharacter(phrase) {
   return /\b(mario|luigi|yoshi|sonic|goku|shrek|pikachu|spongebob|freddy|steve|batman|deadpool|zelda|kirby|peach|bowser)\b/i.test(phrase);
 }
@@ -249,7 +273,7 @@ async function publishViaYouTubeDataApi(videoPath, meta, privacyStatus = 'public
     snippet: {
       title: meta.title,
       description: meta.description,
-      tags: meta.tags,
+      tags: sanitizeYouTubeTags(meta.tags),
       categoryId: '24', // Entertainment
       defaultLanguage: 'en',
     },
@@ -355,7 +379,7 @@ export async function publishYouTubeLongForm({
   const effectivePrivacy = privacyStatus || process.env.YT_PRIVACY_STATUS || 'public';
   const cleanTitle = String(title || '10 Minutes of Oddly Satisfying 3D Slicing ASMR').slice(0, 100);
   const cleanDesc = String(description || '').slice(0, 4950);
-  const cleanTags = (Array.isArray(tags) ? tags : []).slice(0, 30);
+  const cleanTags = sanitizeYouTubeTags(tags);
 
   if (dryRun) {
     console.log(`\n[youtube-longform DRY-RUN] Would upload ${(totalBytes / 1048576).toFixed(1)} MB -> ${absVideo}`);
@@ -371,10 +395,24 @@ export async function publishYouTubeLongForm({
   }
 
   console.log(
-    `[youtube-longform] Initializing chunked resumable upload (${(totalBytes / 1048576).toFixed(1)} MB, privacy=${effectivePrivacy})...`
+    `[youtube-longform] Initializing chunked resumable upload (${(totalBytes / 1048576).toFixed(1)} MB, privacy=${effectivePrivacy}, tags=${cleanTags.length})...`
   );
 
-  const initRes = await fetch(
+  const buildInitBody = (useTags) => JSON.stringify({
+    snippet: {
+      title: cleanTitle,
+      description: cleanDesc,
+      ...(useTags && useTags.length > 0 ? { tags: useTags } : {}),
+      categoryId: '24', // Entertainment
+      defaultLanguage: 'en',
+    },
+    status: {
+      privacyStatus: effectivePrivacy,
+      selfDeclaredMadeForKids: false,
+    },
+  });
+
+  let initRes = await fetch(
     'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
     {
       method: 'POST',
@@ -384,24 +422,33 @@ export async function publishYouTubeLongForm({
         'X-Upload-Content-Length': String(totalBytes),
         'X-Upload-Content-Type': 'video/mp4',
       },
-      body: JSON.stringify({
-        snippet: {
-          title: cleanTitle,
-          description: cleanDesc,
-          tags: cleanTags,
-          categoryId: '24', // Entertainment
-          defaultLanguage: 'en',
-        },
-        status: {
-          privacyStatus: effectivePrivacy,
-          selfDeclaredMadeForKids: false,
-        },
-      }),
+      body: buildInitBody(cleanTags),
     }
   );
 
   if (!initRes.ok) {
-    throw new Error(`YouTube long-form init failed (${initRes.status}): ${await initRes.text()}`);
+    const errText = await initRes.text();
+    if (initRes.status === 400 && /invalidTags|keywords/i.test(errText)) {
+      console.warn('[youtube-longform] YouTube rejected tags despite sanitization — retrying upload init without tags...');
+      initRes = await fetch(
+        'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
+        {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${accessToken}`,
+            'Content-Type': 'application/json; charset=UTF-8',
+            'X-Upload-Content-Length': String(totalBytes),
+            'X-Upload-Content-Type': 'video/mp4',
+          },
+          body: buildInitBody([]),
+        }
+      );
+      if (!initRes.ok) {
+        throw new Error(`YouTube long-form init failed (${initRes.status}): ${await initRes.text()}`);
+      }
+    } else {
+      throw new Error(`YouTube long-form init failed (${initRes.status}): ${errText}`);
+    }
   }
   const uploadUrl = initRes.headers.get('location');
   if (!uploadUrl) {

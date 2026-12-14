@@ -47,22 +47,22 @@ const LONGFORM_CUTTERS = [
 ];
 
 const LONGFORM_SURFACES = [
-  'Walnut wood and turquoise epoxy resin river board',
-  'Maple wood and amethyst purple epoxy resin river board',
-  'Walnut wood and coral sunset epoxy resin river board',
-  'Natural green Japanese bamboo cutting board',
+  'Walnut and cherry end-grain butcher block board',
+  'Deep emerald matte mineral slate slab',
+  'Royal cobalt ceramic checkerboard tile cutting board',
+  'Black obsidian terrazzo stone slab with gold chips',
+  'Burgundy mahogany herringbone parquet cutting board',
+  'Dark walnut wood and turquoise epoxy resin river board',
+  'Deep amethyst honeycomb hex ceramic cutting slab',
+  'Terracotta and warm cream ceramic checkerboard board',
+  'Natural golden Japanese striped bamboo board',
+  'Honey oak amber herringbone parquet cutting board',
+  'Brushed copper metallic chef cutting slab',
+  'Frosted mint ice glass slab with bright glow edge',
   'Sage green pastel Venetian terrazzo stone slab',
-  'Coral peach ceramic checkerboard tile cutting board',
-  'Sky blue pastel ceramic checkerboard tile cutting board',
-  'Rose pink marble slab with gold veins',
-  'Deep navy indigo marble slab with silver veins',
-  'White Carrara marble slab with gold veins',
-  'Black volcanic stone with glowing orange magma veins',
-  'Frosted lavender glass slab with glow edge',
-  'Frosted mint ice glass slab with glow edge',
-  'Brushed copper metallic Michelin slab',
-  'Warm honey oak wood butcher block',
-  'Deep emerald jade stone slab with gold veins',
+  'Charcoal matte slate stone with rose-gold flecks',
+  'Maple wood and amethyst purple epoxy resin river board',
+  'White Carrara travertine stone slab with mineral clouds',
 ];
 
 const LONGFORM_ENVS = [
@@ -116,12 +116,19 @@ async function main() {
   const episodeNumber = prevLongformCount + 1;
 
   // Fetch enough unique non-repeated models for primary + backup candidates across all slots
-  const neededModels = totalSlots * (1 + backupsPerSlot) + 12;
+  const neededModels = totalSlots * (1 + backupsPerSlot) + 16;
   console.log(`[longform-plan] Episode #${episodeNumber}: fetching ${neededModels} fresh non-repeated 3D models for ${totalSlots} slots...`);
-  const pool = await getFresh3DModelCandidates(antiRepeat, {
+  let pool = await getFresh3DModelCandidates(antiRepeat, {
     perSourceLimit: neededModels,
     preferViralThumbStop: true,
   });
+  if (pool.length < neededModels) {
+    pool = await getFresh3DModelCandidates(antiRepeat, {
+      scanAllSources: true,
+      perSourceLimit: neededModels,
+      preferViralThumbStop: true,
+    });
+  }
 
   // Deduplicate strictly across the whole episode (no two slots or backups share assetId or core noun!)
   const usedIds = new Set();
