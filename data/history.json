@@ -13134,6 +13134,75 @@
           "url": "https://www.youtube.com/shorts/QuLkvsLNpqk"
         }
       }
+    },
+    {
+      "id": "slice-1797287196903",
+      "createdAt": "2026-12-14T22:26:36.903Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:3D_Dollhouse_Refrigerator",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.5316,
+      "slug": "3d-gso-3d-dollhouse-refrigerator",
+      "name": "3D Dollhouse Refrigerator",
+      "englishName": "3D Dollhouse Refrigerator",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Royal cobalt ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "3D Dollhouse Refrigerator [hf:gso:3D_Dollhouse_Refrigerator | interior=anatomy-bones] | blade=Copper-forged serrated precision saw | board=Royal cobalt ceramic checkerboard tile cutting board | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 17273690,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-gso-3d-dollhouse-refrigerator-pastel-blush-pink-parisian-patis-2026-12-14T22-11-51.mp4",
+      "caption": "LIKE if this 3D Dollhouse Refrigerator fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-14T22:28:42.185Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873520825684267",
+        "mediaId": "17985233358160886",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873520825684267",
+        "cdnUrl": null,
+        "firstCommentId": "18072691220717001",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18350004223261150",
+          "creationId": "17873521131684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1590057936502269",
+          "postId": "122114869737557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1590057936502269/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1159558649813056",
+          "postId": "1675378857558268"
+        },
+        "caption": "LIKE if this 3D Dollhouse Refrigerator fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "YRvTFpOp-Y8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/YRvTFpOp-Y8"
+        }
+      }
     }
   ]
 }
