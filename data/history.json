@@ -13065,6 +13065,75 @@
           "url": "https://www.youtube.com/shorts/UtqT6k8QnmE"
         }
       }
+    },
+    {
+      "id": "slice-1797266936608",
+      "createdAt": "2026-12-14T16:48:56.608Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:spaceship-warship-2le6-8xyxdc",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.1591,
+      "slug": "3d-poly-spaceship-warship-2le6-8xyxdc",
+      "name": "Spaceship Warship",
+      "englishName": "Spaceship Warship",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Spaceship Warship [hf:poly:spaceship-warship-2le6-8xyxdc | interior=mech-steel] | blade=Blue Damascus steel samurai katana with gold guard | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 6169070,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-spaceship-warship-2le6-8-amalfi-lemon-yellow-sunny-medite-2026-12-14T16-23-31.mp4",
+      "caption": "LIKE if this Spaceship Warship fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-14T16:50:32.855Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873463057684267",
+        "mediaId": "18660660445055667",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873463057684267",
+        "cdnUrl": null,
+        "firstCommentId": "18176466067457902",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18169005283533113",
+          "creationId": "17873463213684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1905391550505570",
+          "postId": "122114773713557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1905391550505570/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2241132556438478",
+          "postId": "2942439109466803"
+        },
+        "caption": "LIKE if this Spaceship Warship fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "QuLkvsLNpqk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/QuLkvsLNpqk"
+        }
+      }
     }
   ]
 }
