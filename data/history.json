@@ -13272,6 +13272,75 @@
           "url": "https://www.youtube.com/shorts/XC5lF5qzJ2g"
         }
       }
+    },
+    {
+      "id": "slice-1797330752306",
+      "createdAt": "2026-12-15T10:32:32.306Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:rhino-9deyxdpoetc",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.2591,
+      "slug": "3d-poly-rhino-9deyxdpoetc",
+      "name": "Rhino",
+      "englishName": "Rhino",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Terracotta and warm cream ceramic checkerboard board",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Rhino [hf:poly:rhino-9deyxdpoetc | interior=anatomy-bones] | blade=Glowing lava magma cleaver | board=Terracotta and warm cream ceramic checkerboard board | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 9547124,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-rhino-9deyxdpoetc-warm-fluted-wood-japanese-minima-2026-12-15T10-17-18.mp4",
+      "caption": "Did you guess what's inside this Rhino before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-15T10:34:18.047Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873628048684267",
+        "mediaId": "17895947568456424",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873628048684267",
+        "cdnUrl": null,
+        "firstCommentId": "18250043419315816",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17924822217466013",
+          "creationId": "17873628378684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2620770035085631",
+          "postId": "122115046911557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2620770035085631/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1159752946967415",
+          "postId": "2122079695213411"
+        },
+        "caption": "Did you guess what's inside this Rhino before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Zt_F8D7kfrg",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Zt_F8D7kfrg"
+        }
+      }
     }
   ]
 }
