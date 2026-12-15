@@ -13924,6 +13924,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797354781170",
+      "createdAt": "2026-12-15T17:13:01.170Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:wood-8k4i-xjd8ep",
+      "interiorStyle": "wood-grain",
+      "solidRatio": 0.347,
+      "slug": "3d-poly-wood-8k4i-xjd8ep",
+      "name": "Wood",
+      "englishName": "Wood",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "conceptSummary": "Wood [hf:poly:wood-8k4i-xjd8ep | interior=wood-grain] | blade=Luxury metallic black credit card with gold chip | board=White Carrara travertine stone slab with mineral clouds | studio=Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 11144597,
+      "durationSec": 14.467,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-wood-8k4i-xjd8ep-cream-travertine-warm-daylight-i-2026-12-15T16-47-15.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Wood? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-15T17:14:56.038Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873719617684267",
+        "mediaId": "18053547002818687",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873719617684267",
+        "cdnUrl": null,
+        "firstCommentId": "18225926434343576",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18149326468590187",
+          "creationId": "17873719800684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1191102656795085",
+          "postId": "122115172089557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1191102656795085/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1162773053345572",
+          "postId": "1160137983408386"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Wood? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "dWOnvXUSrFs",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/dWOnvXUSrFs"
+        }
+      }
     }
   ]
 }
