@@ -13993,6 +13993,75 @@
           "url": "https://www.youtube.com/shorts/dWOnvXUSrFs"
         }
       }
+    },
+    {
+      "id": "slice-1797374466048",
+      "createdAt": "2026-12-15T22:41:06.048Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:microphone-63j8qsvbe9x",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.2153,
+      "slug": "3d-poly-microphone-63j8qsvbe9x",
+      "name": "Microphone",
+      "englishName": "Microphone",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Microphone [hf:poly:microphone-63j8qsvbe9x | interior=tech-pcb] | blade=Blue Damascus steel samurai katana with gold guard | board=Deep emerald matte mineral slate slab | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 5128430,
+      "durationSec": 14.5,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-microphone-63j8qsvbe9x-emerald-botanical-ceramic-fluted-2026-12-15T22-18-31.mp4",
+      "caption": "Did you guess what's inside this Microphone before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-15T22:42:46.901Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873770086684267",
+        "mediaId": "17998847190096760",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873770086684267",
+        "cdnUrl": null,
+        "firstCommentId": "17916541515573521",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18114719252247024",
+          "creationId": "17873770299684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1120266214388797",
+          "postId": "122115280017557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1120266214388797/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1667252624879354",
+          "postId": "1453220686991749"
+        },
+        "caption": "Did you guess what's inside this Microphone before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "k1gBkzboUWc",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/k1gBkzboUWc"
+        }
+      }
     }
   ]
 }
