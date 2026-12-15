@@ -13203,6 +13203,75 @@
           "url": "https://www.youtube.com/shorts/YRvTFpOp-Y8"
         }
       }
+    },
+    {
+      "id": "slice-1797309127040",
+      "createdAt": "2026-12-15T04:32:07.040Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:macaw-frvfwzaw6z3",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1526,
+      "slug": "3d-poly-macaw-frvfwzaw6z3",
+      "name": "Macaw",
+      "englishName": "Macaw",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Macaw [hf:poly:macaw-frvfwzaw6z3 | interior=anatomy-bones] | blade=Rose pink crystal katana sword | board=Black obsidian terrazzo stone slab with gold chips | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 4533835,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-macaw-frvfwzaw6z3-warm-terracotta-sunset-plaster-a-2026-12-15T04-19-10.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Macaw? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-15T04:34:15.183Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873574312684267",
+        "mediaId": "17941932282409024",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873574312684267",
+        "cdnUrl": null,
+        "firstCommentId": "18099561398691907",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17904876276610089",
+          "creationId": "17873575005684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2413370199197684",
+          "postId": "122114950287557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2413370199197684/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1565835858708885",
+          "postId": "1616987103528313"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Macaw? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "XC5lF5qzJ2g",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/XC5lF5qzJ2g"
+        }
+      }
     }
   ]
 }
