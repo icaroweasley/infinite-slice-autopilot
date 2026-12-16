@@ -14200,6 +14200,75 @@
           "url": "https://www.youtube.com/shorts/Wk0rsh5s8oU"
         }
       }
+    },
+    {
+      "id": "slice-1797438953435",
+      "createdAt": "2026-12-16T16:35:53.435Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:Shaxon_100_Molded_Category_6_RJ45RJ45_Shielded_Patch_Cord_White",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.4725,
+      "slug": "3d-gso-shaxon-100-molded-category-6-rj4",
+      "name": "Shaxon 100' Molded Category 6",
+      "englishName": "Shaxon 100' Molded Category 6",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "conceptSummary": "Shaxon 100' Molded Category 6 [hf:gso:Shaxon_100_Molded_Category_6_RJ45RJ45_Shielded_Patch_Cord_White | interior=tech-pcb] | blade=Mint frosted crystal butcher cleaver | board=Black obsidian terrazzo stone slab with gold chips | studio=Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 12818217,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-gso-shaxon-100-molded-categor-dusty-lavender-architectural-min-2026-12-16T16-17-25.mp4",
+      "caption": "LIKE if this Shaxon 100' Molded Category 6 fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-16T16:37:34.031Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873952975684267",
+        "mediaId": "18651011947014188",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873952975684267",
+        "cdnUrl": null,
+        "firstCommentId": "18202846366387157",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17896190550457692",
+          "creationId": "17873953263684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1631068252155393",
+          "postId": "122115545007557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1631068252155393/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2420193062055693",
+          "postId": "1490982683219994"
+        },
+        "caption": "LIKE if this Shaxon 100' Molded Category 6 fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "P2uwqqPEWEw",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/P2uwqqPEWEw"
+        }
+      }
     }
   ]
 }
