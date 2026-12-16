@@ -14269,6 +14269,75 @@
           "url": "https://www.youtube.com/shorts/P2uwqqPEWEw"
         }
       }
+    },
+    {
+      "id": "slice-1797460849057",
+      "createdAt": "2026-12-16T22:40:49.057Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:MONKEY_BOWLING",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1119,
+      "slug": "3d-gso-monkey-bowling",
+      "name": "MONKEY BOWLING",
+      "englishName": "MONKEY BOWLING",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural golden Japanese striped bamboo board",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "conceptSummary": "MONKEY BOWLING [hf:gso:MONKEY_BOWLING | interior=anatomy-bones] | blade=Cyan ice plasma lightsaber | board=Natural golden Japanese striped bamboo board | studio=Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 4311532,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-gso-monkey-bowling-soft-sky-blue-scandinavian-tile--2026-12-16T22-17-21.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this MONKEY BOWLING? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-16T22:42:19.906Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874011121684267",
+        "mediaId": "18115983887241999",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874011121684267",
+        "cdnUrl": null,
+        "firstCommentId": "18034658969875541",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17920059648592744",
+          "creationId": "17874011151684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1123410854063035",
+          "postId": "122115623373557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1123410854063035/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1819213699836410",
+          "postId": "2583814255472525"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this MONKEY BOWLING? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "RN3IOn3nafY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/RN3IOn3nafY"
+        }
+      }
     }
   ]
 }
