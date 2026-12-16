@@ -14062,6 +14062,75 @@
           "url": "https://www.youtube.com/shorts/k1gBkzboUWc"
         }
       }
+    },
+    {
+      "id": "slice-1797395375254",
+      "createdAt": "2026-12-16T04:29:35.254Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:hot-dogs-1tuehqaxgnb",
+      "interiorStyle": "hotdog-sausage",
+      "solidRatio": 0.2401,
+      "slug": "3d-poly-hot-dogs-1tuehqaxgnb",
+      "name": "Hot Dogs 🌭",
+      "englishName": "Hot Dogs 🌭",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Charcoal matte slate stone with rose-gold flecks",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Hot Dogs 🌭 [hf:poly:hot-dogs-1tuehqaxgnb | interior=hotdog-sausage] | blade=Glowing lava magma cleaver | board=Charcoal matte slate stone with rose-gold flecks | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 6678922,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-hot-dogs-1tuehqaxgnb-deep-midnight-navy-luxury-hex-mo-2026-12-16T04-13-43.mp4",
+      "caption": "Did you guess what's inside this Hot Dogs 🌭 before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-16T04:31:23.169Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873824104684267",
+        "mediaId": "18119694245026579",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873824104684267",
+        "cdnUrl": null,
+        "firstCommentId": "18141540068494536",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17938278951421641",
+          "creationId": "17873824173684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4728425810738039",
+          "postId": "122115350289557835",
+          "permalinkUrl": "https://www.facebook.com/reel/4728425810738039/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1578651437430973",
+          "postId": "1180652764328098"
+        },
+        "caption": "Did you guess what's inside this Hot Dogs 🌭 before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "H8wDQ5NASco",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/H8wDQ5NASco"
+        }
+      }
     }
   ]
 }
