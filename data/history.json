@@ -14131,6 +14131,75 @@
           "url": "https://www.youtube.com/shorts/H8wDQ5NASco"
         }
       }
+    },
+    {
+      "id": "slice-1797416705231",
+      "createdAt": "2026-12-16T10:25:05.231Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:violin-4yo-xrjiblc",
+      "interiorStyle": "wood-hollow",
+      "solidRatio": 0.1353,
+      "slug": "3d-poly-violin-4yo-xrjiblc",
+      "name": "Classic Wooden Violin",
+      "englishName": "Classic Wooden Violin",
+      "cutterId": "custom",
+      "cutterPrompt": "Heavy brass-etched Victorian cleaver with an ivory handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Vibrant cobalt blue and terracotta ceramic checkerboard slab",
+      "envId": "custom",
+      "envPrompt": "Luxurious fuchsia velvet boutique studio with warm golden accent lighting",
+      "conceptSummary": "Classic Wooden Violin [hf:poly:violin-4yo-xrjiblc | interior=wood-hollow] | blade=Heavy brass-etched Victorian cleaver with an ivory handle | board=Vibrant cobalt blue and terracotta ceramic checkerboard slab | studio=Luxurious fuchsia velvet boutique studio with warm golden accent lighting",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 1465877,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-violin-4yo-xrjiblc-luxurious-fuchsia-velvet-boutiqu-2026-12-16T10-10-25.mp4",
+      "caption": "Ever wondered what's inside a Violin? 1,000 cuts says it’s hollow! 🎻🤯\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-16T10:26:36.981Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17873877870684267",
+        "mediaId": "18126369010947608",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17873877870684267",
+        "cdnUrl": null,
+        "firstCommentId": "18131845027882766",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17912522055602859",
+          "creationId": "17873877879684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2312875059278581",
+          "postId": "122115432207557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2312875059278581/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1191744973289299",
+          "postId": "4262961527335767"
+        },
+        "caption": "Ever wondered what's inside a Violin? 1,000 cuts says it’s hollow! 🎻🤯\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Wk0rsh5s8oU",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Wk0rsh5s8oU"
+        }
+      }
     }
   ]
 }
