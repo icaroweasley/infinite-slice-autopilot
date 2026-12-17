@@ -14990,6 +14990,75 @@
           "url": "https://www.youtube.com/shorts/knBlIdmrAcc"
         }
       }
+    },
+    {
+      "id": "slice-1797504943001",
+      "createdAt": "2026-12-17T10:55:43.001Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:Lovable_Huggable_Cuddly_Boutique_Teddy_Bear_Beige",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.266,
+      "slug": "3d-gso-lovable-huggable-cuddly-boutique",
+      "name": "Lovable Huggable Cuddly Boutique Teddy",
+      "englishName": "Lovable Huggable Cuddly Boutique Teddy",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "conceptSummary": "Lovable Huggable Cuddly Boutique Teddy [hf:gso:Lovable_Huggable_Cuddly_Boutique_Teddy_Bear_Beige | interior=anatomy-bones] | blade=Chrome steel pastry scraper blade | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 8009350,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-gso-lovable-huggable-cuddly-b-soft-sky-blue-scandinavian-tile--2026-12-17T10-12-13.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Lovable Huggable Cuddly Boutique Teddy? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-17T10:57:29.004Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874120405684267",
+        "mediaId": "18478094410142422",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874120405684267",
+        "cdnUrl": null,
+        "firstCommentId": "18513490486098184",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18139813144765239",
+          "creationId": "17874120603684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2372246083596429",
+          "postId": "122115787911557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2372246083596429/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2222855831956071",
+          "postId": "3292648604266011"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Lovable Huggable Cuddly Boutique Teddy? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "2y0IWXsIMMY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/2y0IWXsIMMY"
+        }
+      }
     }
   ]
 }
