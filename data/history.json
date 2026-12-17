@@ -15059,6 +15059,75 @@
           "url": "https://www.youtube.com/shorts/2y0IWXsIMMY"
         }
       }
+    },
+    {
+      "id": "slice-1797525965460",
+      "createdAt": "2026-12-17T16:46:05.460Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:hothog-hank-9mhkrbv9gpw",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1827,
+      "slug": "3d-poly-hothog-hank-9mhkrbv9gpw",
+      "name": "Hothog Hank",
+      "englishName": "Hothog Hank",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "conceptSummary": "Hothog Hank [hf:poly:hothog-hank-9mhkrbv9gpw | interior=stone-mineral] | blade=Luxury metallic black credit card with gold chip | board=Black obsidian terrazzo stone slab with gold chips | studio=Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 4564857,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-hothog-hank-9mhkrbv9gpw-turquoise-coastal-spa-hex-mosaic-2026-12-17T16-24-00.mp4",
+      "caption": "10 → 1,000 cuts on a Hothog Hank = 4.6M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-17T16:47:53.464Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874200304684267",
+        "mediaId": "18126782087059845",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874200304684267",
+        "cdnUrl": null,
+        "firstCommentId": "18129084661977136",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18154427338562301",
+          "creationId": "17874200424684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1467190648413398",
+          "postId": "122115883593557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1467190648413398/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "927663887036630",
+          "postId": "1756819932693766"
+        },
+        "caption": "10 → 1,000 cuts on a Hothog Hank = 4.6M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "msFhnMLi6Hc",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/msFhnMLi6Hc"
+        }
+      }
     }
   ]
 }
