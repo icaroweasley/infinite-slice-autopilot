@@ -14921,6 +14921,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797482266795",
+      "createdAt": "2026-12-17T04:37:46.795Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:Toysmith_Windem_Up_Flippin_Animals_Dog",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.3155,
+      "slug": "3d-gso-toysmith-windem-up-flippin-anima",
+      "name": "Toysmith Wind'Em Up Flippin' Animals,",
+      "englishName": "Toysmith Wind'Em Up Flippin' Animals,",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "Toysmith Wind'Em Up Flippin' Animals, [hf:gso:Toysmith_Windem_Up_Flippin_Animals_Dog | interior=anatomy-bones] | blade=Neon purple plasma lightsaber | board=Sage green pastel Venetian terrazzo stone slab | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 13230297,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-gso-toysmith-windem-up-flippi-pastel-blush-pink-parisian-patis-2026-12-17T04-13-07.mp4",
+      "caption": "10 → 1,000 cuts on a Toysmith Wind'Em Up Flippin' Animals, = 13.2M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-17T04:39:34.294Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874060765684267",
+        "mediaId": "17973568410206632",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874060765684267",
+        "cdnUrl": null,
+        "firstCommentId": "18481945456141376",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18118923425165703",
+          "creationId": "17874060837684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1863467038025093",
+          "postId": "122115700887557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1863467038025093/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1423425036534289",
+          "postId": "942411485529682"
+        },
+        "caption": "10 → 1,000 cuts on a Toysmith Wind'Em Up Flippin' Animals, = 13.2M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "knBlIdmrAcc",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/knBlIdmrAcc"
+        }
+      }
     }
   ]
 }
