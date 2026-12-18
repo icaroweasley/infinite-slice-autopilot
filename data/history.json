@@ -15987,6 +15987,75 @@
           "url": "https://www.youtube.com/shorts/EZaI7H6q6-k"
         }
       }
+    },
+    {
+      "id": "slice-1797633532589",
+      "createdAt": "2026-12-18T22:38:52.589Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:takoyaki-dkz84zp5t6o",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0693,
+      "slug": "3d-poly-takoyaki-dkz84zp5t6o",
+      "name": "Takoyaki",
+      "englishName": "Takoyaki",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Takoyaki [hf:poly:takoyaki-dkz84zp5t6o | interior=stone-mineral] | blade=1000C glowing red-hot chef knife | board=White Carrara travertine stone slab with mineral clouds | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 3146971,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-takoyaki-dkz84zp5t6o-peach-coral-warm-summer-tile-stu-2026-12-18T22-19-40.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Takoyaki? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-18T22:40:35.552Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874530718684267",
+        "mediaId": "18517765219101773",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874530718684267",
+        "cdnUrl": null,
+        "firstCommentId": "18139050727663410",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17992831823878735",
+          "creationId": "17874530790684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "29876923708611707",
+          "postId": "122116297659557835",
+          "permalinkUrl": "https://www.facebook.com/reel/29876923708611707/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1063157490136797",
+          "postId": "1208325491681344"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Takoyaki? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "tGoJiy2gQLg",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/tGoJiy2gQLg"
+        }
+      }
     }
   ]
 }
