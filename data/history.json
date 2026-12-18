@@ -15849,6 +15849,75 @@
           "url": "https://www.youtube.com/shorts/KqxKo9zBeY4"
         }
       }
+    },
+    {
+      "id": "slice-1797590105279",
+      "createdAt": "2026-12-18T10:35:05.279Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:macaron-1h3n3ojlnyz",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.7379,
+      "slug": "3d-poly-macaron-1h3n3ojlnyz",
+      "name": "Macaron",
+      "englishName": "Macaron",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Macaron [hf:poly:macaron-1h3n3ojlnyz | interior=mech-steel] | blade=Blue Damascus steel samurai katana with gold guard | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 23544884,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-macaron-1h3n3ojlnyz-espresso-bronze-industrial-coppe-2026-12-18T10-15-31.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Macaron? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-18T10:36:48.665Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874372063684267",
+        "mediaId": "18032748368700162",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874372063684267",
+        "cdnUrl": null,
+        "firstCommentId": "18079005923762107",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17959910829294823",
+          "creationId": "17874372183684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1885816929124904",
+          "postId": "122116111749557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1885816929124904/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1007951608636791",
+          "postId": "4724079981205280"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Macaron? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "JznnlW7xGjU",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/JznnlW7xGjU"
+        }
+      }
     }
   ]
 }
