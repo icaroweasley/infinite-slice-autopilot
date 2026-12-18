@@ -15918,6 +15918,75 @@
           "url": "https://www.youtube.com/shorts/JznnlW7xGjU"
         }
       }
+    },
+    {
+      "id": "slice-1797612604171",
+      "createdAt": "2026-12-18T16:50:04.171Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:scp10delux13-4kdxvq7kbf7",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2075,
+      "slug": "3d-poly-scp10delux13-4kdxvq7kbf7",
+      "name": "SCP10DELUX13",
+      "englishName": "SCP10DELUX13",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "SCP10DELUX13 [hf:poly:scp10delux13-4kdxvq7kbf7 | interior=stone-mineral] | blade=Luxury metallic black credit card with gold chip | board=Black obsidian terrazzo stone slab with gold chips | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 7301713,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-scp10delux13-4kdxvq7kbf7-deep-midnight-navy-luxury-hex-mo-2026-12-18T16-23-02.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this SCP10DELUX13? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-18T16:51:41.756Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874462825684267",
+        "mediaId": "17958999186278003",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874462825684267",
+        "cdnUrl": null,
+        "firstCommentId": "18183442825446050",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18044611229897168",
+          "creationId": "17874463092684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2344905699412558",
+          "postId": "122116224873557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2344905699412558/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1901987340950299",
+          "postId": "2407654473364787"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this SCP10DELUX13? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "EZaI7H6q6-k",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/EZaI7H6q6-k"
+        }
+      }
     }
   ]
 }
