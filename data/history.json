@@ -15780,6 +15780,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797568646077",
+      "createdAt": "2026-12-18T04:37:26.077Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:dog-biscuit-5ow60rfjfv8",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.2967,
+      "slug": "3d-poly-dog-biscuit-5ow60rfjfv8",
+      "name": "Dog Biscuit",
+      "englishName": "Dog Biscuit",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic chef cutting slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Dog Biscuit [hf:poly:dog-biscuit-5ow60rfjfv8 | interior=anatomy-bones] | blade=Mirror-polished Japanese chef knife with dark walnut handle | board=Brushed copper metallic chef cutting slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 4844788,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-dog-biscuit-5ow60rfjfv8-amalfi-lemon-yellow-sunny-medite-2026-12-18T04-16-34.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Dog Biscuit? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-18T04:39:02.363Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874315084684267",
+        "mediaId": "18671126359002839",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874315084684267",
+        "cdnUrl": null,
+        "firstCommentId": "18138193066813059",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18152447971575974",
+          "creationId": "17874315189684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1519242596966726",
+          "postId": "122116037541557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1519242596966726/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1197471572818859",
+          "postId": "2333049650808439"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Dog Biscuit? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "KqxKo9zBeY4",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/KqxKo9zBeY4"
+        }
+      }
     }
   ]
 }
