@@ -16639,6 +16639,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797655021250",
+      "createdAt": "2026-12-19T04:37:01.250Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:bagel-fmxdo49t3in",
+      "interiorStyle": "croissant-pastry",
+      "solidRatio": 0.5372,
+      "slug": "3d-poly-bagel-fmxdo49t3in",
+      "name": "Bagel",
+      "englishName": "Bagel",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Bagel [hf:poly:bagel-fmxdo49t3in | interior=croissant-pastry] | blade=Rose pink crystal katana sword | board=Deep emerald matte mineral slate slab | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 16476456,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-bagel-fmxdo49t3in-deep-midnight-navy-luxury-hex-mo-2026-12-19T04-13-51.mp4",
+      "caption": "10 → 1,000 cuts on a Bagel = 16.5M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-19T04:38:47.315Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874587229684267",
+        "mediaId": "18193414312417793",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874587229684267",
+        "cdnUrl": null,
+        "firstCommentId": "17926056057462986",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18121237355597538",
+          "creationId": "17874587277684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1773874104156744",
+          "postId": "122116364421557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1773874104156744/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2294390834472462",
+          "postId": "914820998355846"
+        },
+        "caption": "10 → 1,000 cuts on a Bagel = 16.5M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "YAVp29OApNI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/YAVp29OApNI"
+        }
+      }
     }
   ]
 }
