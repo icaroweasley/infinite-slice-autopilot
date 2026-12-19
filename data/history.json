@@ -16708,6 +16708,75 @@
           "url": "https://www.youtube.com/shorts/YAVp29OApNI"
         }
       }
+    },
+    {
+      "id": "slice-1797677308543",
+      "createdAt": "2026-12-19T10:48:28.543Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:Transformers_Age_of_Extinction_Stomp_and_Chomp_Grimlock_Figure",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.095,
+      "slug": "3d-gso-transformers-age-of-extinction-s",
+      "name": "Transformers Age Of Extinction Stomp",
+      "englishName": "Transformers Age Of Extinction Stomp",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Dark walnut wood and turquoise epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Transformers Age Of Extinction Stomp [hf:gso:Transformers_Age_of_Extinction_Stomp_and_Chomp_Grimlock_Figure | interior=anatomy-bones] | blade=Mint frosted crystal butcher cleaver | board=Dark walnut wood and turquoise epoxy resin river board | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 4384543,
+      "durationSec": 14.467,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-gso-transformers-age-of-extin-peach-coral-warm-summer-tile-stu-2026-12-19T10-15-31.mp4",
+      "caption": "Did you guess what's inside this Transformers Age Of Extinction Stomp before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-19T10:50:13.488Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874657042684267",
+        "mediaId": "18657175627044245",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874657042684267",
+        "cdnUrl": null,
+        "firstCommentId": "17918286342292995",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17996803665074332",
+          "creationId": "17874657201684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1184657054036410",
+          "postId": "122116446111557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1184657054036410/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1791669255870953",
+          "postId": "40930024546612239"
+        },
+        "caption": "Did you guess what's inside this Transformers Age Of Extinction Stomp before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "oL75zSC9dIY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/oL75zSC9dIY"
+        }
+      }
     }
   ]
 }
