@@ -17386,6 +17386,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797720480117",
+      "createdAt": "2026-12-19T22:48:00.117Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:papaya-0ygd5c0sz12",
+      "interiorStyle": "sweet-potato",
+      "solidRatio": 0.1851,
+      "slug": "3d-poly-papaya-0ygd5c0sz12",
+      "name": "Papaya",
+      "englishName": "Papaya",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Burgundy mahogany herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "conceptSummary": "Papaya [hf:poly:papaya-0ygd5c0sz12 | interior=sweet-potato] | blade=1000C glowing red-hot chef knife | board=Burgundy mahogany herringbone parquet cutting board | studio=Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 7220244,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-papaya-0ygd5c0sz12-cyberpunk-violet-neon-brushed-me-2026-12-19T22-19-14.mp4",
+      "caption": "Did you guess what's inside this Papaya before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-19T22:49:50.445Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874816927684267",
+        "mediaId": "17918330772591502",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874816927684267",
+        "cdnUrl": null,
+        "firstCommentId": "17976771963192241",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18226556221340545",
+          "creationId": "17874816972684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1533335213196346",
+          "postId": "122116656351557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1533335213196346/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1875186383619873",
+          "postId": "2717764792012201"
+        },
+        "caption": "Did you guess what's inside this Papaya before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "DIixiI5Gz6Y",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/DIixiI5Gz6Y"
+        }
+      }
     }
   ]
 }
