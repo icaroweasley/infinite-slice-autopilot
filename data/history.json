@@ -17524,6 +17524,75 @@
           "url": "https://www.youtube.com/shorts/HgbHt8O-8Rg"
         }
       }
+    },
+    {
+      "id": "slice-1797763241383",
+      "createdAt": "2026-12-20T10:40:41.383Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "gso:TURBOPROP_AIRPLANE_WITH_PILOT",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1047,
+      "slug": "3d-gso-turboprop-airplane-with-pilot",
+      "name": "TURBOPROP AIRPLANE WITH PILOT",
+      "englishName": "TURBOPROP AIRPLANE WITH PILOT",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "conceptSummary": "TURBOPROP AIRPLANE WITH PILOT [hf:gso:TURBOPROP_AIRPLANE_WITH_PILOT | interior=anatomy-bones] | blade=Chrome steel pastry scraper blade | board=Maple wood and amethyst purple epoxy resin river board | studio=Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 4490016,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-gso-turboprop-airplane-with-p-dusty-lavender-architectural-min-2026-12-20T10-18-20.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this TURBOPROP AIRPLANE WITH PILOT? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-20T10:42:17.037Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874943395684267",
+        "mediaId": "18175516174520921",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874943395684267",
+        "cdnUrl": null,
+        "firstCommentId": "17921623698263484",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17885237637543307",
+          "creationId": "17874943485684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1650930819628719",
+          "postId": "122116810449557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1650930819628719/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1039791081858902",
+          "postId": "1240942721790317"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this TURBOPROP AIRPLANE WITH PILOT? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "fQVMx6nOchA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/fQVMx6nOchA"
+        }
+      }
     }
   ]
 }
