@@ -17455,6 +17455,75 @@
           "url": "https://www.youtube.com/shorts/DIixiI5Gz6Y"
         }
       }
+    },
+    {
+      "id": "slice-1797741913221",
+      "createdAt": "2026-12-20T04:45:13.221Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:steam-bun-bqn4oe3kxxo",
+      "interiorStyle": "croissant-pastry",
+      "solidRatio": 0.4931,
+      "slug": "3d-poly-steam-bun-bqn4oe3kxxo",
+      "name": "Steam Bun",
+      "englishName": "Steam Bun",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "Steam Bun [hf:poly:steam-bun-bqn4oe3kxxo | interior=croissant-pastry] | blade=Brushed titanium santoku knife with coral handle | board=White Carrara travertine stone slab with mineral clouds | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 18833206,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-steam-bun-bqn4oe3kxxo-pastel-blush-pink-parisian-patis-2026-12-20T04-18-43.mp4",
+      "caption": "10 → 1,000 cuts on a Steam Bun = 18.8M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-20T04:47:02.115Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17874869766684267",
+        "mediaId": "18062937638599065",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17874869766684267",
+        "cdnUrl": null,
+        "firstCommentId": "17939191584144083",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18110458508637548",
+          "creationId": "17874869982684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "3178586355678444",
+          "postId": "122116737327557835",
+          "permalinkUrl": "https://www.facebook.com/reel/3178586355678444/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1720247742792910",
+          "postId": "4818314115056441"
+        },
+        "caption": "10 → 1,000 cuts on a Steam Bun = 18.8M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "HgbHt8O-8Rg",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/HgbHt8O-8Rg"
+        }
+      }
     }
   ]
 }
