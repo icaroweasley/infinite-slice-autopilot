@@ -18245,6 +18245,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797806333279",
+      "createdAt": "2026-12-20T22:38:53.279Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:maple-syrup-1-fruswgznz",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.3439,
+      "slug": "3d-poly-maple-syrup-1-fruswgznz",
+      "name": "Maple Syrup",
+      "englishName": "Maple Syrup",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural golden Japanese striped bamboo board",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Maple Syrup [hf:poly:maple-syrup-1-fruswgznz | interior=stone-mineral] | blade=Emerald green plasma lightsaber | board=Natural golden Japanese striped bamboo board | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 12009699,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-maple-syrup-1-fruswgznz-amalfi-lemon-yellow-sunny-medite-2026-12-20T22-17-28.mp4",
+      "caption": "LIKE if this Maple Syrup fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-20T22:40:31.252Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875089369684267",
+        "mediaId": "17922414780519006",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875089369684267",
+        "cdnUrl": null,
+        "firstCommentId": "18149813992606759",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18123342790811514",
+          "creationId": "17875089549684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1928053591700613",
+          "postId": "122117013861557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1928053591700613/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2245882692633077",
+          "postId": "2046265479373091"
+        },
+        "caption": "LIKE if this Maple Syrup fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "1grnDM7BOYA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/1grnDM7BOYA"
+        }
+      }
     }
   ]
 }
