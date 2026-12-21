@@ -18383,6 +18383,75 @@
           "url": "https://www.youtube.com/shorts/DR_EarJlWro"
         }
       }
+    },
+    {
+      "id": "slice-1797847272032",
+      "createdAt": "2026-12-21T10:01:12.032Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:ring-pop-7ykbpo4vuvo",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1564,
+      "slug": "3d-poly-ring-pop-7ykbpo4vuvo",
+      "name": "Ring Pop",
+      "englishName": "Ring Pop",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "conceptSummary": "Ring Pop [hf:poly:ring-pop-7ykbpo4vuvo | interior=stone-mineral] | blade=Mirror-polished Japanese chef knife with dark walnut handle | board=White Carrara travertine stone slab with mineral clouds | studio=Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 6793275,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-ring-pop-7ykbpo4vuvo-cream-travertine-warm-daylight-i-2026-12-21T09-46-21.mp4",
+      "caption": "10 → 1,000 cuts on a Ring Pop = 6.8M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-21T10:02:52.363Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875200966684267",
+        "mediaId": "18130130458914425",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875200966684267",
+        "cdnUrl": null,
+        "firstCommentId": "18144846136545522",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18394768741234951",
+          "creationId": "17875201335684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2385476925578402",
+          "postId": "122117187141557835",
+          "permalinkUrl": null,
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1173264065253110",
+          "postId": "1867982534334814"
+        },
+        "caption": "10 → 1,000 cuts on a Ring Pop = 6.8M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "PLThMl0YLiI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/PLThMl0YLiI"
+        }
+      }
     }
   ]
 }
