@@ -18452,6 +18452,75 @@
           "url": "https://www.youtube.com/shorts/PLThMl0YLiI"
         }
       }
+    },
+    {
+      "id": "slice-1797849868810",
+      "createdAt": "2026-12-21T10:44:28.810Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:jus-9v9ei8ven55",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.4052,
+      "slug": "3d-poly-jus-9v9ei8ven55",
+      "name": "Jus",
+      "englishName": "Jus",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Jus [hf:poly:jus-9v9ei8ven55 | interior=stone-mineral] | blade=Solid 24k gold Chinese cleaver | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 14040546,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-jus-9v9ei8ven55-emerald-botanical-ceramic-fluted-2026-12-21T10-20-39.mp4",
+      "caption": "LIKE if this Jus fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-21T10:46:10.824Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875208217684267",
+        "mediaId": "18052566302818736",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875208217684267",
+        "cdnUrl": null,
+        "firstCommentId": "18127819220074173",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17917762929489501",
+          "creationId": "17875208379684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1454858649971325",
+          "postId": "122117200683557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1454858649971325/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1774080920948389",
+          "postId": "1865376901256332"
+        },
+        "caption": "LIKE if this Jus fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "5pMp3ty2Qg8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/5pMp3ty2Qg8"
+        }
+      }
     }
   ]
 }
