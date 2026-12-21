@@ -18314,6 +18314,75 @@
           "url": "https://www.youtube.com/shorts/1grnDM7BOYA"
         }
       }
+    },
+    {
+      "id": "slice-1797828258030",
+      "createdAt": "2026-12-21T04:44:18.030Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "nasa:apollo-lunar-module",
+      "interiorStyle": "galaxy-nebula",
+      "solidRatio": 0.1448,
+      "slug": "3d-apollo-lunar-lander",
+      "name": "Apollo Lunar Lander",
+      "englishName": "Apollo Lunar Lander",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Honey oak amber herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "conceptSummary": "Apollo Lunar Lander [hf:nasa:apollo-lunar-module | interior=galaxy-nebula] | blade=Cyan ice plasma lightsaber | board=Honey oak amber herringbone parquet cutting board | studio=Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 6529290,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-apollo-lunar-lander-mint-sage-nordic-daylight-cerami-2026-12-21T04-19-04.mp4",
+      "caption": "10 → 1,000 cuts on an Apollo Lunar Lander = 6.5M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-21T04:45:57.065Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875143582684267",
+        "mediaId": "17922941418559253",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875143582684267",
+        "cdnUrl": null,
+        "firstCommentId": "18122454544801542",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18405347926203857",
+          "creationId": "17875143651684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "3463405967201173",
+          "postId": "122117072769557835",
+          "permalinkUrl": "https://www.facebook.com/reel/3463405967201173/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1178821631174265",
+          "postId": "1886310819352379"
+        },
+        "caption": "10 → 1,000 cuts on an Apollo Lunar Lander = 6.5M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "DR_EarJlWro",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/DR_EarJlWro"
+        }
+      }
     }
   ]
 }
