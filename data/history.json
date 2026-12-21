@@ -18521,6 +18521,75 @@
           "url": "https://www.youtube.com/shorts/5pMp3ty2Qg8"
         }
       }
+    },
+    {
+      "id": "slice-1797871062213",
+      "createdAt": "2026-12-21T16:37:42.213Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:gun-albeosoopxn",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1143,
+      "slug": "3d-poly-gun-albeosoopxn",
+      "name": "Gun",
+      "englishName": "Gun",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with bright glow edge",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Gun [hf:poly:gun-albeosoopxn | interior=stone-mineral] | blade=Brushed titanium santoku knife with coral handle | board=Frosted mint ice glass slab with bright glow edge | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 4309243,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-gun-albeosoopxn-peach-coral-warm-summer-tile-stu-2026-12-21T16-16-49.mp4",
+      "caption": "LIKE if this Gun fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-21T16:39:16.501Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875292730684267",
+        "mediaId": "18123034505599860",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875292730684267",
+        "cdnUrl": null,
+        "firstCommentId": "17930947323443632",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18002036499058428",
+          "creationId": "17875292913684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1845154486531278",
+          "postId": "122117329161557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1845154486531278/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1192866427057058",
+          "postId": "1486356326289160"
+        },
+        "caption": "LIKE if this Gun fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "elfQaYWsr-s",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/elfQaYWsr-s"
+        }
+      }
     }
   ]
 }
