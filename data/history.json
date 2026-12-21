@@ -18590,6 +18590,75 @@
           "url": "https://www.youtube.com/shorts/elfQaYWsr-s"
         }
       }
+    },
+    {
+      "id": "slice-1797892218236",
+      "createdAt": "2026-12-21T22:30:18.236Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:grapefruit-1szrbiccf7q",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2265,
+      "slug": "3d-poly-grapefruit-1szrbiccf7q",
+      "name": "Grapefruit",
+      "englishName": "Grapefruit",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut and cherry end-grain butcher block board",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Grapefruit [hf:poly:grapefruit-1szrbiccf7q | interior=stone-mineral] | blade=Rose pink crystal katana sword | board=Walnut and cherry end-grain butcher block board | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 7428046,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-grapefruit-1szrbiccf7q-deep-midnight-navy-luxury-hex-mo-2026-12-21T22-16-09.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Grapefruit? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-21T22:31:51.429Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875359486684267",
+        "mediaId": "18119097293168475",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875359486684267",
+        "cdnUrl": null,
+        "firstCommentId": "17919027570488974",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18358646197265240",
+          "creationId": "17875359561684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1338992865039771",
+          "postId": "122117412147557835",
+          "permalinkUrl": null,
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1742569097430813",
+          "postId": "1165900303092777"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Grapefruit? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "jdDg4-HEdbE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/jdDg4-HEdbE"
+        }
+      }
     }
   ]
 }
