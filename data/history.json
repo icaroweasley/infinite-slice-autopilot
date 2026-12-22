@@ -19380,6 +19380,75 @@
           "url": "https://www.youtube.com/shorts/qkXUpCWCB2A"
         }
       }
+    },
+    {
+      "id": "slice-1797936618840",
+      "createdAt": "2026-12-22T10:50:18.840Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:green-oline-ci-i-b4pv6s",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.4889,
+      "slug": "3d-poly-green-oline-ci-i-b4pv6s",
+      "name": "Green Oline",
+      "englishName": "Green Oline",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Charcoal matte slate stone with rose-gold flecks",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "conceptSummary": "Green Oline [hf:poly:green-oline-ci-i-b4pv6s | interior=stone-mineral] | blade=Copper-forged serrated precision saw | board=Charcoal matte slate stone with rose-gold flecks | studio=Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 18808575,
+      "durationSec": 14.45,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-green-oline-ci-i-b4pv6s-turquoise-coastal-spa-hex-mosaic-2026-12-22T10-21-07.mp4",
+      "caption": "Did you guess what's inside this Green Oline before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-22T10:51:58.673Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875483080684267",
+        "mediaId": "17903469093392566",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875483080684267",
+        "cdnUrl": null,
+        "firstCommentId": "17889051906628638",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17956827069361401",
+          "creationId": "17875483164684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1688832552715157",
+          "postId": "122117575137557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1688832552715157/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4471018919828911",
+          "postId": "2324871038086432"
+        },
+        "caption": "Did you guess what's inside this Green Oline before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "5JcniBEVkdE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/5JcniBEVkdE"
+        }
+      }
     }
   ]
 }
