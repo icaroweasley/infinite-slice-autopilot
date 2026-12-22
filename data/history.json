@@ -19311,6 +19311,75 @@
           "url": "https://www.youtube.com/shorts/9PlhGKEyBFw"
         }
       }
+    },
+    {
+      "id": "slice-1797915361292",
+      "createdAt": "2026-12-22T04:56:01.292Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:raspberries-168mjyvccsm",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1852,
+      "slug": "3d-poly-raspberries-168mjyvccsm",
+      "name": "Raspberries",
+      "englishName": "Raspberries",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "conceptSummary": "Raspberries [hf:poly:raspberries-168mjyvccsm | interior=stone-mineral] | blade=Translucent sapphire diamond crystal blade | board=Maple wood and amethyst purple epoxy resin river board | studio=Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 7427661,
+      "durationSec": 14.467,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-raspberries-168mjyvccsm-cyberpunk-violet-neon-brushed-me-2026-12-22T04-17-35.mp4",
+      "caption": "LIKE if this Raspberries fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-22T04:57:48.147Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875419849684267",
+        "mediaId": "18147185326618722",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875419849684267",
+        "cdnUrl": null,
+        "firstCommentId": "18119122628524998",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17942794275126320",
+          "creationId": "17875419915684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2599563560519645",
+          "postId": "122117494209557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2599563560519645/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1798445494571026",
+          "postId": "2640937946375572"
+        },
+        "caption": "LIKE if this Raspberries fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "qkXUpCWCB2A",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/qkXUpCWCB2A"
+        }
+      }
     }
   ]
 }
