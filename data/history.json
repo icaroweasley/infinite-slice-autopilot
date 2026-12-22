@@ -19242,6 +19242,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1797912596183",
+      "createdAt": "2026-12-22T04:09:56.183Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:black-olive-bqyjd9qwefi",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.5018,
+      "slug": "3d-poly-black-olive-bqyjd9qwefi",
+      "name": "Black Olive",
+      "englishName": "Black Olive",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Terracotta and warm cream ceramic checkerboard board",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "conceptSummary": "Black Olive [hf:poly:black-olive-bqyjd9qwefi | interior=stone-mineral] | blade=Chrome steel pastry scraper blade | board=Terracotta and warm cream ceramic checkerboard board | studio=Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 19691800,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-black-olive-bqyjd9qwefi-cream-travertine-warm-daylight-i-2026-12-22T03-39-33.mp4",
+      "caption": "Did you guess what's inside this Black Olive before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-22T04:11:35.427Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875411401684267",
+        "mediaId": "18244589026320965",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875411401684267",
+        "cdnUrl": null,
+        "firstCommentId": "18508460266106458",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18134570068866787",
+          "creationId": "17875411482684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1208082621603124",
+          "postId": "122117478531557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1208082621603124/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4433044470358896",
+          "postId": "1896632954991946"
+        },
+        "caption": "Did you guess what's inside this Black Olive before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "9PlhGKEyBFw",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/9PlhGKEyBFw"
+        }
+      }
     }
   ]
 }
