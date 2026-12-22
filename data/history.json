@@ -19518,6 +19518,75 @@
           "url": "https://www.youtube.com/shorts/Nvvk0rUK5gQ"
         }
       }
+    },
+    {
+      "id": "slice-1797980025634",
+      "createdAt": "2026-12-22T22:53:45.634Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:cinnamon-roll-0dvvb-fyrht",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1799,
+      "slug": "3d-poly-cinnamon-roll-0dvvb-fyrht",
+      "name": "Cinnamon Roll",
+      "englishName": "Cinnamon Roll",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Cinnamon Roll [hf:poly:cinnamon-roll-0dvvb-fyrht | interior=stone-mineral] | blade=Ruby red glowing plasma katana | board=Deep emerald matte mineral slate slab | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 3418485,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-cinnamon-roll-0dvvb-fyrh-peach-coral-warm-summer-tile-stu-2026-12-22T22-30-47.mp4",
+      "caption": "Did you guess what's inside this Cinnamon Roll before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-22T22:55:25.935Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875637772684267",
+        "mediaId": "17974474182244043",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875637772684267",
+        "cdnUrl": null,
+        "firstCommentId": "18365778997222554",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18122885107797349",
+          "creationId": "17875637937684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1558143329701620",
+          "postId": "122117739933557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1558143329701620/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1882681003066834",
+          "postId": "2214550185869010"
+        },
+        "caption": "Did you guess what's inside this Cinnamon Roll before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "4I5ycDd9YOA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/4I5ycDd9YOA"
+        }
+      }
     }
   ]
 }
