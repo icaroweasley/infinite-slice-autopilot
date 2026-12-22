@@ -19449,6 +19449,75 @@
           "url": "https://www.youtube.com/shorts/5JcniBEVkdE"
         }
       }
+    },
+    {
+      "id": "slice-1797956976287",
+      "createdAt": "2026-12-22T16:29:36.287Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:potatoes-7gft-stuxul",
+      "interiorStyle": "ginger-root",
+      "solidRatio": 0.3096,
+      "slug": "3d-poly-potatoes-7gft-stuxul",
+      "name": "Potatoes",
+      "englishName": "Potatoes",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Royal cobalt ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Potatoes [hf:poly:potatoes-7gft-stuxul | interior=ginger-root] | blade=1000C glowing red-hot chef knife | board=Royal cobalt ceramic checkerboard tile cutting board | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 11693973,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-potatoes-7gft-stuxul-espresso-bronze-industrial-coppe-2026-12-22T16-13-10.mp4",
+      "caption": "10 → 1,000 cuts on a Potatoes = 11.7M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-22T16:31:13.704Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875556730684267",
+        "mediaId": "18140464820500136",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875556730684267",
+        "cdnUrl": null,
+        "firstCommentId": "18015833955005395",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18035949689920115",
+          "creationId": "17875556823684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1497300892498101",
+          "postId": "122117670201557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1497300892498101/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1649695223131697",
+          "postId": "1661334438336923"
+        },
+        "caption": "10 → 1,000 cuts on a Potatoes = 11.7M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Nvvk0rUK5gQ",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Nvvk0rUK5gQ"
+        }
+      }
     }
   ]
 }
