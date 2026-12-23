@@ -20153,6 +20153,75 @@
           "url": "https://www.youtube.com/shorts/viBtCR0H1d4"
         }
       }
+    },
+    {
+      "id": "slice-1798065514722",
+      "createdAt": "2026-12-23T22:38:34.722Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:glass-9i3zppfeif3",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2067,
+      "slug": "3d-poly-glass-9i3zppfeif3",
+      "name": "Glass",
+      "englishName": "Glass",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Honey oak amber herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Glass [hf:poly:glass-9i3zppfeif3 | interior=stone-mineral] | blade=Solid 24k gold Chinese cleaver | board=Honey oak amber herringbone parquet cutting board | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 7339794,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-glass-9i3zppfeif3-warm-terracotta-sunset-plaster-a-2026-12-23T22-17-02.mp4",
+      "caption": "LIKE if this Glass fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-23T22:40:10.574Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875905093684267",
+        "mediaId": "17962188933272069",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875905093684267",
+        "cdnUrl": null,
+        "firstCommentId": "18105055493452801",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18122805647026975",
+          "creationId": "17875905171684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2995663764140745",
+          "postId": "122118091083557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2995663764140745/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1260369276553096",
+          "postId": "1175842981515499"
+        },
+        "caption": "LIKE if this Glass fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "8JIsgPSrY0g",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/8JIsgPSrY0g"
+        }
+      }
     }
   ]
 }
