@@ -20084,6 +20084,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1798044625448",
+      "createdAt": "2026-12-23T16:50:25.448Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:the-cod-father-7vi2swbdbej",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1799,
+      "slug": "3d-poly-the-cod-father-7vi2swbdbej",
+      "name": "Cod Father",
+      "englishName": "Cod Father",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic chef cutting slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Cod Father [hf:poly:the-cod-father-7vi2swbdbej | interior=stone-mineral] | blade=Luxury metallic black credit card with gold chip | board=Brushed copper metallic chef cutting slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 7052704,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-the-cod-father-7vi2swbdb-amalfi-lemon-yellow-sunny-medite-2026-12-23T16-21-03.mp4",
+      "caption": "Did you guess what's inside this Cod Father before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-23T16:52:17.152Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875849317684267",
+        "mediaId": "17918307711666005",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875849317684267",
+        "cdnUrl": null,
+        "firstCommentId": "18130282240907316",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18153361429570936",
+          "creationId": "17875849623684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1742842437440982",
+          "postId": "122118015447557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1742842437440982/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "3496954833937105",
+          "postId": "2205230990066983"
+        },
+        "caption": "Did you guess what's inside this Cod Father before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "viBtCR0H1d4",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/viBtCR0H1d4"
+        }
+      }
     }
   ]
 }
