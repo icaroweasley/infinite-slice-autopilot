@@ -21012,6 +21012,75 @@
           "url": "https://www.youtube.com/shorts/274q7ER80A8"
         }
       }
+    },
+    {
+      "id": "slice-1798152209488",
+      "createdAt": "2026-12-24T22:43:29.488Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:bulldozer-9-cyy0xbvki",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1625,
+      "slug": "3d-poly-bulldozer-9-cyy0xbvki",
+      "name": "Bulldozer",
+      "englishName": "Bulldozer",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "Bulldozer [hf:poly:bulldozer-9-cyy0xbvki | interior=stone-mineral] | blade=Rose pink crystal katana sword | board=White Carrara travertine stone slab with mineral clouds | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 6383198,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-bulldozer-9-cyy0xbvki-pastel-blush-pink-parisian-patis-2026-12-24T22-15-17.mp4",
+      "caption": "10 → 1,000 cuts on a Bulldozer = 6.4M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-24T22:45:07.336Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876214111684267",
+        "mediaId": "18161240638545080",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876214111684267",
+        "cdnUrl": null,
+        "firstCommentId": "17878112088640394",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17918169498575749",
+          "creationId": "17876214183684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1491652235818668",
+          "postId": "122118431115557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1491652235818668/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2456596025146920",
+          "postId": "1647974313323601"
+        },
+        "caption": "10 → 1,000 cuts on a Bulldozer = 6.4M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "rWPjw7G6bGQ",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/rWPjw7G6bGQ"
+        }
+      }
     }
   ]
 }
