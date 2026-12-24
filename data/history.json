@@ -20805,6 +20805,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1798086932335",
+      "createdAt": "2026-12-24T04:35:32.335Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "direct-glb",
+      "modelAssetId": "os3a:pm-ca-world/CAIO_Whale_01",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0901,
+      "slug": "3d-os3a-caio-whale-01",
+      "name": "CAIO Whale",
+      "englishName": "CAIO Whale",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "CAIO Whale [direct-glb:os3a:pm-ca-world/CAIO_Whale_01 | interior=anatomy-bones] | blade=Cyan ice plasma lightsaber | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 3338766,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-os3a-caio-whale-01-amalfi-lemon-yellow-sunny-medite-2026-12-24T04-15-25.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this CAIO Whale? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-24T04:37:17.444Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17875969056684267",
+        "mediaId": "18178571515459551",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17875969056684267",
+        "cdnUrl": null,
+        "firstCommentId": "18107553212645309",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18101399036149978",
+          "creationId": "17875969272684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2572428033248227",
+          "postId": "122118164523557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2572428033248227/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1163231793018163",
+          "postId": "2079394372759512"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this CAIO Whale? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "iEaQr-SpRS8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/iEaQr-SpRS8"
+        }
+      }
     }
   ]
 }
