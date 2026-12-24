@@ -20874,6 +20874,75 @@
           "url": "https://www.youtube.com/shorts/iEaQr-SpRS8"
         }
       }
+    },
+    {
+      "id": "slice-1798108671740",
+      "createdAt": "2026-12-24T10:37:51.740Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:ape-2wrk-94ipnu",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.117,
+      "slug": "3d-poly-ape-2wrk-94ipnu",
+      "name": "Ape",
+      "englishName": "Ape",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Royal cobalt ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Ape [hf:poly:ape-2wrk-94ipnu | interior=anatomy-bones] | blade=Copper-forged serrated precision saw | board=Royal cobalt ceramic checkerboard tile cutting board | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 5029598,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-ape-2wrk-94ipnu-warm-fluted-wood-japanese-minima-2026-12-24T10-17-27.mp4",
+      "caption": "LIKE if this Ape fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-24T10:39:39.210Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876036961684267",
+        "mediaId": "17961861237295343",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876036961684267",
+        "cdnUrl": null,
+        "firstCommentId": "18174634507486068",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17920980786500406",
+          "creationId": "17876037288684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1214887407628224",
+          "postId": "122118232575557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1214887407628224/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1834063357900965",
+          "postId": "3243959359268327"
+        },
+        "caption": "LIKE if this Ape fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "xnIXmBYGS78",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/xnIXmBYGS78"
+        }
+      }
     }
   ]
 }
