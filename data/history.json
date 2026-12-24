@@ -20943,6 +20943,75 @@
           "url": "https://www.youtube.com/shorts/xnIXmBYGS78"
         }
       }
+    },
+    {
+      "id": "slice-1798129938796",
+      "createdAt": "2026-12-24T16:32:18.796Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:camping-stuff-3gsisgruyft",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1043,
+      "slug": "3d-poly-camping-stuff-3gsisgruyft",
+      "name": "Camping Stuff",
+      "englishName": "Camping Stuff",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Burgundy mahogany herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Camping Stuff [hf:poly:camping-stuff-3gsisgruyft | interior=stone-mineral] | blade=Blue Damascus steel samurai katana with gold guard | board=Burgundy mahogany herringbone parquet cutting board | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 4653747,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-camping-stuff-3gsisgruyf-warm-terracotta-sunset-plaster-a-2026-12-24T16-15-44.mp4",
+      "caption": "10 → 1,000 cuts on a Camping Stuff = 4.7M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-24T16:33:56.744Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876134755684267",
+        "mediaId": "17896741635619216",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876134755684267",
+        "cdnUrl": null,
+        "firstCommentId": "18349463419274959",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17996954511079365",
+          "creationId": "17876134896684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1039143748620816",
+          "postId": "122118340713557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1039143748620816/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1507509758223556",
+          "postId": "3024399627893250"
+        },
+        "caption": "10 → 1,000 cuts on a Camping Stuff = 4.7M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "274q7ER80A8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/274q7ER80A8"
+        }
+      }
     }
   ]
 }
