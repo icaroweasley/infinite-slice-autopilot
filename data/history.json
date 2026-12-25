@@ -21716,6 +21716,75 @@
           "url": "https://www.youtube.com/shorts/4tuiUaNDACg"
         }
       }
+    },
+    {
+      "id": "slice-1798216781554",
+      "createdAt": "2026-12-25T16:39:41.554Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:tractor-eixgnd1wn5q",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1713,
+      "slug": "3d-poly-tractor-eixgnd1wn5q",
+      "name": "Tractor",
+      "englishName": "Tractor",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "conceptSummary": "Tractor [hf:poly:tractor-eixgnd1wn5q | interior=stone-mineral] | blade=Translucent sapphire diamond crystal blade | board=Black obsidian terrazzo stone slab with gold chips | studio=Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 6104046,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-tractor-eixgnd1wn5q-mint-sage-nordic-daylight-cerami-2026-12-25T16-12-30.mp4",
+      "caption": "10 → 1,000 cuts on a Tractor = 6.1M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-25T16:41:15.306Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876471070684267",
+        "mediaId": "18138365212763428",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876471070684267",
+        "cdnUrl": null,
+        "firstCommentId": "18093508760298568",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17953416792360917",
+          "creationId": "17876471382684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1544340662093898",
+          "postId": "122118646869557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1544340662093898/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1167144745726587",
+          "postId": "1162009783274566"
+        },
+        "caption": "10 → 1,000 cuts on a Tractor = 6.1M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "uJ0vaOct2co",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/uJ0vaOct2co"
+        }
+      }
     }
   ]
 }
