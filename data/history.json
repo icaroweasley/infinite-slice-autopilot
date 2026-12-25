@@ -21578,6 +21578,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1798172682016",
+      "createdAt": "2026-12-25T04:24:42.016Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:barn-owl-7bgjfcacwkz",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.2875,
+      "slug": "3d-poly-barn-owl-7bgjfcacwkz",
+      "name": "Barn Owl",
+      "englishName": "Barn Owl",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut and cherry end-grain butcher block board",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Barn Owl [hf:poly:barn-owl-7bgjfcacwkz | interior=anatomy-bones] | blade=Brushed titanium santoku knife with coral handle | board=Walnut and cherry end-grain butcher block board | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 10396149,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-barn-owl-7bgjfcacwkz-peach-coral-warm-summer-tile-stu-2026-12-25T04-10-40.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Barn Owl? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-25T04:26:10.627Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876282475684267",
+        "mediaId": "18354022132252627",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876282475684267",
+        "cdnUrl": null,
+        "firstCommentId": "18123807728101897",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18137231023768058",
+          "creationId": "17876282751684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2877522912631789",
+          "postId": "122118484497557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2877522912631789/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2473341963199386",
+          "postId": "1717123370047444"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Barn Owl? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "-uuM5FUSkrI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/-uuM5FUSkrI"
+        }
+      }
     }
   ]
 }
