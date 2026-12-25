@@ -21081,6 +21081,503 @@
           "url": "https://www.youtube.com/shorts/rWPjw7G6bGQ"
         }
       }
+    },
+    {
+      "id": "slice-1798162271115",
+      "createdAt": "2026-12-25T01:31:11.115Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:corn2-dxh3bckoqb6",
+      "interiorStyle": "sweet-potato",
+      "solidRatio": 0.2847,
+      "slug": "3d-poly-corn2-dxh3bckoqb6",
+      "name": "Corn2",
+      "englishName": "Corn2",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Burgundy mahogany herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 11180340,
+      "durationSec": 57.25,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.111Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271124",
+      "createdAt": "2026-12-25T01:31:11.124Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:fox-9c-mlnfxaor",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.116,
+      "slug": "3d-poly-fox-9c-mlnfxaor",
+      "name": "Fox",
+      "englishName": "Fox",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Terracotta and warm cream ceramic checkerboard board",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4816872,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.121Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271132",
+      "createdAt": "2026-12-25T01:31:11.132Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:mustard-0e48cwwcnzw",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1477,
+      "slug": "3d-poly-mustard-0e48cwwcnzw",
+      "name": "Mustard",
+      "englishName": "Mustard",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural golden Japanese striped bamboo board",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 5983166,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.129Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271140",
+      "createdAt": "2026-12-25T01:31:11.140Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:crab-2dgm36qzw2u",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1482,
+      "slug": "3d-poly-crab-2dgm36qzw2u",
+      "name": "Crab",
+      "englishName": "Crab",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 3199370,
+      "durationSec": 57.283333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.136Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271148",
+      "createdAt": "2026-12-25T01:31:11.148Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:solar-battery-13jtub3ngr0",
+      "interiorStyle": "wood-grain",
+      "solidRatio": 0.1599,
+      "slug": "3d-poly-solar-battery-13jtub3ngr0",
+      "name": "Solar Battery",
+      "englishName": "Solar Battery",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 6574525,
+      "durationSec": 57.366667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.144Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271162",
+      "createdAt": "2026-12-25T01:31:11.162Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:igloo-4cnw6zpb4x3",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1119,
+      "slug": "3d-poly-igloo-4cnw6zpb4x3",
+      "name": "Igloo",
+      "englishName": "Igloo",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4167991,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.155Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271171",
+      "createdAt": "2026-12-25T01:31:11.171Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:donit-cato-0trcntbyr7s",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1714,
+      "slug": "3d-poly-donit-cato-0trcntbyr7s",
+      "name": "Donit & Cato",
+      "englishName": "Donit & Cato",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with bright glow edge",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 7017690,
+      "durationSec": 57.316667,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.167Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271179",
+      "createdAt": "2026-12-25T01:31:11.179Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:cashew-3emt-egcoxo",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.3927,
+      "slug": "3d-poly-cashew-3emt-egcoxo",
+      "name": "Cashew",
+      "englishName": "Cashew",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Honey oak amber herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 11015278,
+      "durationSec": 57.333333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.175Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271187",
+      "createdAt": "2026-12-25T01:31:11.187Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:outlet-axeo61lew8u",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1881,
+      "slug": "3d-poly-outlet-axeo61lew8u",
+      "name": "Outlet",
+      "englishName": "Outlet",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Charcoal matte slate stone with rose-gold flecks",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4734049,
+      "durationSec": 57.3,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.183Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271203",
+      "createdAt": "2026-12-25T01:31:11.203Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:tip-top-bsnjlgktwls",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2619,
+      "slug": "3d-poly-tip-top-bsnjlgktwls",
+      "name": "Tip Top",
+      "englishName": "Tip Top",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 8843645,
+      "durationSec": 57.283333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.200Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "slice-1798162271211",
+      "createdAt": "2026-12-25T01:31:11.211Z",
+      "status": "published",
+      "format": "youtube-longform-slot",
+      "source": "cloud-longform-ep23",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:jellyfish-da5osns0rzj",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1252,
+      "slug": "3d-poly-jellyfish-da5osns0rzj",
+      "name": "Jellyfish",
+      "englishName": "Jellyfish",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic chef cutting slab",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "maxCubes": 4815604,
+      "durationSec": 58.633333,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publishedAt": "2026-12-25T01:31:11.207Z",
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
+    },
+    {
+      "id": "longform-ep23-1798162271219",
+      "createdAt": "2026-12-25T01:31:11.219Z",
+      "publishedAt": "2026-12-25T01:31:11.219Z",
+      "status": "published",
+      "format": "youtube-longform",
+      "episodeNumber": 23,
+      "englishName": "Slicing Corn2, Fox & 9 More! 10 Min 60 FPS ASMR #23",
+      "objectCount": 11,
+      "durationSec": 634.8,
+      "durationFormatted": "10:34",
+      "totalCubes": 72348530,
+      "resolution": "1280x720",
+      "fps": 60,
+      "publish": {
+        "youtube": {
+          "provider": "youtube-api-longform",
+          "videoId": "neHUotQxeMo",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/watch?v=neHUotQxeMo",
+          "thumbnailSet": true
+        }
+      }
     }
   ]
 }
