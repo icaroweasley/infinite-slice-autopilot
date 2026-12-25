@@ -21647,6 +21647,75 @@
           "url": "https://www.youtube.com/shorts/-uuM5FUSkrI"
         }
       }
+    },
+    {
+      "id": "slice-1798194322488",
+      "createdAt": "2026-12-25T10:25:22.488Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:old-skool-arcade-0rarq1phnj3",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.195,
+      "slug": "3d-poly-old-skool-arcade-0rarq1phnj3",
+      "name": "Old Skool Arcade Cabinet",
+      "englishName": "Old Skool Arcade Cabinet",
+      "cutterId": "custom",
+      "cutterPrompt": "Luminous violet laser-etched tungsten carbide chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Cobalt blue and terracotta orange ceramic checkerboard cutting slab",
+      "envId": "custom",
+      "envPrompt": "Vibrant sunny yellow vertical ribbed ceramic studio wall",
+      "conceptSummary": "Old Skool Arcade Cabinet [hf:poly:old-skool-arcade-0rarq1phnj3 | interior=tech-pcb] | blade=Luminous violet laser-etched tungsten carbide chef knife | board=Cobalt blue and terracotta orange ceramic checkerboard cutting slab | studio=Vibrant sunny yellow vertical ribbed ceramic studio wall",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 6386816,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-old-skool-arcade-0rarq1p-vibrant-sunny-yellow-vertical-ri-2026-12-25T10-10-15.mp4",
+      "caption": "Slicing this vintage arcade cabinet into 1,000 micro-circuit slices! 🎮\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-25T10:27:01.340Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876375175684267",
+        "mediaId": "18214110583370248",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876375175684267",
+        "cdnUrl": null,
+        "firstCommentId": "18207523678388420",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18361030741280767",
+          "creationId": "17876375496684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1738083551008316",
+          "postId": "122118552741557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1738083551008316/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2361969231046821",
+          "postId": "1087928287678944"
+        },
+        "caption": "Slicing this vintage arcade cabinet into 1,000 micro-circuit slices! 🎮\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "4tuiUaNDACg",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/4tuiUaNDACg"
+        }
+      }
     }
   ]
 }
