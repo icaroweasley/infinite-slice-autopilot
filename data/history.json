@@ -21785,6 +21785,75 @@
           "url": "https://www.youtube.com/shorts/uJ0vaOct2co"
         }
       }
+    },
+    {
+      "id": "slice-1798238254132",
+      "createdAt": "2026-12-25T22:37:34.132Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:dog-in-plane-6y6mqye-n1h",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1378,
+      "slug": "3d-poly-dog-in-plane-6y6mqye-n1h",
+      "name": "Dog In Plane",
+      "englishName": "Dog In Plane",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Dog In Plane [hf:poly:dog-in-plane-6y6mqye-n1h | interior=anatomy-bones] | blade=1000C glowing red-hot chef knife | board=Deep emerald matte mineral slate slab | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 6214640,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-dog-in-plane-6y6mqye-n1h-amalfi-lemon-yellow-sunny-medite-2026-12-25T22-15-35.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Dog In Plane? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-25T22:39:14.342Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876541849684267",
+        "mediaId": "18116652644254282",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876541849684267",
+        "cdnUrl": null,
+        "firstCommentId": "18107644205380010",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18130442683928829",
+          "creationId": "17876541873684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1229490933363209",
+          "postId": "122118717783557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1229490933363209/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1711845084000429",
+          "postId": "1713678810294513"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Dog In Plane? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "1yP2Uy6Q0hE",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/1yP2Uy6Q0hE"
+        }
+      }
     }
   ]
 }
