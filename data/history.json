@@ -22420,6 +22420,75 @@
           "url": "https://www.youtube.com/shorts/arcSVPQq05s"
         }
       }
+    },
+    {
+      "id": "slice-1798277329183",
+      "createdAt": "2026-12-26T09:28:49.183Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:calculator-0yu6bdqrvyw",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.131,
+      "slug": "3d-poly-calculator-0yu6bdqrvyw",
+      "name": "Calculator",
+      "englishName": "Calculator",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Terracotta and warm cream ceramic checkerboard board",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Calculator [hf:poly:calculator-0yu6bdqrvyw | interior=stone-mineral] | blade=Rose pink crystal katana sword | board=Terracotta and warm cream ceramic checkerboard board | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 2551424,
+      "durationSec": 14.483,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-calculator-0yu6bdqrvyw-deep-midnight-navy-luxury-hex-mo-2026-12-26T09-10-41.mp4",
+      "caption": "LIKE if this Calculator fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-26T09:30:26.672Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876654895684267",
+        "mediaId": "18043319570896327",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876654895684267",
+        "cdnUrl": null,
+        "firstCommentId": "17993640719876951",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18122888740811357",
+          "creationId": "17876654964684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2173466510200591",
+          "postId": "122118860451557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2173466510200591/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1868496984182322",
+          "postId": "2488105861598432"
+        },
+        "caption": "LIKE if this Calculator fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "7AIYIYuuPU0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/7AIYIYuuPU0"
+        }
+      }
     }
   ]
 }
