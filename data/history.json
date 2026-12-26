@@ -22627,6 +22627,75 @@
           "url": "https://www.youtube.com/shorts/N1t9dIpNduk"
         }
       }
+    },
+    {
+      "id": "slice-1798324779903",
+      "createdAt": "2026-12-26T22:39:39.903Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:airship-cr7rpz4rfgm",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2095,
+      "slug": "3d-poly-airship-cr7rpz4rfgm",
+      "name": "Airship",
+      "englishName": "Airship",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Airship [hf:poly:airship-cr7rpz4rfgm | interior=stone-mineral] | blade=1000C glowing red-hot chef knife | board=Deep emerald matte mineral slate slab | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 8255932,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-airship-cr7rpz4rfgm-warm-fluted-wood-japanese-minima-2026-12-26T22-24-04.mp4",
+      "caption": "Did you guess what's inside this Airship before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-26T22:41:19.614Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876828091684267",
+        "mediaId": "18133083322921509",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876828091684267",
+        "cdnUrl": null,
+        "firstCommentId": "18349980949262009",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18123120665599784",
+          "creationId": "17876828223684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4612877932333292",
+          "postId": "122119037925557835",
+          "permalinkUrl": "https://www.facebook.com/reel/4612877932333292/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1849237742793480",
+          "postId": "2583824418810846"
+        },
+        "caption": "Did you guess what's inside this Airship before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "WQ6N3bvbjFA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/WQ6N3bvbjFA"
+        }
+      }
     }
   ]
 }
