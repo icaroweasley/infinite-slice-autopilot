@@ -22351,6 +22351,75 @@
           "thumbnailSet": true
         }
       }
+    },
+    {
+      "id": "slice-1798259367323",
+      "createdAt": "2026-12-26T04:29:27.323Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:fish-of-nightmares-df0kaoqgffr",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1062,
+      "slug": "3d-poly-fish-of-nightmares-df0kaoqgffr",
+      "name": "Fish Of Nightmares",
+      "englishName": "Fish Of Nightmares",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Burgundy mahogany herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "conceptSummary": "Fish Of Nightmares [hf:poly:fish-of-nightmares-df0kaoqgffr | interior=anatomy-bones] | blade=Cyan ice plasma lightsaber | board=Burgundy mahogany herringbone parquet cutting board | studio=Dusty lavender architectural minimalist studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 4855968,
+      "durationSec": 14.5,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-fish-of-nightmares-df0ka-dusty-lavender-architectural-min-2026-12-26T04-14-14.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Fish Of Nightmares? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-26T04:31:13.598Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876602542684267",
+        "mediaId": "18115366909902665",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876602542684267",
+        "cdnUrl": null,
+        "firstCommentId": "17966584035267929",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18132069625899463",
+          "creationId": "17876602623684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1044344335401424",
+          "postId": "122118777993557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1044344335401424/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1167947636159896",
+          "postId": "2185752502144296"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Fish Of Nightmares? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "arcSVPQq05s",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/arcSVPQq05s"
+        }
+      }
     }
   ]
 }
