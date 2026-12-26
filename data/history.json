@@ -22558,6 +22558,75 @@
           "url": "https://www.youtube.com/shorts/K8fgBCAQhcY"
         }
       }
+    },
+    {
+      "id": "slice-1798303207618",
+      "createdAt": "2026-12-26T16:40:07.618Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:hen-8unya0rw9tr",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.2207,
+      "slug": "3d-poly-hen-8unya0rw9tr",
+      "name": "Hen",
+      "englishName": "Hen",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Hen [hf:poly:hen-8unya0rw9tr | interior=anatomy-bones] | blade=Brushed titanium santoku knife with coral handle | board=Black obsidian terrazzo stone slab with gold chips | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 8237899,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-hen-8unya0rw9tr-espresso-bronze-industrial-coppe-2026-12-26T16-19-19.mp4",
+      "caption": "10 → 1,000 cuts on a Hen = 8.2M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-26T16:42:00.476Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876764692684267",
+        "mediaId": "18121635617008965",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876764692684267",
+        "cdnUrl": null,
+        "firstCommentId": "18023491544968427",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18019361441989537",
+          "creationId": "17876764911684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1726979892548222",
+          "postId": "122118964539557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1726979892548222/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2589965268165872",
+          "postId": "1081373841667393"
+        },
+        "caption": "10 → 1,000 cuts on a Hen = 8.2M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "N1t9dIpNduk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/N1t9dIpNduk"
+        }
+      }
     }
   ]
 }
