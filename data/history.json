@@ -22972,6 +22972,75 @@
           "url": "https://www.youtube.com/shorts/9fn6vZPsd3Q"
         }
       }
+    },
+    {
+      "id": "slice-1798411605532",
+      "createdAt": "2026-12-27T22:46:45.532Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:skeleton-key-dr-kitm5ihp",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0438,
+      "slug": "3d-poly-skeleton-key-dr-kitm5ihp",
+      "name": "Skeleton Key",
+      "englishName": "Skeleton Key",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Dark walnut wood and turquoise epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "Skeleton Key [hf:poly:skeleton-key-dr-kitm5ihp | interior=anatomy-bones] | blade=Emerald green plasma lightsaber | board=Dark walnut wood and turquoise epoxy resin river board | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 2037120,
+      "durationSec": 14.5,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-skeleton-key-dr-kitm5ihp-pastel-blush-pink-parisian-patis-2026-12-27T22-22-42.mp4",
+      "caption": "LIKE if this Skeleton Key fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-27T22:48:15.901Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877132015684267",
+        "mediaId": "18406992526201403",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877132015684267",
+        "cdnUrl": null,
+        "firstCommentId": "18106652093554040",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18121059992102867",
+          "creationId": "17877132057684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2773197696433925",
+          "postId": "122119420941557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2773197696433925/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1024657733589611",
+          "postId": "1655982635838923"
+        },
+        "caption": "LIKE if this Skeleton Key fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "DAcpvQIBEOs",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/DAcpvQIBEOs"
+        }
+      }
     }
   ]
 }
