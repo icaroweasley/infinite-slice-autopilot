@@ -22765,6 +22765,75 @@
           "url": "https://www.youtube.com/shorts/HaWW0fTCk60"
         }
       }
+    },
+    {
+      "id": "slice-1798365443146",
+      "createdAt": "2026-12-27T09:57:23.146Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:fox-cuuegyy-jq-",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0765,
+      "slug": "3d-poly-fox-cuuegyy-jq-",
+      "name": "Fox",
+      "englishName": "Fox",
+      "cutterId": "custom",
+      "cutterPrompt": "Glowing lava magma cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Brushed copper metallic chef cutting slab",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Fox [hf:poly:fox-cuuegyy-jq- | interior=anatomy-bones] | blade=Glowing lava magma cleaver | board=Brushed copper metallic chef cutting slab | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 3355760,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-fox-cuuegyy-jq-warm-terracotta-sunset-plaster-a-2026-12-27T09-37-27.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Fox? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-27T09:58:53.649Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876951352684267",
+        "mediaId": "18085851926387027",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876951352684267",
+        "cdnUrl": null,
+        "firstCommentId": "17886698514630812",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18144394072652315",
+          "creationId": "17876951568684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1190734043353149",
+          "postId": "122119211787557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1190734043353149/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1511256807643413",
+          "postId": "1933607094295925"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Fox? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "SphbCaeflqk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/SphbCaeflqk"
+        }
+      }
     }
   ]
 }
