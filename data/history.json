@@ -22834,6 +22834,75 @@
           "url": "https://www.youtube.com/shorts/SphbCaeflqk"
         }
       }
+    },
+    {
+      "id": "slice-1798368234273",
+      "createdAt": "2026-12-27T10:43:54.273Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:fondue-dwm5cu6fhgs",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2321,
+      "slug": "3d-poly-fondue-dwm5cu6fhgs",
+      "name": "Fondue",
+      "englishName": "Fondue",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with bright glow edge",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Fondue [hf:poly:fondue-dwm5cu6fhgs | interior=stone-mineral] | blade=Blue Damascus steel samurai katana with gold guard | board=Frosted mint ice glass slab with bright glow edge | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 8891005,
+      "durationSec": 14.467,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-fondue-dwm5cu6fhgs-emerald-botanical-ceramic-fluted-2026-12-27T10-15-07.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Fondue? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-27T10:45:51.290Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876959578684267",
+        "mediaId": "17994293136103394",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876959578684267",
+        "cdnUrl": null,
+        "firstCommentId": "18102010118143527",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17910799626354196",
+          "creationId": "17876959644684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2234192254115626",
+          "postId": "122119222299557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2234192254115626/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1465561639070526",
+          "postId": "1739249710916149"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Fondue? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "lElbzBx6HDQ",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/lElbzBx6HDQ"
+        }
+      }
     }
   ]
 }
