@@ -22696,6 +22696,75 @@
           "url": "https://www.youtube.com/shorts/WQ6N3bvbjFA"
         }
       }
+    },
+    {
+      "id": "slice-1798345975112",
+      "createdAt": "2026-12-27T04:32:55.112Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-gemini",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:capybara-66d-mkagf17",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1873,
+      "slug": "3d-poly-capybara-66d-mkagf17",
+      "name": "Chill King Capybara",
+      "englishName": "Chill King Capybara",
+      "cutterId": "custom",
+      "cutterPrompt": "Iridescent oil-slick Damascus steel cleaver with an ivory-white handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep violet and gold epoxy river live-edge walnut slab",
+      "envId": "custom",
+      "envPrompt": "Vibrant tangerine orange studio with architectural vertical ribbed glass and soft backlight",
+      "conceptSummary": "Chill King Capybara [hf:poly:capybara-66d-mkagf17 | interior=anatomy-bones] | blade=Iridescent oil-slick Damascus steel cleaver with an ivory-white handle | board=Deep violet and gold epoxy river live-edge walnut slab | studio=Vibrant tangerine orange studio with architectural vertical ribbed glass and soft backlight",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 7014828,
+      "durationSec": 14.45,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-capybara-66d-mkagf17-vibrant-tangerine-orange-studio--2026-12-27T04-11-41.mp4",
+      "caption": "Is a Capybara actually chill on the inside? 😱 1,000 cuts to find out!\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-27T04:34:33.477Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17876889501684267",
+        "mediaId": "18121413335115426",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17876889501684267",
+        "cdnUrl": null,
+        "firstCommentId": "18675803293020343",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18148873135526047",
+          "creationId": "17876889612684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1213719281244633",
+          "postId": "122119105245557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1213719281244633/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2314376802757633",
+          "postId": "1123998887268236"
+        },
+        "caption": "Is a Capybara actually chill on the inside? 😱 1,000 cuts to find out!\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "HaWW0fTCk60",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/HaWW0fTCk60"
+        }
+      }
     }
   ]
 }
