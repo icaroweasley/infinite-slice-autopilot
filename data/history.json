@@ -22903,6 +22903,75 @@
           "url": "https://www.youtube.com/shorts/lElbzBx6HDQ"
         }
       }
+    },
+    {
+      "id": "slice-1798389042001",
+      "createdAt": "2026-12-27T16:30:42.001Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:speaker-5acolbpvam9",
+      "interiorStyle": "tech-pcb",
+      "solidRatio": 0.2825,
+      "slug": "3d-poly-speaker-5acolbpvam9",
+      "name": "Speaker",
+      "englishName": "Speaker",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Mint sage Nordic daylight ceramic tile studio",
+      "conceptSummary": "Speaker [hf:poly:speaker-5acolbpvam9 | interior=tech-pcb] | blade=Solid 24k gold Chinese cleaver | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Mint sage Nordic daylight ceramic tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 10917101,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-speaker-5acolbpvam9-mint-sage-nordic-daylight-cerami-2026-12-27T16-13-40.mp4",
+      "caption": "10 → 1,000 cuts on a Speaker = 10.9M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-27T16:32:23.537Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877048996684267",
+        "mediaId": "17882618925635364",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877048996684267",
+        "cdnUrl": null,
+        "firstCommentId": "17975028495209412",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18430052761153157",
+          "creationId": "17877049314684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1174204052144045",
+          "postId": "122119338717557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1174204052144045/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1208134338398245",
+          "postId": "1218881857235948"
+        },
+        "caption": "10 → 1,000 cuts on a Speaker = 10.9M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "9fn6vZPsd3Q",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/9fn6vZPsd3Q"
+        }
+      }
     }
   ]
 }
