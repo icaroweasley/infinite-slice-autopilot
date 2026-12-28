@@ -23110,6 +23110,75 @@
           "url": "https://www.youtube.com/shorts/j87GcF5pRVs"
         }
       }
+    },
+    {
+      "id": "slice-1798454807341",
+      "createdAt": "2026-12-28T10:46:47.341Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:go-kart-3hkutvs0aav",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0985,
+      "slug": "3d-poly-go-kart-3hkutvs0aav",
+      "name": "Go Kart",
+      "englishName": "Go Kart",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Go Kart [hf:poly:go-kart-3hkutvs0aav | interior=stone-mineral] | blade=Copper-forged serrated precision saw | board=Maple wood and amethyst purple epoxy resin river board | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 3877988,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-go-kart-3hkutvs0aav-amalfi-lemon-yellow-sunny-medite-2026-12-28T10-24-22.mp4",
+      "caption": "Did you guess what's inside this Go Kart before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-28T10:48:34.085Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877269967684267",
+        "mediaId": "17871787368676770",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877269967684267",
+        "cdnUrl": null,
+        "firstCommentId": "18112288262368418",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18393262297234321",
+          "creationId": "17877270051684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1865697877908593",
+          "postId": "122119635885557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1865697877908593/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1885755929108614",
+          "postId": "2289715621614522"
+        },
+        "caption": "Did you guess what's inside this Go Kart before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "codWpmiRff4",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/codWpmiRff4"
+        }
+      }
     }
   ]
 }
