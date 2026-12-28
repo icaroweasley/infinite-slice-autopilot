@@ -23041,6 +23041,75 @@
           "url": "https://www.youtube.com/shorts/DAcpvQIBEOs"
         }
       }
+    },
+    {
+      "id": "slice-1798433151615",
+      "createdAt": "2026-12-28T04:45:51.615Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:tent-2tvqrmlf-tp",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0802,
+      "slug": "3d-poly-tent-2tvqrmlf-tp",
+      "name": "Tent",
+      "englishName": "Tent",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural golden Japanese striped bamboo board",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "conceptSummary": "Tent [hf:poly:tent-2tvqrmlf-tp | interior=stone-mineral] | blade=Ruby red glowing plasma katana | board=Natural golden Japanese striped bamboo board | studio=Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 3164277,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-tent-2tvqrmlf-tp-soft-sky-blue-scandinavian-tile--2026-12-28T04-18-37.mp4",
+      "caption": "10 → 1,000 cuts on a Tent = 3.2M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-28T04:47:20.853Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877202074684267",
+        "mediaId": "18144318784721945",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877202074684267",
+        "cdnUrl": null,
+        "firstCommentId": "18122062037277980",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18113295137637497",
+          "creationId": "17877202164684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1683175366878851",
+          "postId": "122119502487557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1683175366878851/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1561927612510404",
+          "postId": "1746132800245532"
+        },
+        "caption": "10 → 1,000 cuts on a Tent = 3.2M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "j87GcF5pRVs",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/j87GcF5pRVs"
+        }
+      }
     }
   ]
 }
