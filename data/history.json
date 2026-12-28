@@ -23179,6 +23179,75 @@
           "url": "https://www.youtube.com/shorts/codWpmiRff4"
         }
       }
+    },
+    {
+      "id": "slice-1798476651133",
+      "createdAt": "2026-12-28T16:50:51.133Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:raygun-11mwd6h3qph",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1482,
+      "slug": "3d-poly-raygun-11mwd6h3qph",
+      "name": "Raygun",
+      "englishName": "Raygun",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Honey oak amber herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "conceptSummary": "Raygun [hf:poly:raygun-11mwd6h3qph | interior=stone-mineral] | blade=Luxury metallic black credit card with gold chip | board=Honey oak amber herringbone parquet cutting board | studio=Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 6080868,
+      "durationSec": 14.45,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-raygun-11mwd6h3qph-cyberpunk-violet-neon-brushed-me-2026-12-28T16-22-22.mp4",
+      "caption": "LIKE if this Raygun fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-28T16:52:35.049Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877380268684267",
+        "mediaId": "18223061797361399",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877380268684267",
+        "cdnUrl": null,
+        "firstCommentId": "17966882253255781",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18106707812434015",
+          "creationId": "17877380469684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2518932595301643",
+          "postId": "122119735545557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2518932595301643/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1139949042423246",
+          "postId": "4186800628283591"
+        },
+        "caption": "LIKE if this Raygun fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "iaU_p62c2aw",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/iaU_p62c2aw"
+        }
+      }
     }
   ]
 }
