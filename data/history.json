@@ -23455,6 +23455,75 @@
           "url": "https://www.youtube.com/shorts/uXOXEdn_C5c"
         }
       }
+    },
+    {
+      "id": "slice-1798541443946",
+      "createdAt": "2026-12-29T10:50:43.946Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:donkey-dv8isf3wrle",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0972,
+      "slug": "3d-poly-donkey-dv8isf3wrle",
+      "name": "Donkey",
+      "englishName": "Donkey",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Donkey [hf:poly:donkey-dv8isf3wrle | interior=anatomy-bones] | blade=Neon purple plasma lightsaber | board=Sage green pastel Venetian terrazzo stone slab | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 3879342,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-donkey-dv8isf3wrle-deep-midnight-navy-luxury-hex-mo-2026-12-29T10-37-51.mp4",
+      "caption": "LIKE if this Donkey fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-29T10:52:13.361Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877574740684267",
+        "mediaId": "18438375100150252",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877574740684267",
+        "cdnUrl": null,
+        "firstCommentId": "18138441776494965",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18151212970590546",
+          "creationId": "17877574806684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1028511809855319",
+          "postId": "122119951059557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1028511809855319/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1788447102258890",
+          "postId": "1931453538268834"
+        },
+        "caption": "LIKE if this Donkey fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "w005D7ekrgA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/w005D7ekrgA"
+        }
+      }
     }
   ]
 }
