@@ -23524,6 +23524,75 @@
           "url": "https://www.youtube.com/shorts/w005D7ekrgA"
         }
       }
+    },
+    {
+      "id": "slice-1798563080974",
+      "createdAt": "2026-12-29T16:51:20.974Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:rowboat-adop7kr7s17",
+      "interiorStyle": "wood-grain",
+      "solidRatio": 0.0925,
+      "slug": "3d-poly-rowboat-adop7kr7s17",
+      "name": "Rowboat",
+      "englishName": "Rowboat",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Burgundy mahogany herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Rowboat [hf:poly:rowboat-adop7kr7s17 | interior=wood-grain] | blade=Cyan ice plasma lightsaber | board=Burgundy mahogany herringbone parquet cutting board | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 2541329,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-rowboat-adop7kr7s17-peach-coral-warm-summer-tile-stu-2026-12-29T16-23-12.mp4",
+      "caption": "LIKE if this Rowboat fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-29T16:52:53.816Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877677598684267",
+        "mediaId": "18121796471197686",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877677598684267",
+        "cdnUrl": null,
+        "firstCommentId": "18121777511044690",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18116570573363602",
+          "creationId": "17877677691684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1592942155991924",
+          "postId": "122120054109557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1592942155991924/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1523741652981855",
+          "postId": "1863867724733524"
+        },
+        "caption": "LIKE if this Rowboat fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "R5EBGt0UwGA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/R5EBGt0UwGA"
+        }
+      }
     }
   ]
 }
