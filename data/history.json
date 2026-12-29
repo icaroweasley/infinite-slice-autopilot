@@ -23386,6 +23386,75 @@
           "url": "https://www.youtube.com/shorts/Zw8UoIChBqs"
         }
       }
+    },
+    {
+      "id": "slice-1798540110036",
+      "createdAt": "2026-12-29T10:28:30.036Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:security-keypad-bmx7za-ikof",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.1855,
+      "slug": "3d-poly-security-keypad-bmx7za-ikof",
+      "name": "Security Keypad",
+      "englishName": "Security Keypad",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Charcoal matte slate stone with rose-gold flecks",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "conceptSummary": "Security Keypad [hf:poly:security-keypad-bmx7za-ikof | interior=mech-steel] | blade=Mirror-polished Japanese chef knife with dark walnut handle | board=Charcoal matte slate stone with rose-gold flecks | studio=Dusty lavender architectural minimalist studio",
+      "rounds": [
+        12,
+        150,
+        1000
+      ],
+      "maxCubes": 6536281,
+      "durationSec": 14.467,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-security-keypad-bmx7za-i-dusty-lavender-architectural-min-2026-12-29T10-05-22.mp4",
+      "caption": "LIKE if this Security Keypad fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-29T10:29:54.767Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877569709684267",
+        "mediaId": "18135748178297556",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877569709684267",
+        "cdnUrl": null,
+        "firstCommentId": "18193596961412868",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18105691439404564",
+          "creationId": "17877569775684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1238969485461232",
+          "postId": "122119945941557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1238969485461232/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1861722188480126",
+          "postId": "1988903511958959"
+        },
+        "caption": "LIKE if this Security Keypad fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "uXOXEdn_C5c",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/uXOXEdn_C5c"
+        }
+      }
     }
   ]
 }
