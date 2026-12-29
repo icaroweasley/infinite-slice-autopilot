@@ -23662,6 +23662,75 @@
           "url": "https://www.youtube.com/shorts/Y3oW8fDMdog"
         }
       }
+    },
+    {
+      "id": "slice-1798584051172",
+      "createdAt": "2026-12-29T22:40:51.172Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:plant-8kmkyzaqwjp",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1371,
+      "slug": "3d-poly-plant-8kmkyzaqwjp",
+      "name": "Plant",
+      "englishName": "Plant",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Plant [hf:poly:plant-8kmkyzaqwjp | interior=stone-mineral] | blade=Mint frosted crystal butcher cleaver | board=White Carrara travertine stone slab with mineral clouds | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 6053147,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-plant-8kmkyzaqwjp-warm-fluted-wood-japanese-minima-2026-12-29T22-15-26.mp4",
+      "caption": "10 → 1,000 cuts on a Plant = 6.1M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-29T22:42:22.541Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877763815684267",
+        "mediaId": "18114542639322453",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877763815684267",
+        "cdnUrl": null,
+        "firstCommentId": "18222188818362179",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18026462834736245",
+          "creationId": "17877763941684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1210786458177135",
+          "postId": "122120133741557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1210786458177135/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "3098559360485201",
+          "postId": "1223269836927716"
+        },
+        "caption": "10 → 1,000 cuts on a Plant = 6.1M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "p2T6FpEZ_w0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/p2T6FpEZ_w0"
+        }
+      }
     }
   ]
 }
