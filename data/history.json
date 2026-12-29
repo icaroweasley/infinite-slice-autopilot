@@ -23317,6 +23317,75 @@
           "url": "https://www.youtube.com/shorts/e_6NQaly4Xo"
         }
       }
+    },
+    {
+      "id": "slice-1798519424312",
+      "createdAt": "2026-12-29T04:43:44.312Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:chick-7-unqc5megf",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.2691,
+      "slug": "3d-poly-chick-7-unqc5megf",
+      "name": "Chick",
+      "englishName": "Chick",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Royal cobalt ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "conceptSummary": "Chick [hf:poly:chick-7-unqc5megf | interior=anatomy-bones] | blade=Translucent sapphire diamond crystal blade | board=Royal cobalt ceramic checkerboard tile cutting board | studio=Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 10536105,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-chick-7-unqc5megf-cream-travertine-warm-daylight-i-2026-12-29T04-16-44.mp4",
+      "caption": "LIKE if this Chick fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-29T04:45:16.564Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877500571684267",
+        "mediaId": "17975084952214558",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877500571684267",
+        "cdnUrl": null,
+        "firstCommentId": "18127988029939139",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18137549068935190",
+          "creationId": "17877500736684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1883787236167605",
+          "postId": "122119868529557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1883787236167605/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1196215736191471",
+          "postId": "1510684603730760"
+        },
+        "caption": "LIKE if this Chick fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Zw8UoIChBqs",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Zw8UoIChBqs"
+        }
+      }
     }
   ]
 }
