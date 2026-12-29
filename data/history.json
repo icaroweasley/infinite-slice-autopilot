@@ -23593,6 +23593,75 @@
           "url": "https://www.youtube.com/shorts/R5EBGt0UwGA"
         }
       }
+    },
+    {
+      "id": "slice-1798581993668",
+      "createdAt": "2026-12-29T22:06:33.668Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:carousel-mockup-4rifystcc2i",
+      "interiorStyle": "mech-steel",
+      "solidRatio": 0.2718,
+      "slug": "3d-poly-carousel-mockup-4rifystcc2i",
+      "name": "Carousel Mockup",
+      "englishName": "Carousel Mockup",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Terracotta and warm cream ceramic checkerboard board",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Carousel Mockup [hf:poly:carousel-mockup-4rifystcc2i | interior=mech-steel] | blade=Rose pink crystal katana sword | board=Terracotta and warm cream ceramic checkerboard board | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 10675150,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-carousel-mockup-4rifystc-espresso-bronze-industrial-coppe-2026-12-29T21-40-42.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Carousel Mockup? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-29T22:08:07.119Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877757563684267",
+        "mediaId": "17939828283142554",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877757563684267",
+        "cdnUrl": null,
+        "firstCommentId": "18668545633025441",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17926420380466367",
+          "creationId": "17877757737684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1565737715466494",
+          "postId": "122120129685557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1565737715466494/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1502415055416326",
+          "postId": "1169318972381137"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Carousel Mockup? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "Y3oW8fDMdog",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/Y3oW8fDMdog"
+        }
+      }
     }
   ]
 }
