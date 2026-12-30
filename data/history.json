@@ -23731,6 +23731,75 @@
           "url": "https://www.youtube.com/shorts/p2T6FpEZ_w0"
         }
       }
+    },
+    {
+      "id": "slice-1798605274202",
+      "createdAt": "2026-12-30T04:34:34.202Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:dog-edmsve4tkwf",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.0912,
+      "slug": "3d-poly-dog-edmsve4tkwf",
+      "name": "Dog",
+      "englishName": "Dog",
+      "cutterId": "custom",
+      "cutterPrompt": "Brushed titanium santoku knife with coral handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Black obsidian terrazzo stone slab with gold chips",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Dog [hf:poly:dog-edmsve4tkwf | interior=anatomy-bones] | blade=Brushed titanium santoku knife with coral handle | board=Black obsidian terrazzo stone slab with gold chips | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 3894828,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-dog-edmsve4tkwf-warm-terracotta-sunset-plaster-a-2026-12-30T04-15-06.mp4",
+      "caption": "LIKE if this Dog fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-30T04:36:01.004Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877827820684267",
+        "mediaId": "18366686770219168",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877827820684267",
+        "cdnUrl": null,
+        "firstCommentId": "17931389391444125",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18137376583833707",
+          "creationId": "17877827862684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1205647191803625",
+          "postId": "122120187705557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1205647191803625/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1569557135235230",
+          "postId": "1498174122495004"
+        },
+        "caption": "LIKE if this Dog fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "iRrah5cmQvk",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/iRrah5cmQvk"
+        }
+      }
     }
   ]
 }
