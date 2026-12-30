@@ -23800,6 +23800,75 @@
           "url": "https://www.youtube.com/shorts/iRrah5cmQvk"
         }
       }
+    },
+    {
+      "id": "slice-1798627225706",
+      "createdAt": "2026-12-30T10:40:25.706Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:notebook-9ptsg-xzt6b",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0762,
+      "slug": "3d-poly-notebook-9ptsg-xzt6b",
+      "name": "Notebook",
+      "englishName": "Notebook",
+      "cutterId": "custom",
+      "cutterPrompt": "1000C glowing red-hot chef knife",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep emerald matte mineral slate slab",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Notebook [hf:poly:notebook-9ptsg-xzt6b | interior=stone-mineral] | blade=1000C glowing red-hot chef knife | board=Deep emerald matte mineral slate slab | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 1637160,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-notebook-9ptsg-xzt6b-emerald-botanical-ceramic-fluted-2026-12-30T10-21-05.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Notebook? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-30T10:41:54.230Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17877906129684267",
+        "mediaId": "17921264751499455",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17877906129684267",
+        "cdnUrl": null,
+        "firstCommentId": "18117306062616077",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18227860438349821",
+          "creationId": "17877906189684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1085963534533755",
+          "postId": "122120244945557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1085963534533755/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1191927217022606",
+          "postId": "1950010129371931"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Notebook? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "62rhZkUnfrU",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/62rhZkUnfrU"
+        }
+      }
     }
   ]
 }
