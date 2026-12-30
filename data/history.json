@@ -23938,6 +23938,75 @@
           "url": "https://www.youtube.com/shorts/d0E6IkmVd60"
         }
       }
+    },
+    {
+      "id": "slice-1798670073763",
+      "createdAt": "2026-12-30T22:34:33.763Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:light-house-eoewsoqdchl",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0816,
+      "slug": "3d-poly-light-house-eoewsoqdchl",
+      "name": "Light House",
+      "englishName": "Light House",
+      "cutterId": "custom",
+      "cutterPrompt": "Blue Damascus steel samurai katana with gold guard",
+      "surfaceId": "custom",
+      "surfacePrompt": "Frosted mint ice glass slab with bright glow edge",
+      "envId": "custom",
+      "envPrompt": "Pastel blush pink Parisian patisserie tile kitchen",
+      "conceptSummary": "Light House [hf:poly:light-house-eoewsoqdchl | interior=stone-mineral] | blade=Blue Damascus steel samurai katana with gold guard | board=Frosted mint ice glass slab with bright glow edge | studio=Pastel blush pink Parisian patisserie tile kitchen",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 4092816,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-light-house-eoewsoqdchl-pastel-blush-pink-parisian-patis-2026-12-30T22-20-09.mp4",
+      "caption": "Did you guess what's inside this Light House before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-30T22:36:02.932Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878078779684267",
+        "mediaId": "17908400787374921",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878078779684267",
+        "cdnUrl": null,
+        "firstCommentId": "18123146798081679",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18261588928309629",
+          "creationId": "17878078911684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1579142537603384",
+          "postId": "122120405055557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1579142537603384/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2675361489649687",
+          "postId": "1184990477789629"
+        },
+        "caption": "Did you guess what's inside this Light House before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "lC0B8nRAIOI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/lC0B8nRAIOI"
+        }
+      }
     }
   ]
 }
