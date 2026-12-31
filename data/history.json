@@ -24007,6 +24007,75 @@
           "url": "https://www.youtube.com/shorts/lC0B8nRAIOI"
         }
       }
+    },
+    {
+      "id": "slice-1798692537021",
+      "createdAt": "2026-12-31T04:48:57.021Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:spider-7ky8xvfh9wf",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1423,
+      "slug": "3d-poly-spider-7ky8xvfh9wf",
+      "name": "Spider",
+      "englishName": "Spider",
+      "cutterId": "custom",
+      "cutterPrompt": "Solid 24k gold Chinese cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "Deep amethyst honeycomb hex ceramic cutting slab",
+      "envId": "custom",
+      "envPrompt": "Soft sky blue Scandinavian tile studio",
+      "conceptSummary": "Spider [hf:poly:spider-7ky8xvfh9wf | interior=anatomy-bones] | blade=Solid 24k gold Chinese cleaver | board=Deep amethyst honeycomb hex ceramic cutting slab | studio=Soft sky blue Scandinavian tile studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 4958942,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-spider-7ky8xvfh9wf-soft-sky-blue-scandinavian-tile--2026-12-31T04-23-10.mp4",
+      "caption": "10 → 1,000 cuts on a Spider = 5.0M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-31T04:50:25.686Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878149936684267",
+        "mediaId": "18140389832498946",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878149936684267",
+        "cdnUrl": null,
+        "firstCommentId": "18001485444048739",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18186632674434853",
+          "creationId": "17878150071684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2191024668184853",
+          "postId": "122120537985557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2191024668184853/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1477614147783933",
+          "postId": "2005323550848292"
+        },
+        "caption": "10 → 1,000 cuts on a Spider = 5.0M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "hmtFZhCA7bA",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/hmtFZhCA7bA"
+        }
+      }
     }
   ]
 }
