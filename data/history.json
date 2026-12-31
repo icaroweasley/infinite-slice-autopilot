@@ -24076,6 +24076,75 @@
           "url": "https://www.youtube.com/shorts/hmtFZhCA7bA"
         }
       }
+    },
+    {
+      "id": "slice-1798713129637",
+      "createdAt": "2026-12-31T10:32:09.637Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:blackboard-duhtfxbjcfc",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0475,
+      "slug": "3d-poly-blackboard-duhtfxbjcfc",
+      "name": "Blackboard",
+      "englishName": "Blackboard",
+      "cutterId": "custom",
+      "cutterPrompt": "Emerald green plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Dark walnut wood and turquoise epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Amalfi lemon yellow sunny Mediterranean studio",
+      "conceptSummary": "Blackboard [hf:poly:blackboard-duhtfxbjcfc | interior=stone-mineral] | blade=Emerald green plasma lightsaber | board=Dark walnut wood and turquoise epoxy resin river board | studio=Amalfi lemon yellow sunny Mediterranean studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 2604888,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-blackboard-duhtfxbjcfc-amalfi-lemon-yellow-sunny-medite-2026-12-31T10-18-19.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Blackboard? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-31T10:33:35.325Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878223061684267",
+        "mediaId": "18143033818639857",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878223061684267",
+        "cdnUrl": null,
+        "firstCommentId": "18150103057596956",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18367208623219996",
+          "creationId": "17878223232684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1650367359725533",
+          "postId": "122120609865557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1650367359725533/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1189131820145636",
+          "postId": "2412849179529580"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Blackboard? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "K1ZtCdMOLZM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/K1ZtCdMOLZM"
+        }
+      }
     }
   ]
 }
