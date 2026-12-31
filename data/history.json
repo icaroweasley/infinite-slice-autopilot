@@ -24283,6 +24283,75 @@
           "url": "https://www.youtube.com/shorts/xPeTOPMyjUg"
         }
       }
+    },
+    {
+      "id": "slice-1798756934058",
+      "createdAt": "2026-12-31T22:42:14.058Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:hippopotamus-eau2x1phgjj",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.2953,
+      "slug": "3d-poly-hippopotamus-eau2x1phgjj",
+      "name": "Hippopotamus",
+      "englishName": "Hippopotamus",
+      "cutterId": "custom",
+      "cutterPrompt": "Luxury metallic black credit card with gold chip",
+      "surfaceId": "custom",
+      "surfacePrompt": "Honey oak amber herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Cream travertine warm daylight Italian kitchen",
+      "conceptSummary": "Hippopotamus [hf:poly:hippopotamus-eau2x1phgjj | interior=anatomy-bones] | blade=Luxury metallic black credit card with gold chip | board=Honey oak amber herringbone parquet cutting board | studio=Cream travertine warm daylight Italian kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 10309056,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-hippopotamus-eau2x1phgjj-cream-travertine-warm-daylight-i-2026-12-31T22-14-26.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Hippopotamus? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-31T22:43:47.884Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878443924684267",
+        "mediaId": "18358236748249072",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878443924684267",
+        "cdnUrl": null,
+        "firstCommentId": "18466167280135460",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18037550534863574",
+          "creationId": "17878444062684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2993254657706427",
+          "postId": "122120787399557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2993254657706427/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2201067730487685",
+          "postId": "1774078780745229"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Hippopotamus? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "jEJxxr8IHAM",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/jEJxxr8IHAM"
+        }
+      }
     }
   ]
 }
