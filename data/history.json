@@ -24145,6 +24145,75 @@
           "url": "https://www.youtube.com/shorts/K1ZtCdMOLZM"
         }
       }
+    },
+    {
+      "id": "slice-1798734375989",
+      "createdAt": "2026-12-31T16:26:15.989Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:command-pod-8oi7owba1v8",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.4518,
+      "slug": "3d-poly-command-pod-8oi7owba1v8",
+      "name": "Command Pod",
+      "englishName": "Command Pod",
+      "cutterId": "custom",
+      "cutterPrompt": "Ruby red glowing plasma katana",
+      "surfaceId": "custom",
+      "surfacePrompt": "Natural golden Japanese striped bamboo board",
+      "envId": "custom",
+      "envPrompt": "Cyberpunk violet neon brushed metal studio",
+      "conceptSummary": "Command Pod [hf:poly:command-pod-8oi7owba1v8 | interior=stone-mineral] | blade=Ruby red glowing plasma katana | board=Natural golden Japanese striped bamboo board | studio=Cyberpunk violet neon brushed metal studio",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 18300498,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-command-pod-8oi7owba1v8-cyberpunk-violet-neon-brushed-me-2026-12-31T16-10-05.mp4",
+      "caption": "LIKE if this Command Pod fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-31T16:27:45.621Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878332837684267",
+        "mediaId": "18121783961010074",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878332837684267",
+        "cdnUrl": null,
+        "firstCommentId": "18137634613814055",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18140462725739281",
+          "creationId": "17878332918684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1677380640083533",
+          "postId": "122120709057557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1677380640083533/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "4477314995862979",
+          "postId": "1850985876166203"
+        },
+        "caption": "LIKE if this Command Pod fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "TdnETM5KBHI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/TdnETM5KBHI"
+        }
+      }
     }
   ]
 }
