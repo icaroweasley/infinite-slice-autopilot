@@ -24214,6 +24214,75 @@
           "url": "https://www.youtube.com/shorts/TdnETM5KBHI"
         }
       }
+    },
+    {
+      "id": "slice-1798752830063",
+      "createdAt": "2026-12-31T21:33:50.063Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:ankole-longhorn-8cntej6kevr",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.1006,
+      "slug": "3d-poly-ankole-longhorn-8cntej6kevr",
+      "name": "Ankole Longhorn",
+      "englishName": "Ankole Longhorn",
+      "cutterId": "custom",
+      "cutterPrompt": "Copper-forged serrated precision saw",
+      "surfaceId": "custom",
+      "surfacePrompt": "Maple wood and amethyst purple epoxy resin river board",
+      "envId": "custom",
+      "envPrompt": "Turquoise coastal spa hex mosaic studio",
+      "conceptSummary": "Ankole Longhorn [hf:poly:ankole-longhorn-8cntej6kevr | interior=anatomy-bones] | blade=Copper-forged serrated precision saw | board=Maple wood and amethyst purple epoxy resin river board | studio=Turquoise coastal spa hex mosaic studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 4214120,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-ankole-longhorn-8cntej6k-turquoise-coastal-spa-hex-mosaic-2026-12-31T21-07-29.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Ankole Longhorn? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2026-12-31T21:35:28.238Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878432158684267",
+        "mediaId": "18456180082131998",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878432158684267",
+        "cdnUrl": null,
+        "firstCommentId": "18119280470128566",
+        "igStory": {
+          "status": "published",
+          "mediaId": "17903296740407917",
+          "creationId": "17878432188684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1210955428125189",
+          "postId": "122120777289557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1210955428125189/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1710274270646661",
+          "postId": "1433754988625526"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Ankole Longhorn? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "xPeTOPMyjUg",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/xPeTOPMyjUg"
+        }
+      }
     }
   ]
 }
