@@ -24421,6 +24421,75 @@
           "url": "https://www.youtube.com/shorts/jKeqtwjGGd8"
         }
       }
+    },
+    {
+      "id": "slice-1798799366238",
+      "createdAt": "2027-01-01T10:29:26.238Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:magnet-dd2riiea6wr",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.1389,
+      "slug": "3d-poly-magnet-dd2riiea6wr",
+      "name": "Magnet",
+      "englishName": "Magnet",
+      "cutterId": "custom",
+      "cutterPrompt": "Translucent sapphire diamond crystal blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Royal cobalt ceramic checkerboard tile cutting board",
+      "envId": "custom",
+      "envPrompt": "Deep midnight navy luxury hex mosaic boutique studio",
+      "conceptSummary": "Magnet [hf:poly:magnet-dd2riiea6wr | interior=stone-mineral] | blade=Translucent sapphire diamond crystal blade | board=Royal cobalt ceramic checkerboard tile cutting board | studio=Deep midnight navy luxury hex mosaic boutique studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 5321482,
+      "durationSec": 14.8,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-magnet-dd2riiea6wr-deep-midnight-navy-luxury-hex-mo-2027-01-01T10-15-15.mp4",
+      "caption": "Did you guess what's inside this Magnet before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2027-01-01T10:30:52.060Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878627737684267",
+        "mediaId": "18350585629262808",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878627737684267",
+        "cdnUrl": null,
+        "firstCommentId": "18105180491427028",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18176266309479701",
+          "creationId": "17878627908684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1713584617030341",
+          "postId": "122120907219557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1713584617030341/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1901201777735198",
+          "postId": "29550563287973819"
+        },
+        "caption": "Did you guess what's inside this Magnet before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "YeK49wRVO7M",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/YeK49wRVO7M"
+        }
+      }
     }
   ]
 }
