@@ -24490,6 +24490,75 @@
           "url": "https://www.youtube.com/shorts/YeK49wRVO7M"
         }
       }
+    },
+    {
+      "id": "slice-1798822042920",
+      "createdAt": "2027-01-01T16:47:22.920Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:power-gun-fb2nydqe9zm",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0746,
+      "slug": "3d-poly-power-gun-fb2nydqe9zm",
+      "name": "Power Gun",
+      "englishName": "Power Gun",
+      "cutterId": "custom",
+      "cutterPrompt": "Mirror-polished Japanese chef knife with dark walnut handle",
+      "surfaceId": "custom",
+      "surfacePrompt": "Charcoal matte slate stone with rose-gold flecks",
+      "envId": "custom",
+      "envPrompt": "Peach coral warm summer tile studio",
+      "conceptSummary": "Power Gun [hf:poly:power-gun-fb2nydqe9zm | interior=stone-mineral] | blade=Mirror-polished Japanese chef knife with dark walnut handle | board=Charcoal matte slate stone with rose-gold flecks | studio=Peach coral warm summer tile studio",
+      "rounds": [
+        8,
+        80,
+        1000
+      ],
+      "maxCubes": 2916235,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-power-gun-fb2nydqe9zm-peach-coral-warm-summer-tile-stu-2027-01-01T16-20-22.mp4",
+      "caption": "10 → 1,000 cuts on a Power Gun = 2.9M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2027-01-01T16:49:07.605Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878742445684267",
+        "mediaId": "18178148176460728",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878742445684267",
+        "cdnUrl": null,
+        "firstCommentId": "18014849808007138",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18201908407395430",
+          "creationId": "17878742559684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1923062905367419",
+          "postId": "122120997183557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1923062905367419/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "3400896583442515",
+          "postId": "1247951454437916"
+        },
+        "caption": "10 → 1,000 cuts on a Power Gun = 2.9M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "0jsWrOgWHC0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/0jsWrOgWHC0"
+        }
+      }
     }
   ]
 }
