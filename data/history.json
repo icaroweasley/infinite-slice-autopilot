@@ -24352,6 +24352,75 @@
           "url": "https://www.youtube.com/shorts/jEJxxr8IHAM"
         }
       }
+    },
+    {
+      "id": "slice-1798777902760",
+      "createdAt": "2027-01-01T04:31:42.760Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:epic-sax-0eoaqch0l40",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0825,
+      "slug": "3d-poly-epic-sax-0eoaqch0l40",
+      "name": "Epic Sax",
+      "englishName": "Epic Sax",
+      "cutterId": "custom",
+      "cutterPrompt": "Chrome steel pastry scraper blade",
+      "surfaceId": "custom",
+      "surfacePrompt": "Walnut and cherry end-grain butcher block board",
+      "envId": "custom",
+      "envPrompt": "Dusty lavender architectural minimalist studio",
+      "conceptSummary": "Epic Sax [hf:poly:epic-sax-0eoaqch0l40 | interior=stone-mineral] | blade=Chrome steel pastry scraper blade | board=Walnut and cherry end-grain butcher block board | studio=Dusty lavender architectural minimalist studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 3498782,
+      "durationSec": 14.75,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-epic-sax-0eoaqch0l40-dusty-lavender-architectural-min-2027-01-01T04-18-04.mp4",
+      "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Epic Sax? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2027-01-01T04:33:23.256Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878537941684267",
+        "mediaId": "18019967574002370",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878537941684267",
+        "cdnUrl": null,
+        "firstCommentId": "17987311674136653",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18105814988556476",
+          "creationId": "17878538055684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1526148552729000",
+          "postId": "122120841327557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1526148552729000/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2172350106706434",
+          "postId": "1126591173757023"
+        },
+        "caption": "Wait… did it actually hit 1,000 cuts or 999 on this Epic Sax? 🤯🎧\n\nComment ONE character or animal to slice next — top liked comment gets rendered next! 👇🔥\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "jKeqtwjGGd8",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/jKeqtwjGGd8"
+        }
+      }
     }
   ]
 }
