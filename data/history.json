@@ -24559,6 +24559,75 @@
           "url": "https://www.youtube.com/shorts/0jsWrOgWHC0"
         }
       }
+    },
+    {
+      "id": "slice-1798841093496",
+      "createdAt": "2027-01-01T22:04:53.496Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:snail-abd7jfogz94",
+      "interiorStyle": "anatomy-bones",
+      "solidRatio": 0.27,
+      "slug": "3d-poly-snail-abd7jfogz94",
+      "name": "Snail",
+      "englishName": "Snail",
+      "cutterId": "custom",
+      "cutterPrompt": "Neon purple plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Sage green pastel Venetian terrazzo stone slab",
+      "envId": "custom",
+      "envPrompt": "Espresso bronze industrial copper kitchen",
+      "conceptSummary": "Snail [hf:poly:snail-abd7jfogz94 | interior=anatomy-bones] | blade=Neon purple plasma lightsaber | board=Sage green pastel Venetian terrazzo stone slab | studio=Espresso bronze industrial copper kitchen",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 10374620,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-snail-abd7jfogz94-espresso-bronze-industrial-coppe-2027-01-01T21-35-13.mp4",
+      "caption": "10 → 1,000 cuts on a Snail = 10.4M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2027-01-01T22:06:44.789Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878808835684267",
+        "mediaId": "18134271733804272",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878808835684267",
+        "cdnUrl": null,
+        "firstCommentId": "18165375655587238",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18117830198299930",
+          "creationId": "17878808859684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "2135188613856905",
+          "postId": "122121068733557835",
+          "permalinkUrl": "https://www.facebook.com/reel/2135188613856905/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1704398018044620",
+          "postId": "1925135965504169"
+        },
+        "caption": "10 → 1,000 cuts on a Snail = 10.4M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "LIohxw37-b0",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/LIohxw37-b0"
+        }
+      }
     }
   ]
 }
