@@ -24628,6 +24628,75 @@
           "url": "https://www.youtube.com/shorts/LIohxw37-b0"
         }
       }
+    },
+    {
+      "id": "slice-1798843336287",
+      "createdAt": "2027-01-01T22:42:16.287Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:cigar-ct7awdubbgn",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2039,
+      "slug": "3d-poly-cigar-ct7awdubbgn",
+      "name": "Cigar",
+      "englishName": "Cigar",
+      "cutterId": "custom",
+      "cutterPrompt": "Cyan ice plasma lightsaber",
+      "surfaceId": "custom",
+      "surfacePrompt": "Burgundy mahogany herringbone parquet cutting board",
+      "envId": "custom",
+      "envPrompt": "Warm fluted wood Japanese minimalist studio",
+      "conceptSummary": "Cigar [hf:poly:cigar-ct7awdubbgn | interior=stone-mineral] | blade=Cyan ice plasma lightsaber | board=Burgundy mahogany herringbone parquet cutting board | studio=Warm fluted wood Japanese minimalist studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 4203106,
+      "durationSec": 14.783,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-cigar-ct7awdubbgn-warm-fluted-wood-japanese-minima-2027-01-01T22-16-31.mp4",
+      "caption": "LIKE if this Cigar fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2027-01-01T22:43:43.459Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878814469684267",
+        "mediaId": "18128235544941046",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878814469684267",
+        "cdnUrl": null,
+        "firstCommentId": "17921952564579183",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18516087793099350",
+          "creationId": "17878814643684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1177369384912563",
+          "postId": "122121074625557835",
+          "permalinkUrl": "https://www.facebook.com/reel/1177369384912563/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "1024410750328043",
+          "postId": "1226882133004030"
+        },
+        "caption": "LIKE if this Cigar fooled you ❤️ | COMMENT 1–10 if that crunch hit 💬👇\n\nDid you guess the inside BEFORE 0:04? Comment YES or NO + repost for Part 2! 🔁👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "iRLJXfoefxI",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/iRLJXfoefxI"
+        }
+      }
     }
   ]
 }
