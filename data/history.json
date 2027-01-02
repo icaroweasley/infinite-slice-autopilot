@@ -24766,6 +24766,67 @@
           "url": "https://www.youtube.com/shorts/EjKksoaXxUY"
         }
       }
+    },
+    {
+      "id": "slice-1798885875590",
+      "createdAt": "2027-01-02T10:31:15.590Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:lab-equipment-fswyfmernak",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.0996,
+      "slug": "3d-poly-lab-equipment-fswyfmernak",
+      "name": "Lab Equipment",
+      "englishName": "Lab Equipment",
+      "cutterId": "custom",
+      "cutterPrompt": "Mint frosted crystal butcher cleaver",
+      "surfaceId": "custom",
+      "surfacePrompt": "White Carrara travertine stone slab with mineral clouds",
+      "envId": "custom",
+      "envPrompt": "Emerald botanical ceramic fluted wall studio",
+      "conceptSummary": "Lab Equipment [hf:poly:lab-equipment-fswyfmernak | interior=stone-mineral] | blade=Mint frosted crystal butcher cleaver | board=White Carrara travertine stone slab with mineral clouds | studio=Emerald botanical ceramic fluted wall studio",
+      "rounds": [
+        10,
+        100,
+        1000
+      ],
+      "maxCubes": 3838291,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-lab-equipment-fswyfmerna-emerald-botanical-ceramic-fluted-2027-01-02T10-15-18.mp4",
+      "caption": "10 → 1,000 cuts on a Lab Equipment = 3.8M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2027-01-02T10:33:01.294Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878957023684267",
+        "mediaId": "18069527234642742",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878957023684267",
+        "cdnUrl": null,
+        "firstCommentId": "18667333135012603",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18027583904980014",
+          "creationId": "17878957095684267"
+        },
+        "facebook": {
+          "status": "error",
+          "error": "FB video_reels start failed (400): {\"error\":{\"message\":\"Limitamos a frequência com que você pode postar, comentar ou fazer outras coisas em um determinado intervalo de tempo para ajudar a proteger a comunidade contra spam. Você pode tentar novamente mais tarde. Saiba mais\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuSCJeoLlM"
+        },
+        "fbStory": {
+          "status": "error",
+          "error": "FB video_stories start failed (400): {\"error\":{\"message\":\"Limitamos a frequência com que você pode postar, comentar ou fazer outras coisas em um determinado intervalo de tempo para ajudar a proteger a comunidade contra spam. Você pode tentar novamente mais tarde. Saiba mais\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetetfIsG8J"
+        },
+        "caption": "10 → 1,000 cuts on a Lab Equipment = 3.8M micro-cubes 🤯🔊\n\nRepost this if the 1,000-cut crunch satisfied your brain 🔁🔥 + drop your next object below! 👇\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "8cxRXcV_XZQ",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/8cxRXcV_XZQ"
+        }
+      }
     }
   ]
 }
