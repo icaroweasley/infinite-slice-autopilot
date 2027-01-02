@@ -24697,6 +24697,75 @@
           "url": "https://www.youtube.com/shorts/iRLJXfoefxI"
         }
       }
+    },
+    {
+      "id": "slice-1798864179533",
+      "createdAt": "2027-01-02T04:29:39.533Z",
+      "status": "published",
+      "source": "cloud-autopilot:3d-cc0",
+      "objectId": "external-glb",
+      "modelSource": "hf",
+      "modelAssetId": "poly:hourglass-a6l-8cogbr-",
+      "interiorStyle": "stone-mineral",
+      "solidRatio": 0.2715,
+      "slug": "3d-poly-hourglass-a6l-8cogbr-",
+      "name": "Hourglass",
+      "englishName": "Hourglass",
+      "cutterId": "custom",
+      "cutterPrompt": "Rose pink crystal katana sword",
+      "surfaceId": "custom",
+      "surfacePrompt": "Terracotta and warm cream ceramic checkerboard board",
+      "envId": "custom",
+      "envPrompt": "Warm terracotta sunset plaster atelier",
+      "conceptSummary": "Hourglass [hf:poly:hourglass-a6l-8cogbr- | interior=stone-mineral] | blade=Rose pink crystal katana sword | board=Terracotta and warm cream ceramic checkerboard board | studio=Warm terracotta sunset plaster atelier",
+      "rounds": [
+        10,
+        120,
+        1000
+      ],
+      "maxCubes": 10358248,
+      "durationSec": 14.767,
+      "resolution": "720x1280",
+      "fps": 60,
+      "videoFile": "output/infinite-slice-3d-poly-hourglass-a6l-8cogbr-warm-terracotta-sunset-plaster-a-2027-01-02T04-10-17.mp4",
+      "caption": "Did you guess what's inside this Hourglass before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+      "publishedAt": "2027-01-02T04:31:42.253Z",
+      "publish": {
+        "provider": "meta-graph",
+        "creationId": "17878881216684267",
+        "mediaId": "17908531362375400",
+        "videoUrl": "https://rupload.facebook.com/ig-api-upload/v27.0/17878881216684267",
+        "cdnUrl": null,
+        "firstCommentId": "18124822139283498",
+        "igStory": {
+          "status": "published",
+          "mediaId": "18404880166163473",
+          "creationId": "17878881363684267"
+        },
+        "facebook": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "987822764261289",
+          "postId": "122121189807557835",
+          "permalinkUrl": "https://www.facebook.com/reel/987822764261289/",
+          "firstCommentId": null
+        },
+        "fbStory": {
+          "status": "published",
+          "pageId": "1521281724396074",
+          "pageName": "Atomslice3d",
+          "videoId": "3027703060947220",
+          "postId": "2289500728275770"
+        },
+        "caption": "Did you guess what's inside this Hourglass before 0:04? 👀🔪\n\nComment 999 or 1,000 if you counted the cuts 👀👇 Send to a friend who needs this ↗️\n\n#oddlysatisfying #asmr #3dart #satisfying #3danimation",
+        "youtube": {
+          "provider": "youtube-api",
+          "videoId": "EjKksoaXxUY",
+          "privacyStatus": "public",
+          "url": "https://www.youtube.com/shorts/EjKksoaXxUY"
+        }
+      }
     }
   ]
 }
